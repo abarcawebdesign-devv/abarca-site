@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abarca Web Design</title>
+<meta name="description" content="Abarca Web Design builds and hosts mobile-friendly websites for small businesses in Buena Park and north Orange County. $250 build, optional $25/month hosting and updates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plain, local, confident; a neighbor who builds websites
+   IDEA: a storefront window — the phone in the window shows what your business looks like online
+   PICTURE: a phone showing a sample local business site, on a cobalt field
+   COLOUR and TYPE: white, ink, cobalt field, lime accent; Space Grotesk + Inter
+   LAYOUT: hero with phone, what you get, pricing, how it works, about, policies, contact */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c0f1a);--ink:light-dark(#12141c,#eef0f7);--soft:light-dark(#4b5163,#a9afc2);--co:#2747d8;--cod:#1b33a6;--lime:#c6f432;--tint:light-dark(#eef1fd,#151b33);--line:light-dark(#dde2f2,#252c48)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,46px)}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.lede{color:var(--soft);max-width:38em;margin:12px 0 0;font-size:17px}
+a{color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none}
+.btn.lime{background:var(--lime);color:#12141c}.btn.ghost{border:2px solid currentColor}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between;padding:16px max(5vw,16px);background:var(--co);color:#fff}
+.logo{font:700 21px/1 "Space Grotesk",sans-serif;text-decoration:none}
+.logo b{color:var(--lime)}
+nav ul{display:flex;flex-wrap:wrap;gap:20px;list-style:none;margin:0;padding:0;font-weight:500}
+nav ul a{text-decoration:none;opacity:.92}
+@media(max-width:640px){nav ul{display:none}}
+</style>
+<nav>
+  <a class="logo" href="#top">Abarca <b>Web Design</b></a>
+  <ul><li><a href="#pricing">Pricing</a></li><li><a href="#how">How it works</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav>
+
+<style>
+.hero{background:var(--co);color:#fff;padding-top:clamp(24px,4vw,56px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(42px,6.4vw,72px)}
+.hero p{font-size:18px;max-width:31em;opacity:.95;margin:18px 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .ghost{color:#fff}
+.note{margin-top:18px;font-size:15px;opacity:.85}
+.phone{position:relative;justify-self:center;width:min(300px,78vw);aspect-ratio:9/18.5;border-radius:42px;background:#0d0f17;padding:12px;box-shadow:0 30px 60px rgba(0,0,0,.35),inset 0 0 0 2px #2b2f40;animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.scr{height:100%;border-radius:32px;overflow:hidden;background:#fff;color:#12141c;display:flex;flex-direction:column;font-size:12px}
+.scr .bar{background:#0b6e74;color:#fff;padding:22px 14px 16px}
+.scr .bar b{font:700 17px/1.1 "Space Grotesk",sans-serif;display:block;margin-bottom:6px}
+.scr .pill{display:inline-block;background:rgba(255,255,255,.18);border-radius:99px;padding:3px 9px;font-size:10px;margin-bottom:10px}
+.scr .call{margin:12px 14px;background:#b45a22;color:#fff;text-align:center;border-radius:10px;padding:10px;font-weight:600}
+.scr .rows{padding:0 14px;display:grid;gap:8px}
+.scr .rows div{background:#eef4f3;border-radius:10px;padding:10px}
+.scr .rows i{display:block;height:6px;border-radius:3px;background:#c9dad8;margin-top:6px;width:70%}
+.scr .stars{margin:auto 14px 16px;color:#b45a22;font-size:11px}
+.tag{position:absolute;left:-14px;bottom:44px;background:var(--lime);color:#12141c;font-weight:600;font-size:13px;padding:8px 12px;border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.tag{left:8px}}
+</style>
+<header class="hero band" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Websites for local businesses that customers can actually find</h1>
+      <p>I build fast, mobile-friendly websites for shops, restaurants and trades in Buena Park and north Orange County. Your hours, your services, your reviews and a big call button, all live in about a week.</p>
+      <div class="cta">
+        <a class="btn lime" href="tel:+17147251141">Call or text (714) 725-1141</a>
+        <a class="btn ghost" href="#pricing">See pricing</a>
+      </div>
+      <div class="note">Free mockup of your site before you pay anything.</div>
+    </div>
+    <div class="phone" aria-label="Phone showing a sample website for a local plumber" role="img">
+      <div class="scr">
+        <div class="bar"><span class="pill">Open 24/7</span><b>Your Business Name</b>Local plumbing, done right</div>
+        <div class="call">Tap to call</div>
+        <div class="rows"><div><b>Drain cleaning</b><i></i></div><div><b>Water heaters</b><i></i></div><div><b>Leak repair</b><i></i></div></div>
+        <div class="stars">★★★★★ Real Google reviews</div>
+      </div>
+      <div class="tag">Sample design</div>
+    </div>
+  </div>
+</header>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:32px}
+.card{background:var(--tint);border-radius:18px;padding:24px}
+.card h3{font-size:22px;margin-bottom:8px}
+.card p{margin:0;color:var(--soft)}
+</style>
+<section class="band" id="services">
+  <div class="wrap">
+    <h2>What you get</h2>
+    <p class="lede">Everything a small business needs to look legit online, without paying agency prices.</p>
+    <div class="grid" id="feats"></div>
+  </div>
+</section>
+
+<style>
+.pricing{background:var(--tint)}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:32px}
+.plan{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.plan.main{background:var(--co);color:#fff;border-color:var(--co)}
+.price{font:700 clamp(44px,6vw,60px)/1 "Space Grotesk",sans-serif;white-space:nowrap}
+.price small{font-size:18px;font-weight:500;opacity:.8}
+.plan ul{margin:0;padding-left:20px;display:grid;gap:6px}
+.plan .sub{opacity:.85;margin:0}
+</style>
+<section class="band pricing" id="pricing">
+  <div class="wrap">
+    <h2>Simple pricing</h2>
+    <p class="lede">One flat price to build it. An optional monthly plan if you want me to host it and keep it updated.</p>
+    <div class="plans">
+      <div class="plan main">
+        <h3>Website build</h3>
+        <div class="price">$250 <small>one time</small></div>
+        <p class="sub">A custom site for your business, ready in about a week.</p>
+        <ul><li>Up to 5 sections or pages</li><li>Mobile-first design with tap-to-call</li><li>Services, hours, location and reviews</li><li>Contact or quote request form</li><li>Basic Google search setup</li><li>Two rounds of revisions</li></ul>
+      </div>
+      <div class="plan">
+        <h3>Hosting &amp; updates</h3>
+        <div class="price">$25 <small>/ month</small></div>
+        <p class="sub">Optional. Cancel anytime.</p>
+        <ul><li>Fast, secure hosting with SSL</li><li>Small text, photo and hours updates</li><li>I fix it if anything breaks</li><li>Custom domain setup (domain billed at cost)</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px;margin-top:32px}
+.step h3{font-size:22px;margin-bottom:8px}
+.step h3::before{content:"";display:block;width:36px;height:6px;border-radius:3px;background:var(--co);margin-bottom:14px}
+.step p{margin:0;color:var(--soft)}
+</style>
+<section class="band" id="how">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<style>
+.about{background:var(--co);color:#fff}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,5vw,64px);align-items:start}
+.about p{margin:0 0 14px;font-size:17px;opacity:.95}
+@media(max-width:760px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band about" id="about">
+  <div class="wrap">
+    <h2>Local, and easy to reach</h2>
+    <div>
+      <p>I'm Esteban Abarca, a Buena Park local and business student. I started Abarca Web Design because a lot of great neighborhood businesses have hundreds of five-star reviews and no website to send people to.</p>
+      <p>You deal with me directly. No contracts, no call center, and no surprise fees.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.pol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px;margin-top:24px}
+.pol h3{font-size:20px;margin-bottom:6px}
+.pol p{margin:0;color:var(--soft)}
+</style>
+<section class="band" id="policies">
+  <div class="wrap">
+    <h2>Policies</h2>
+    <div class="pol">
+      <div><h3>Payment</h3><p>Payments are processed securely by Stripe. The build fee is due once you approve your mockup and want to move forward.</p></div>
+      <div><h3>Refunds</h3><p>If you're not happy with the design before your site goes live, you get the build fee back in full. After launch, the build fee is non-refundable.</p></div>
+      <div><h3>Cancellation</h3><p>The monthly plan can be canceled anytime by call, text or email. It stops at the end of the current billing month, with no partial-month refunds.</p></div>
+      <div><h3>Ownership</h3><p>Your content and your domain are yours. If you cancel hosting, I'll send you your site files.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--tint)}
+.cl{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.cl a.btn{background:var(--co);color:#fff}
+.cl a.btn.out{background:transparent;color:var(--ink);border:2px solid var(--line)}
+footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;border-top:1px solid var(--line)}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <h2>Want to see your business online?</h2>
+    <p class="lede">Call, text or email with your business name. I'll send a free mockup, usually within two days.</p>
+    <div class="cl">
+      <a class="btn" href="tel:+17147251141">(714) 725-1141</a>
+      <a class="btn out" href="mailto:littleabarca@icloud.com">littleabarca@icloud.com</a>
+    </div>
+  </div>
+</section>
+<footer>
+  <div>© 2026 Abarca Web Design · Buena Park, California</div>
+  <div>Owner: Esteban Abarca</div>
+</footer>
+
+<script>
+{
+const feats=[["Built for phones","Most of your customers find you on a phone. Every site I build is designed for small screens first."],["Tap to call","A big call button on every screen, so a visitor becomes a phone call in one tap."],["Your real reviews","Your best Google reviews on display, so new customers trust you before they call."],["Show up on Google","Basic search setup so people looking for your service in your area can find you."],["Hours and directions","Always-current hours, your address and a map link, right where people look for them."],["Quote requests","A simple form that sends customer requests straight to your phone or email."]];
+document.getElementById('feats').innerHTML=feats.map(([h,p])=>`<div class="card"><h3>${h}</h3><p>${p}</p></div>`).join('');
+const steps=[["Free mockup","Send me your business name. I build a preview of your site from your public info and send it to you."],["You approve","We go over it together and make changes. You pay only once you want to move forward."],["You're live","I launch it on your domain and keep it running, or hand you the files. Your choice."]];
+document.getElementById('steps').innerHTML=steps.map(([h,p])=>`<div class="step"><h3>${h}</h3><p>${p}</p></div>`).join('');
+}
+</script>
+</body>
+</html>

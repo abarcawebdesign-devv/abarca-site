@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Floof Dog and Cat Grooming</title>
+<style>
+:root{--c1:#6b3fa0;--c2:#f2a7c3;--ink:#16181d;--soft:#5a6070;--bg:#fff;--tint:#f4f5f7}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;font:16px/1.6 "Helvetica Neue",Arial,system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.01em}
+.w{max-width:1120px;margin:0 auto}
+.b{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:12px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:16px}
+.demo{background:#111;color:#eee;text-align:center;font-size:13px;padding:7px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px max(5vw,16px);background:var(--c1);color:#fff}
+nav b{font-size:20px}
+nav a{color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
+.hero{background:var(--c1);color:#fff;padding-top:clamp(20px,3vw,40px)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,66px);font-weight:800}
+.hero p{font-size:19px;opacity:.92;margin:16px 0 0;max-width:30em}
+.pill{display:inline-block;background:rgba(255,255,255,.14);padding:6px 14px;border-radius:99px;font-size:14px;font-weight:600;margin-bottom:18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.call{background:var(--c2);color:#111}
+.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.7)}
+.card{background:#fff;color:var(--ink);border-radius:20px;padding:24px;box-shadow:0 24px 50px rgba(0,0,0,.28)}
+.card h3{font-size:22px;margin-bottom:12px}
+.card label{display:block;font-size:13px;font-weight:700;color:var(--soft);margin-top:10px}
+.card .f{height:44px;border:1px solid #dcdfe6;border-radius:10px;margin-top:4px;background:#fafbfc}
+.card .btn{width:100%;margin-top:16px;background:var(--c1);color:#fff}
+@media(max-width:760px){.hero .w{grid-template-columns:1fr}}
+h2{font-size:clamp(30px,4vw,42px)}
+.lede{color:var(--soft);margin:10px 0 0;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:28px}
+.s{background:var(--tint);border-radius:16px;padding:22px;border-top:5px solid var(--c2)}
+.s h3{font-size:20px;margin-bottom:6px}.s p{margin:0;color:var(--soft)}
+.pay{background:var(--tint)}
+.pay .w{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+.pay .btn{background:var(--c1);color:#fff}
+@media(max-width:700px){.pay .w{grid-template-columns:1fr}}
+.contact .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px}
+.contact h3{font-size:18px;color:var(--c1);margin-bottom:6px}.contact p{margin:0}
+footer{background:var(--c1);color:#fff;opacity:.95;font-size:14px;padding:22px max(5vw,16px);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+</head>
+<body>
+<div class="demo">Sample website made for Floof Dog and Cat Grooming by Abarca Web Design. Not live yet.</div>
+<nav><b>Floof Dog and Cat Grooming</b><a href="tel:+16035220106">603-522-0106</a></nav>
+<header class="hero b">
+  <div class="w">
+    <div>
+      <span class="pill">Serving Sanbornville, NH and nearby</span>
+      <h1>Floof Dog and Cat Grooming</h1>
+      <p>Grooming for dogs and cats in Sanbornville, NH. Call, text or request a quote right from your phone.</p>
+      <div class="cta"><a class="btn call" href="tel:+16035220106">Call 603-522-0106</a><a class="btn ghost" href="#quote">Request a quote</a></div>
+    </div>
+    <div class="card" id="quote">
+      <h3>Get a quote</h3>
+      <label>Name</label><div class="f"></div>
+      <label>Phone</label><div class="f"></div>
+      <label>What do you need?</label><div class="f"></div>
+      <a class="btn" href="#quote">Send request</a>
+    </div>
+  </div>
+</header>
+<section class="b">
+  <div class="w">
+    <h2>What we do</h2>
+    <p class="lede">Sample service list. Swap in your exact services and prices.</p>
+    <div class="grid"><div class="s"><h3>Dog grooming</h3><p>Baths, haircuts and full grooms.</p></div><div class="s"><h3>Cat grooming</h3><p>Gentle grooming for cats too.</p></div><div class="s"><h3>Nails and ears</h3><p>Quick add-ons or stand-alone visits.</p></div><div class="s"><h3>Book ahead</h3><p>Request an appointment right from your phone.</p></div></div>
+  </div>
+</section>
+<section class="b pay">
+  <div class="w">
+    <div><h2>Pay your invoice online</h2><p class="lede">Customers can pay by card from their phone, so you get paid faster.</p></div>
+    <a class="btn" href="#">Pay now</a>
+  </div>
+</section>
+<section class="b contact">
+  <div class="w">
+    <div><h3>Call or text</h3><p><a href="tel:+16035220106">603-522-0106</a></p></div>
+    <div><h3>Email</h3><p>floofgroomingnh@gmail.com</p></div>
+    <div><h3>Service area</h3><p>Sanbornville, NH and surrounding towns</p></div>
+    <div><h3>Reviews</h3><p>Your best customer reviews go here.</p></div>
+  </div>
+</section>
+<footer><div>© 2026 Floof Dog and Cat Grooming</div><div>Sample design by Abarca Web Design</div></footer>
+</body>
+</html>
