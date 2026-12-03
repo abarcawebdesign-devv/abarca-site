@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Checkout · Abarca Web Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#12141c;--soft:#4b5163;--co:#2747d8;--lime:#c6f432;--tint:#eef1fd;--line:#dde2f2}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--tint);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+nav{background:var(--co);color:#fff;padding:16px max(5vw,16px)}
+nav a{font:700 20px "Space Grotesk",sans-serif;color:#fff;text-decoration:none}nav b{color:var(--lime)}
+main{max-width:920px;margin:0 auto;padding:clamp(32px,6vw,64px) max(5vw,16px)}
+h1{font-size:clamp(32px,5vw,46px)}
+.lede{color:var(--soft);font-size:18px;margin:12px 0 0;max-width:36em}
+.base{margin-top:28px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+.base b{font:700 28px "Space Grotesk",sans-serif;white-space:nowrap}
+.base span{color:var(--soft)}
+h2{font-size:24px;margin:34px 0 0}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:16px}
+.opt{background:#fff;border:2px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.opt.rec{border-color:var(--co);box-shadow:0 18px 40px rgba(39,71,216,.15)}
+.pill{align-self:flex-start;background:var(--co);color:#fff;font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px}
+.opt h3{font-size:22px}
+.total{font:700 34px "Space Grotesk",sans-serif;white-space:nowrap}.total small{font:500 15px Inter,sans-serif;color:var(--soft)}
+.opt ul{margin:0;padding:0;list-style:none;display:grid;gap:6px;color:var(--soft)}
+.opt li::before{content:"✓";color:var(--co);font-weight:700;margin-right:8px}
+.btn{margin-top:auto;display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px}
+.rec .btn{background:var(--lime);color:#12141c}.opt:not(.rec) .btn{background:var(--co);color:#fff}
+.btn:focus-visible{outline:3px solid var(--co);outline-offset:3px}
+.note{margin-top:28px;color:var(--soft);font-size:15px}
+</style>
+</head>
+<body>
+<nav><a href="../">Abarca <b>Web Design</b></a></nav>
+<main>
+  <h1>Let's get your website live</h1>
+  <p class="lede">Your website build is $250. Then pick whether you want me to keep it online and updated for you.</p>
+  <div class="base"><div><b>$250</b> <span>one time</span></div><span>Your finished website, live within 72 hours</span></div>
+  <h2>Choose your option</h2>
+  <div class="opts">
+    <div class="opt rec">
+      <span class="pill">Recommended</span>
+      <h3>Website + hosting &amp; updates</h3>
+      <div class="total">$250 <small>today, then $25/month</small></div>
+      <ul><li>I keep your site online and fast</li><li>Need new prices, hours or photos? Email me and it's done</li><li>If anything breaks, I fix it</li><li>Cancel anytime</li></ul>
+      <a class="btn" href="https://buy.stripe.com/cNi14o3KPgZS6M27m524001">Choose this option</a>
+    </div>
+    <div class="opt">
+      <h3>Website only</h3>
+      <div class="total">$250 <small>one time</small></div>
+      <ul><li>Your finished website</li><li>I send you your site files and simple steps to keep it online yourself</li><li>Updates after launch not included</li><li>You can add the monthly plan anytime</li></ul>
+      <a class="btn" href="https://buy.stripe.com/aFa00k0yD9xqb2icGp24002">Choose this option</a>
+    </div>
+  </div>
+  <p class="note">Payments are handled securely by Stripe. I never see your card number. Questions first? Email abarcawebdesign@gmail.com.</p>
+</main>
+</body>
+</html>
