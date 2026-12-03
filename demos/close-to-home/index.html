@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Close to Home | Altamont, TN</title>
+<meta name="description" content="Biscuits, burgers, BLTs, sweet tea and fresh lemonade, cooked fresh by a family that knows your name.">
+<style>
+:root{--c1:#1f4e5f;--c2:#f2b134;--bg2:#f3f6f4;--ink:#1a1a1a;--soft:#555b66}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+h1,h2,h3{line-height:1.1;margin:0;letter-spacing:-.015em}
+a{color:var(--c1)}
+.w{max-width:1140px;margin:0 auto}
+.b{padding:clamp(44px,6vw,84px) max(5vw,16px)}
+.demo{background:#111;color:#ddd;text-align:center;font-size:12.5px;padding:6px 12px}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid #eee}
+nav{padding:0 max(5vw,16px)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.logo{font-weight:800;font-size:19px;color:var(--c1);text-decoration:none;line-height:1.15}
+.links{display:flex;gap:22px;align-items:center}
+.links a{text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}
+.links .btn{color:#fff}
+@media(max-width:820px){.links a:not(.btn){display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:16px;font-family:inherit}
+.solid{background:var(--c1);color:#fff}
+.accent{background:var(--c2);color:#1a1a1a}
+.line{background:transparent;color:var(--c1);box-shadow:inset 0 0 0 2px var(--c1)}
+.links .btn{min-height:42px;padding:0 18px;background:var(--c1)}
+.hero{background:var(--bg2);padding-top:clamp(28px,4vw,56px)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,60px);align-items:center}
+.tag{display:inline-block;background:#fff;color:var(--c1);padding:6px 14px;border-radius:99px;font-size:14px;font-weight:700;margin-bottom:18px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.hero h1{font-size:clamp(36px,5.4vw,62px);font-weight:850;color:#111}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:var(--soft);margin:18px 0 0;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.art{border-radius:28px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.35);aspect-ratio:6/5;background:#fff}
+.art svg{display:block;width:100%;height:100%}
+@media(max-width:820px){.hero .w{grid-template-columns:1fr}}
+.hero .w.st{display:block}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(32px,4vw,56px);background:#fff;border-radius:20px;padding:18px;box-shadow:0 10px 30px -12px rgba(0,0,0,.18)}
+.stats div{text-align:center;padding:6px}
+.stats b{display:block;font-size:clamp(17px,2.2vw,26px);color:var(--c1);line-height:1.1}
+.stats span{font-size:14px;color:var(--soft)}
+h2{font-size:clamp(28px,3.8vw,42px)}
+.lede{color:var(--soft);margin:10px 0 0;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:30px}
+.s{background:#fff;border:1px solid #eee;border-radius:20px;padding:24px;transition:transform .2s,box-shadow .2s}
+.s:hover{transform:translateY(-3px);box-shadow:0 14px 30px -14px rgba(0,0,0,.25)}
+.ic{width:42px;height:42px;padding:9px;border-radius:12px;background:var(--bg2);fill:none;stroke:var(--c1);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}
+.s h3{font-size:19px;margin-bottom:6px}.s p{margin:0;color:var(--soft)}
+.rev{background:var(--c1);color:#fff}
+.rev .lede{color:rgba(255,255,255,.8)}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:28px}
+figure{margin:0;background:rgba(255,255,255,.1);border-radius:18px;padding:22px}
+.stars{color:var(--c2);letter-spacing:2px}
+blockquote{margin:10px 0 12px;font-size:18px;font-weight:600;line-height:1.4}
+figcaption{font-size:14px;opacity:.75}
+.band{background:var(--bg2)}
+.bw{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+@media(max-width:700px){.bw{grid-template-columns:1fr}}
+.fw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+@media(max-width:820px){.fw{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #eee;border-radius:22px;padding:24px;box-shadow:0 20px 40px -20px rgba(0,0,0,.25)}
+.card label{display:block;font-size:14px;font-weight:700;color:var(--soft);margin-bottom:12px}
+.card input,.card textarea{display:block;width:100%;margin-top:5px;font:inherit;padding:12px;border:1px solid #d9dce2;border-radius:12px;background:#fafbfc}
+.card .btn{width:100%}
+.contact{border-top:1px solid #eee}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;margin-top:24px}
+.cg h3{font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--c1);margin-bottom:6px}.cg p{margin:0;overflow-wrap:anywhere}
+footer{background:#111;color:#bbb;font-size:14px}
+footer{padding:0 max(5vw,16px)}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding:22px 0}
+.mcall{display:none}
+@media(max-width:700px){.mcall{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;box-shadow:0 10px 30px rgba(0,0,0,.35)}footer{padding-bottom:70px}}
+</style>
+</head>
+<body>
+<div class="demo">Sample site made for Close to Home by Abarca Web Design</div>
+<nav><div class="w"><a class="logo" href="#">Close to Home</a><div class="links"><a href="#menu">Menu</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><a class="btn" href="tel:+19312350340">Call</a></div></div></nav>
+<header class="hero b">
+ <div class="w">
+  <div>
+   <span class="tag">Family-owned in Altamont</span>
+   <h1>Made to order. Never under a heat lamp.</h1>
+   <p>Biscuits, burgers, BLTs, sweet tea and fresh lemonade, cooked fresh by a family that knows your name.</p>
+   <div class="cta"><a class="btn solid" href="tel:+19312350340">Call (931) 235-0340</a><a class="btn line" href="#menu">See the menu</a></div>
+  </div>
+  <div class="art"><svg viewBox="0 0 480 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration for Close to Home"><defs><linearGradient id="skbiscuit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6e6"/><stop offset="1" stop-color="#ffe9c2"/></linearGradient></defs><rect width="480" height="400" fill="url(#skbiscuit)"/><circle cx="90" cy="80" r="46" fill="#f2b134" opacity=".55"/><g transform="translate(350 70)"><ellipse cx="40" cy="60" rx="46" ry="30" fill="#e9b872"/><ellipse cx="40" cy="50" rx="44" ry="26" fill="#f3cf8f"/><ellipse cx="40" cy="46" rx="30" ry="12" fill="#fbe3b1"/></g><rect y="230" width="480" height="170" fill="#fff"/><rect x="0" y="230" width="20" height="170" fill="#1f4e5f" opacity=".18"/><rect x="40" y="230" width="20" height="170" fill="#1f4e5f" opacity=".18"/><rect x="80" y="230" width="20" height="170" fill="#1f4e5f" opacity=".18"/><rect x="120" y="230" width="20" height="170" fill="#1f4e5f" opacity=".18"/><rect x="160" y="230" width="20" height="170" fill="#1f4e5f" opacity=".18"/><rect x="200" y="230" width="20" height="170" fill="#1f4e5f" opacity=".18"/><rect x="240" y="230" width="20" height="170" fill="#1f4e5f" opacity=".18"/><rect x="280" y="230" width="20" height="170" fill="#1f4e5f" opacity=".18"/><rect x="320" y="230" width="20" height="170" fill="#1f4e5f" opacity=".18"/><rect x="360" y="230" width="20" height="170" fill="#1f4e5f" opacity=".18"/><rect x="400" y="230" width="20" height="170" fill="#1f4e5f" opacity=".18"/><rect x="440" y="230" width="20" height="170" fill="#1f4e5f" opacity=".18"/><rect x="0" y="230" width="480" height="20" fill="#1f4e5f" opacity=".18"/><rect x="0" y="270" width="480" height="20" fill="#1f4e5f" opacity=".18"/><rect x="0" y="310" width="480" height="20" fill="#1f4e5f" opacity=".18"/><rect x="0" y="350" width="480" height="20" fill="#1f4e5f" opacity=".18"/><rect x="0" y="390" width="480" height="20" fill="#1f4e5f" opacity=".18"/><ellipse cx="200" cy="300" rx="150" ry="58" fill="#dcd6cc"/><ellipse cx="200" cy="292" rx="146" ry="54" fill="#fff"/><ellipse cx="200" cy="292" rx="112" ry="38" fill="#f4f1ec"/><path d="M120 288 q10 -40 55 -34 q40 6 30 36 q-12 26 -50 22 q-40 -2 -35 -24z" fill="#c9832e"/><path d="M135 282 q12 -24 40 -22" stroke="#e6a84c" stroke-width="7" fill="none" stroke-linecap="round"/><ellipse cx="250" cy="282" rx="34" ry="16" fill="#3f6b2a"/><ellipse cx="244" cy="276" rx="20" ry="9" fill="#5d8c3a"/><ellipse cx="228" cy="306" rx="30" ry="12" fill="#f2c14e"/><ellipse cx="290" cy="300" rx="22" ry="11" fill="#7a9a3a"/><g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"><path d="M180 240 q-10 -18 0 -34 q10 -16 0 -34"/><path d="M200 234 q-10 -18 0 -34 q10 -16 0 -34"/><path d="M220 240 q-10 -18 0 -34 q10 -16 0 -34"/></g><g transform="translate(372 196)"><path d="M0 0 h56 l-7 110 h-42 z" fill="#c76a1e" opacity=".85"/><path d="M0 0 h56 l-2 22 h-52z" fill="#fff" opacity=".35"/><rect x="10" y="30" width="14" height="14" rx="3" fill="#fff" opacity=".6"/><rect x="28" y="48" width="14" height="14" rx="3" fill="#fff" opacity=".5"/><circle cx="50" cy="2" r="12" fill="#f5e663"/><path d="M38 -30 l6 60" stroke="#e33" stroke-width="5"/></g></svg></div>
+ </div>
+ <div class="w st"><div class="stats"><div><b>4.8</b><span>stars on Google</span></div><div><b>53</b><span>Google reviews</span></div><div><b>Family</b><span>owned and run</span></div></div></div>
+</header>
+<section class="b" id="menu"><div class="w"><h2>On the menu</h2><p class="lede">A few of the things people come back for.</p><div class="grid"><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M7 3v8a3 3 0 0 0 6 0V3M10 3v18M17 3c-2 2-2 7 0 9v9" /></svg><h3>Breakfast biscuits</h3><p>Fresh biscuits loaded the way you like them.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M7 3v8a3 3 0 0 0 6 0V3M10 3v18M17 3c-2 2-2 7 0 9v9" /></svg><h3>BLTs</h3><p>With a generous stack of bacon.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M7 3v8a3 3 0 0 0 6 0V3M10 3v18M17 3c-2 2-2 7 0 9v9" /></svg><h3>Burgers</h3><p>Cooked to order, hot off the grill.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M7 3v8a3 3 0 0 0 6 0V3M10 3v18M17 3c-2 2-2 7 0 9v9" /></svg><h3>Sweet tea and lemonade</h3><p>Fresh lemonade and real Southern sweet tea.</p></div></div></div></section>
+<section class="b rev" id="reviews"><div class="w"><h2>What customers say</h2><p class="lede">Highlights from public reviews.</p><div class="rgrid"><figure><div class="stars">★★★★★</div><blockquote>Friendly, family-owned staff.</blockquote><figcaption>Public review</figcaption></figure><figure><div class="stars">★★★★★</div><blockquote>Food is made to order, not kept under heat lamps.</blockquote><figcaption>Public review</figcaption></figure><figure><div class="stars">★★★★★</div><blockquote>Good biscuits and plenty of bacon on the BLT.</blockquote><figcaption>Public review</figcaption></figure><figure><div class="stars">★★★★★</div><blockquote>Clean, cozy, small-town feel.</blockquote><figcaption>Public review</figcaption></figure></div></div></section>
+<section class="b band"><div class="w bw"><div><h2>Call ahead for to-go orders</h2><p class="lede">Give us a call and your order will be ready when you get here.</p></div><a class="btn solid" href="tel:+19312350340">Call (931) 235-0340</a></div></section>
+
+<section class="b contact" id="contact"><div class="w"><h2>Find us</h2><div class="cg">
+<div><h3>Call</h3><p><a href="tel:+19312350340">(931) 235-0340</a></p></div>
+<div><h3>Visit</h3><p><a href="https://maps.google.com/?q=Close to Home 214 Fitchtown Rd, Altamont, TN" target="_blank" rel="noopener">214 Fitchtown Rd, Altamont, TN</a></p></div>
+<div><h3>Email</h3><p><a href="mailto:marie.mccarver72@gmail.com">marie.mccarver72@gmail.com</a></p></div>
+<div><h3>Facebook</h3><p><a href="https://www.facebook.com/closetohomealtamont/" target="_blank" rel="noopener">Follow for updates</a></p></div>
+</div></div></section>
+<footer><div class="w"><div>© 2026 Close to Home · Altamont, TN</div><div>Sample design by Abarca Web Design</div></div></footer>
+<a class="btn solid mcall" href="tel:+19312350340">Call (931) 235-0340</a>
+</body>
+</html>
