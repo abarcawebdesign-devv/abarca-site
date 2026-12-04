@@ -3,88 +3,115 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vic&#x27;s Tree Services</title>
-<style>
-:root{--c1:#1f5130;--c2:#c98a2b;--ink:#16181d;--soft:#5a6070;--bg:#fff;--tint:#f4f5f7}
+<title>Vic&#x27;s Tree Services | Rockford, MN</title>
+<meta name="description" content="Vic&#x27;s Tree Services trims trees, takes them down completely, grinds stumps and hauls everything away, so all you see when we leave is a clean yard.">
+<style>:root{--c1:#1f4d2c;--c2:#f0a23b;--bg2:#f3f0e6;--ink:#16181d;--soft:#545a66}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;font:16px/1.6 "Helvetica Neue",Arial,system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip}
-h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.01em}
-.w{max-width:1120px;margin:0 auto}
-.b{padding:clamp(36px,5vw,72px) max(5vw,16px)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:12px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:16px}
-.demo{background:#111;color:#eee;text-align:center;font-size:13px;padding:7px 12px}
-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px max(5vw,16px);background:var(--c1);color:#fff}
-nav b{font-size:20px}
-nav a{color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
-.hero{background:var(--c1);color:#fff;padding-top:clamp(20px,3vw,40px)}
-.hero .w{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero h1{font-size:clamp(40px,6vw,66px);font-weight:800}
-.hero p{font-size:19px;opacity:.92;margin:16px 0 0;max-width:30em}
-.pill{display:inline-block;background:rgba(255,255,255,.14);padding:6px 14px;border-radius:99px;font-size:14px;font-weight:600;margin-bottom:18px}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.call{background:var(--c2);color:#111}
-.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.7)}
-.card{background:#fff;color:var(--ink);border-radius:20px;padding:24px;box-shadow:0 24px 50px rgba(0,0,0,.28)}
-.card h3{font-size:22px;margin-bottom:12px}
-.card label{display:block;font-size:13px;font-weight:700;color:var(--soft);margin-top:10px}
-.card .f{height:44px;border:1px solid #dcdfe6;border-radius:10px;margin-top:4px;background:#fafbfc}
-.card .btn{width:100%;margin-top:16px;background:var(--c1);color:#fff}
-@media(max-width:760px){.hero .w{grid-template-columns:1fr}}
-h2{font-size:clamp(30px,4vw,42px)}
-.lede{color:var(--soft);margin:10px 0 0;font-size:17px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:28px}
-.s{background:var(--tint);border-radius:16px;padding:22px;border-top:5px solid var(--c2)}
-.s h3{font-size:20px;margin-bottom:6px}.s p{margin:0;color:var(--soft)}
-.pay{background:var(--tint)}
-.pay .w{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
-.pay .btn{background:var(--c1);color:#fff}
-@media(max-width:700px){.pay .w{grid-template-columns:1fr}}
-.contact .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px}
-.contact h3{font-size:18px;color:var(--c1);margin-bottom:6px}.contact p{margin:0}
-footer{background:var(--c1);color:#fff;opacity:.95;font-size:14px;padding:22px max(5vw,16px);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.015em}
+a{color:var(--c1)}
+.w{max-width:1140px;margin:0 auto}
+.b{padding:clamp(48px,6vw,88px) max(5vw,16px)}
+.demo{background:#111;color:#ddd;text-align:center;font-size:12.5px;padding:6px 12px}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.97);backdrop-filter:blur(6px);border-bottom:1px solid #eee;padding:0 max(5vw,16px)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:850;font-size:18px;color:var(--c1);text-decoration:none;line-height:1.1}
+.logo svg{width:36px;height:36px;flex:none}
+.links{display:flex;gap:22px;align-items:center}
+.links a{text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}
+.links .btn{color:#fff;min-height:42px;padding:0 20px;background:var(--c1)}
+@media(max-width:860px){.links a:not(.btn){display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:750;text-decoration:none;border:0;cursor:pointer;font-size:16px;font-family:inherit;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.solid{background:var(--c1);color:#fff}
+.accent{background:var(--c2);color:#14161a}
+.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.75)}
+.hero{background:var(--c1);color:#fff;padding:clamp(32px,5vw,72px) max(5vw,16px) clamp(36px,5vw,64px);position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:auto -10% -40% 40%;height:80%;background:radial-gradient(closest-side,rgba(255,255,255,.10),transparent);pointer-events:none}
+.hw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center;position:relative}
+.tag{display:inline-block;background:rgba(255,255,255,.14);color:#fff;padding:6px 14px;border-radius:99px;font-size:14px;font-weight:700;margin-bottom:18px}
+.hero h1{font-size:clamp(36px,5.2vw,62px);font-weight:850}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:rgba(255,255,255,.88);margin:18px 0 0;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.art{border-radius:28px;overflow:hidden;box-shadow:0 34px 70px -24px rgba(0,0,0,.55);aspect-ratio:6/5;background:#fff;border:6px solid rgba(255,255,255,.12)}
+.art svg{display:block;width:100%;height:100%}
+@media(max-width:860px){.hw{grid-template-columns:1fr}}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(32px,4vw,56px);background:#fff;color:var(--ink);border-radius:20px;padding:18px;box-shadow:0 16px 40px -16px rgba(0,0,0,.4);position:relative}
+.stats div{text-align:center;padding:6px}
+.stats b{display:block;font-size:clamp(17px,2.2vw,26px);color:var(--c1);line-height:1.15}
+.stats span{font-size:14px;color:var(--soft)}
+@media(max-width:520px){.stats{grid-template-columns:1fr}}
+.kick{display:block;text-transform:uppercase;letter-spacing:.1em;font-size:13px;font-weight:800;color:var(--c2);margin-bottom:8px;filter:brightness(.8)}
+h2{font-size:clamp(28px,3.8vw,42px)}
+.lede{color:var(--soft);margin:12px 0 0;font-size:17px;max-width:40em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:32px}
+.s{background:#fff;border:1px solid #ebedf0;border-radius:20px;padding:24px;transition:transform .2s,box-shadow .2s}
+.s:hover{transform:translateY(-3px);box-shadow:0 14px 30px -14px rgba(0,0,0,.25)}
+.ic{width:46px;height:46px;padding:10px;border-radius:14px;background:var(--bg2);fill:none;stroke:var(--c1);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.s h3{font-size:19px;margin-bottom:6px}.s p{margin:0;color:var(--soft)}
+.about{background:var(--bg2)}
+.aw{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,60px);align-items:center}
+@media(max-width:820px){.aw{grid-template-columns:1fr}}
+.checks{list-style:none;margin:0;padding:24px;background:#fff;border-radius:22px;box-shadow:0 20px 40px -22px rgba(0,0,0,.3)}
+.checks li{padding:12px 0 12px 36px;position:relative;font-weight:650;border-bottom:1px solid #f0f0f0}
+.checks li:last-child{border:0}
+.checks li:before{content:"";position:absolute;left:0;top:13px;width:22px;height:22px;border-radius:50%;background:var(--c1);box-shadow:inset 0 0 0 6px var(--c1),inset 0 0 0 11px #fff}
+.band{background:var(--c1);color:#fff}
+.band .lede{color:rgba(255,255,255,.82)}
+.band .btn{background:var(--c2);color:#14161a}
+.bw{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+@media(max-width:700px){.bw{grid-template-columns:1fr}}
+.fw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+@media(max-width:820px){.fw{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #eee;border-radius:22px;padding:24px;box-shadow:0 20px 40px -20px rgba(0,0,0,.25)}
+.card label{display:block;font-size:14px;font-weight:700;color:var(--soft);margin-bottom:12px}
+.card input,.card textarea{display:block;width:100%;margin-top:5px;font:inherit;padding:12px;border:1px solid #d9dce2;border-radius:12px;background:#fafbfc}
+.card .btn{width:100%}
+.contact{border-top:1px solid #eee}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;margin-top:24px}
+.cg h3{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--c1);margin-bottom:6px}.cg p{margin:0;overflow-wrap:anywhere;font-size:17px}
+footer{background:#111;color:#bbb;font-size:14px;padding:0 max(5vw,16px)}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding:22px 0}
+.mcall{display:none}
+@media(max-width:700px){.mcall{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;box-shadow:0 10px 30px rgba(0,0,0,.35)}footer{padding-bottom:76px}}
 </style>
 </head>
 <body>
-<div class="demo">Sample website made for Vic&#x27;s Tree Services by Abarca Web Design. Not live yet.</div>
-<nav><b>Vic&#x27;s Tree Services</b><a href="tel:+17633395912">763-339-5912</a></nav>
-<header class="hero b">
-  <div class="w">
-    <div>
-      <span class="pill">Serving Rockford, MN and nearby</span>
-      <h1>Vic&#x27;s Tree Services</h1>
-      <p>Tree trimming, removal and cleanup in Rockford, MN. Call, text or request a quote right from your phone.</p>
-      <div class="cta"><a class="btn call" href="tel:+17633395912">Call 763-339-5912</a><a class="btn ghost" href="#quote">Request a quote</a></div>
-    </div>
-    <div class="card" id="quote">
-      <h3>Get a quote</h3>
-      <label>Name</label><div class="f"></div>
-      <label>Phone</label><div class="f"></div>
-      <label>What do you need?</label><div class="f"></div>
-      <a class="btn" href="#quote">Send request</a>
-    </div>
+<div class="demo">Sample site made for Vic&#x27;s Tree Services by Abarca Web Design</div>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#1f4d2c"/><path d="M18 6l8 12h-5l6 8H9l6-8h-5z" fill="#f0a23b"/><rect x="16.5" y="26" width="3" height="5" fill="#fff"/></svg><span>Vic&#x27;s Tree Services</span></a><div class="links"><a href="#services">Services</a><a href="#quote">Free quote</a><a href="#contact">Contact</a><a class="btn" href="tel:+17633395912">Call</a></div></div></nav>
+<header class="hero">
+ <div class="w hw">
+  <div class="htxt">
+   <span class="tag">Tree service in Rockford, MN since 2018</span>
+   <h1>Trimming, removals and stump grinding, cleaned up right.</h1>
+   <p>Vic&#x27;s Tree Services trims trees, takes them down completely, grinds stumps and hauls everything away, so all you see when we leave is a clean yard.</p>
+   <div class="cta"><a class="btn accent" href="tel:+17633395912">Call 763-339-5912</a><a class="btn ghost" href="#quote">Get a free quote</a></div>
   </div>
+  <div class="art"><svg viewBox="0 0 480 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a tree crew trimming a large tree">
+<defs><linearGradient id="vs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd9a0"/><stop offset=".55" stop-color="#fbe9cf"/><stop offset="1" stop-color="#eef3e6"/></linearGradient></defs>
+<rect width="480" height="400" fill="url(#vs)"/>
+<circle cx="90" cy="90" r="38" fill="#ffb347" opacity=".85"/>
+<g fill="#7d9a7a" opacity=".55"><path d="M0 250 l20-60 20 60z"/><path d="M30 250 l24-74 24 74z"/><path d="M70 250 l18-52 18 52z"/><path d="M190 250 l22-66 22 66z"/><path d="M225 250 l18-50 18 50z"/></g>
+<rect y="248" width="480" height="152" fill="#6f9a4c"/>
+<path d="M0 300 Q120 280 240 300 T480 296 V400 H0Z" fill="#5f8a40"/>
+<g><rect x="330" y="120" width="30" height="150" fill="#6b4a2f"/><path d="M345 170 L300 130 M345 150 L395 110 M345 200 L400 175" stroke="#6b4a2f" stroke-width="12" stroke-linecap="round"/>
+<circle cx="345" cy="95" r="62" fill="#2f6b34"/><circle cx="295" cy="120" r="40" fill="#3c7d3b"/><circle cx="400" cy="112" r="44" fill="#2a5e2f"/><circle cx="350" cy="55" r="36" fill="#3f8440"/></g>
+<line x1="395" y1="40" x2="395" y2="190" stroke="#f2f2f2" stroke-width="2"/>
+<g transform="translate(386 178)"><rect x="-1" y="0" width="20" height="26" rx="5" fill="#e07a1f"/><circle cx="9" cy="-8" r="9" fill="#d9a47a"/><path d="M-1 -12 a10 9 0 0 1 20 0z" fill="#ffd23f"/><rect x="0" y="26" width="7" height="20" fill="#2f3b4a"/><rect x="11" y="26" width="7" height="20" fill="#2f3b4a"/><rect x="18" y="8" width="22" height="8" rx="2" fill="#c0392b"/><rect x="38" y="10" width="18" height="4" fill="#8a8f98"/></g>
+<g transform="translate(40 262)"><rect x="0" y="0" width="150" height="56" rx="8" fill="#e07a1f"/><rect x="104" y="-34" width="62" height="56" rx="8" fill="#f08a2a"/><rect x="116" y="-26" width="38" height="24" rx="4" fill="#cfe7f5"/><rect x="0" y="-18" width="104" height="22" rx="4" fill="#8b5a33"/><g fill="#a8743f"><circle cx="16" cy="-20" r="10"/><circle cx="36" cy="-24" r="12"/><circle cx="60" cy="-20" r="10"/><circle cx="84" cy="-24" r="11"/></g><circle cx="30" cy="58" r="14" fill="#23272e"/><circle cx="30" cy="58" r="5" fill="#9aa0a8"/><circle cx="130" cy="58" r="14" fill="#23272e"/><circle cx="130" cy="58" r="5" fill="#9aa0a8"/><text x="10" y="34" font-family="Arial,sans-serif" font-weight="800" font-size="17" fill="#fff">VIC&#x27;S TREE</text></g>
+<g transform="translate(230 318)"><ellipse cx="0" cy="0" rx="34" ry="12" fill="#d7b07a"/><ellipse cx="0" cy="0" rx="22" ry="8" fill="none" stroke="#b88a52" stroke-width="2"/><ellipse cx="0" cy="0" rx="11" ry="4" fill="none" stroke="#b88a52" stroke-width="2"/><path d="M-34 0 v16 a34 12 0 0 0 68 0 V0" fill="#8b5a33"/></g>
+<g transform="translate(300 330)"><rect x="0" y="0" width="70" height="18" rx="9" fill="#a8743f"/><rect x="10" y="-16" width="60" height="18" rx="9" fill="#b98550"/><circle cx="70" cy="9" r="9" fill="#d7b07a"/><circle cx="70" cy="-7" r="9" fill="#d7b07a"/></g>
+</svg></div>
+ </div>
+ <div class="w"><div class="stats"><div><b>Since 2018</b><span>family-run</span></div><div><b>Mon to Sat</b><span>most of the year</span></div><div><b>Rockford</b><span>and nearby towns</span></div></div></div>
 </header>
-<section class="b">
-  <div class="w">
-    <h2>What we do</h2>
-    <p class="lede">Sample service list. Swap in your exact services and prices.</p>
-    <div class="grid"><div class="s"><h3>Tree removal</h3><p>Safe takedowns, including trees close to houses and lines.</p></div><div class="s"><h3>Trimming and pruning</h3><p>Shape trees, clear branches off roofs and driveways.</p></div><div class="s"><h3>Storm cleanup</h3><p>Downed limbs and trees cleared after bad weather.</p></div><div class="s"><h3>Stump grinding</h3><p>Stumps ground down so the yard is usable again.</p></div></div>
-  </div>
-</section>
-<section class="b pay">
-  <div class="w">
-    <div><h2>Pay your invoice online</h2><p class="lede">Customers can pay by card from their phone, so you get paid faster.</p></div>
-    <a class="btn" href="#">Pay now</a>
-  </div>
-</section>
-<section class="b contact">
-  <div class="w">
-    <div><h3>Call or text</h3><p><a href="tel:+17633395912">763-339-5912</a></p></div>
-    <div><h3>Email</h3><p>vptreeservice@gmail.com</p></div>
-    <div><h3>Service area</h3><p>Rockford, MN and surrounding towns</p></div>
-    <div><h3>Reviews</h3><p>Your best customer reviews go here.</p></div>
-  </div>
-</section>
-<footer><div>© 2026 Vic&#x27;s Tree Services</div><div>Sample design by Abarca Web Design</div></footer>
+<section class="b" id="services"><div class="w"><span class="kick">What we do</span><h2>Everything your trees need</h2><p class="lede">From one overgrown branch to a full takedown. Tell us what&#x27;s going on and we&#x27;ll give you a straight quote.</p><div class="grid"><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M3 17l10-10 4 4-10 10H3z"/><path d="M14 6l2-2 4 4-2 2"/></svg><h3>Tree trimming</h3><p>Clear branches off the roof, driveway and power lines, and keep trees healthy and shaped.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M12 2l6 9h-4l5 7H5l5-7H6z"/><path d="M12 18v4"/></svg><h3>Full tree removal</h3><p>Complete takedowns, including tight spots close to the house.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><ellipse cx="12" cy="8" rx="7" ry="3"/><path d="M5 8v8c0 1.7 3.1 3 7 3s7-1.3 7-3V8"/><path d="M12 8v0"/></svg><h3>Stump grinding</h3><p>Stumps ground down so you can mow, plant or build over the spot.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><rect x="2" y="7" width="12" height="9" rx="1"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><h3>Haul away and cleanup</h3><p>We haul off the wood and debris and clean up before we go.</p></div></div></div></section>
+<section class="b about"><div class="w aw"><div><span class="kick">Local and family-run</span><h2>Started by Vic and his wife in 2018</h2><p class="lede">Vic&#x27;s Tree Services is a Rockford family business. Vic&#x27;s wife grew up in Rockford and teaches at the middle school, so this is our town too. We work Monday through Saturday most of the year, weather permitting.</p></div><ul class="checks"><li>Quick quotes, just call</li><li>Cleanup and haul-away included</li><li>Proud Rockford River Days sponsor</li><li>Serving Rockford, Greenfield and nearby</li></ul></div></section>
+<section class="b band"><div class="w bw"><div><h2>Pay your invoice online</h2><p class="lede">Pay by card from your phone in under a minute. No checks, no waiting.</p></div><a class="btn solid" href="#">Pay now</a></div></section>
+<section class="b" id="quote"><div class="w fw"><div><span class="kick">Free quote</span><h2>Tell us about your trees</h2><p class="lede">Send a quick message and we&#x27;ll get back to you. Or just call <a href="tel:+17633395912">763-339-5912</a>.</p></div><form class="card" onsubmit="event.preventDefault();this.innerHTML='<h3>Thanks! This is a sample form.</h3>'"><label>Name<input required></label><label>Phone<input type="tel" required></label><label>Town<input></label><label>What needs done? (trim, removal, stump...)<textarea rows="3"></textarea></label><button class="btn solid" type="submit">Send request</button></form></div></section>
+<section class="b contact" id="contact"><div class="w"><h2>Get in touch</h2><div class="cg"><div><h3>Call</h3><p><a href="tel:+17633395912">763-339-5912</a></p></div><div><h3>Email</h3><p><a href="mailto:vptreeservice@gmail.com">vptreeservice@gmail.com</a></p></div><div><h3>Area</h3><p><a href="https://maps.google.com/?q=Rockford,+MN" target="_blank" rel="noopener">Rockford, MN and nearby</a></p></div><div><h3>Hours</h3><p><a href="#quote">Mon to Sat, weather permitting</a></p></div></div></div></section>
+<footer><div class="w"><div>&copy; 2026 Vic&#x27;s Tree Services &middot; Rockford, MN</div><div>Sample design by Abarca Web Design</div></div></footer>
+<a class="btn accent mcall" href="tel:+17633395912">Call 763-339-5912</a>
 </body>
 </html>

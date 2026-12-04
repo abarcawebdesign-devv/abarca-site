@@ -3,88 +3,115 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Howe Two Lawncare and Landscaping</title>
-<style>
-:root{--c1:#2f6b2a;--c2:#e3b23c;--ink:#16181d;--soft:#5a6070;--bg:#fff;--tint:#f4f5f7}
+<title>Howe Two Lawncare &amp; Landscaping | Sanbornville, NH</title>
+<meta name="description" content="Howe Two Lawncare &amp; Landscaping keeps lawns sharp and yards looking good across Sanbornville, Wakefield and the towns around them.">
+<style>:root{--c1:#24502f;--c2:#f2b632;--bg2:#eef4e8;--ink:#16181d;--soft:#545a66}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;font:16px/1.6 "Helvetica Neue",Arial,system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip}
-h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.01em}
-.w{max-width:1120px;margin:0 auto}
-.b{padding:clamp(36px,5vw,72px) max(5vw,16px)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:12px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:16px}
-.demo{background:#111;color:#eee;text-align:center;font-size:13px;padding:7px 12px}
-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px max(5vw,16px);background:var(--c1);color:#fff}
-nav b{font-size:20px}
-nav a{color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
-.hero{background:var(--c1);color:#fff;padding-top:clamp(20px,3vw,40px)}
-.hero .w{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero h1{font-size:clamp(40px,6vw,66px);font-weight:800}
-.hero p{font-size:19px;opacity:.92;margin:16px 0 0;max-width:30em}
-.pill{display:inline-block;background:rgba(255,255,255,.14);padding:6px 14px;border-radius:99px;font-size:14px;font-weight:600;margin-bottom:18px}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.call{background:var(--c2);color:#111}
-.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.7)}
-.card{background:#fff;color:var(--ink);border-radius:20px;padding:24px;box-shadow:0 24px 50px rgba(0,0,0,.28)}
-.card h3{font-size:22px;margin-bottom:12px}
-.card label{display:block;font-size:13px;font-weight:700;color:var(--soft);margin-top:10px}
-.card .f{height:44px;border:1px solid #dcdfe6;border-radius:10px;margin-top:4px;background:#fafbfc}
-.card .btn{width:100%;margin-top:16px;background:var(--c1);color:#fff}
-@media(max-width:760px){.hero .w{grid-template-columns:1fr}}
-h2{font-size:clamp(30px,4vw,42px)}
-.lede{color:var(--soft);margin:10px 0 0;font-size:17px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:28px}
-.s{background:var(--tint);border-radius:16px;padding:22px;border-top:5px solid var(--c2)}
-.s h3{font-size:20px;margin-bottom:6px}.s p{margin:0;color:var(--soft)}
-.pay{background:var(--tint)}
-.pay .w{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
-.pay .btn{background:var(--c1);color:#fff}
-@media(max-width:700px){.pay .w{grid-template-columns:1fr}}
-.contact .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px}
-.contact h3{font-size:18px;color:var(--c1);margin-bottom:6px}.contact p{margin:0}
-footer{background:var(--c1);color:#fff;opacity:.95;font-size:14px;padding:22px max(5vw,16px);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.015em}
+a{color:var(--c1)}
+.w{max-width:1140px;margin:0 auto}
+.b{padding:clamp(48px,6vw,88px) max(5vw,16px)}
+.demo{background:#111;color:#ddd;text-align:center;font-size:12.5px;padding:6px 12px}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.97);backdrop-filter:blur(6px);border-bottom:1px solid #eee;padding:0 max(5vw,16px)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:850;font-size:18px;color:var(--c1);text-decoration:none;line-height:1.1}
+.logo svg{width:36px;height:36px;flex:none}
+.links{display:flex;gap:22px;align-items:center}
+.links a{text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}
+.links .btn{color:#fff;min-height:42px;padding:0 20px;background:var(--c1)}
+@media(max-width:860px){.links a:not(.btn){display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:750;text-decoration:none;border:0;cursor:pointer;font-size:16px;font-family:inherit;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.solid{background:var(--c1);color:#fff}
+.accent{background:var(--c2);color:#14161a}
+.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.75)}
+.hero{background:var(--c1);color:#fff;padding:clamp(32px,5vw,72px) max(5vw,16px) clamp(36px,5vw,64px);position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:auto -10% -40% 40%;height:80%;background:radial-gradient(closest-side,rgba(255,255,255,.10),transparent);pointer-events:none}
+.hw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center;position:relative}
+.tag{display:inline-block;background:rgba(255,255,255,.14);color:#fff;padding:6px 14px;border-radius:99px;font-size:14px;font-weight:700;margin-bottom:18px}
+.hero h1{font-size:clamp(36px,5.2vw,62px);font-weight:850}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:rgba(255,255,255,.88);margin:18px 0 0;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.art{border-radius:28px;overflow:hidden;box-shadow:0 34px 70px -24px rgba(0,0,0,.55);aspect-ratio:6/5;background:#fff;border:6px solid rgba(255,255,255,.12)}
+.art svg{display:block;width:100%;height:100%}
+@media(max-width:860px){.hw{grid-template-columns:1fr}}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(32px,4vw,56px);background:#fff;color:var(--ink);border-radius:20px;padding:18px;box-shadow:0 16px 40px -16px rgba(0,0,0,.4);position:relative}
+.stats div{text-align:center;padding:6px}
+.stats b{display:block;font-size:clamp(17px,2.2vw,26px);color:var(--c1);line-height:1.15}
+.stats span{font-size:14px;color:var(--soft)}
+@media(max-width:520px){.stats{grid-template-columns:1fr}}
+.kick{display:block;text-transform:uppercase;letter-spacing:.1em;font-size:13px;font-weight:800;color:var(--c2);margin-bottom:8px;filter:brightness(.8)}
+h2{font-size:clamp(28px,3.8vw,42px)}
+.lede{color:var(--soft);margin:12px 0 0;font-size:17px;max-width:40em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:32px}
+.s{background:#fff;border:1px solid #ebedf0;border-radius:20px;padding:24px;transition:transform .2s,box-shadow .2s}
+.s:hover{transform:translateY(-3px);box-shadow:0 14px 30px -14px rgba(0,0,0,.25)}
+.ic{width:46px;height:46px;padding:10px;border-radius:14px;background:var(--bg2);fill:none;stroke:var(--c1);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.s h3{font-size:19px;margin-bottom:6px}.s p{margin:0;color:var(--soft)}
+.about{background:var(--bg2)}
+.aw{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,60px);align-items:center}
+@media(max-width:820px){.aw{grid-template-columns:1fr}}
+.checks{list-style:none;margin:0;padding:24px;background:#fff;border-radius:22px;box-shadow:0 20px 40px -22px rgba(0,0,0,.3)}
+.checks li{padding:12px 0 12px 36px;position:relative;font-weight:650;border-bottom:1px solid #f0f0f0}
+.checks li:last-child{border:0}
+.checks li:before{content:"";position:absolute;left:0;top:13px;width:22px;height:22px;border-radius:50%;background:var(--c1);box-shadow:inset 0 0 0 6px var(--c1),inset 0 0 0 11px #fff}
+.band{background:var(--c1);color:#fff}
+.band .lede{color:rgba(255,255,255,.82)}
+.band .btn{background:var(--c2);color:#14161a}
+.bw{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+@media(max-width:700px){.bw{grid-template-columns:1fr}}
+.fw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+@media(max-width:820px){.fw{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #eee;border-radius:22px;padding:24px;box-shadow:0 20px 40px -20px rgba(0,0,0,.25)}
+.card label{display:block;font-size:14px;font-weight:700;color:var(--soft);margin-bottom:12px}
+.card input,.card textarea{display:block;width:100%;margin-top:5px;font:inherit;padding:12px;border:1px solid #d9dce2;border-radius:12px;background:#fafbfc}
+.card .btn{width:100%}
+.contact{border-top:1px solid #eee}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;margin-top:24px}
+.cg h3{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--c1);margin-bottom:6px}.cg p{margin:0;overflow-wrap:anywhere;font-size:17px}
+footer{background:#111;color:#bbb;font-size:14px;padding:0 max(5vw,16px)}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding:22px 0}
+.mcall{display:none}
+@media(max-width:700px){.mcall{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;box-shadow:0 10px 30px rgba(0,0,0,.35)}footer{padding-bottom:76px}}
 </style>
 </head>
 <body>
-<div class="demo">Sample website made for Howe Two Lawncare and Landscaping by Abarca Web Design. Not live yet.</div>
-<nav><b>Howe Two Lawncare and Landscaping</b><a href="tel:+16033874629">603-387-4629</a></nav>
-<header class="hero b">
-  <div class="w">
-    <div>
-      <span class="pill">Serving Sanbornville, NH and nearby</span>
-      <h1>Howe Two Lawncare and Landscaping</h1>
-      <p>Lawn care and landscaping in Sanbornville, NH. Call, text or request a quote right from your phone.</p>
-      <div class="cta"><a class="btn call" href="tel:+16033874629">Call 603-387-4629</a><a class="btn ghost" href="#quote">Request a quote</a></div>
-    </div>
-    <div class="card" id="quote">
-      <h3>Get a quote</h3>
-      <label>Name</label><div class="f"></div>
-      <label>Phone</label><div class="f"></div>
-      <label>What do you need?</label><div class="f"></div>
-      <a class="btn" href="#quote">Send request</a>
-    </div>
+<div class="demo">Sample site made for Howe Two Lawncare &amp; Landscaping by Abarca Web Design</div>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#24502f"/><path d="M7 26c0-10 7-16 22-16 0 10-7 17-20 17" fill="#f2b632"/><path d="M8 27l10-9" stroke="#24502f" stroke-width="2"/></svg><span>Howe Two Lawncare &amp; Landscaping</span></a><div class="links"><a href="#services">Services</a><a href="#quote">Free quote</a><a href="#contact">Contact</a><a class="btn" href="tel:+16033874629">Call</a></div></div></nav>
+<header class="hero">
+ <div class="w hw">
+  <div class="htxt">
+   <span class="tag">Lawn care and landscaping in Sanbornville and Wakefield</span>
+   <h1>A yard you&#x27;re proud to pull into.</h1>
+   <p>Howe Two Lawncare &amp; Landscaping keeps lawns sharp and yards looking good across Sanbornville, Wakefield and the towns around them.</p>
+   <div class="cta"><a class="btn accent" href="tel:+16033874629">Call 603-387-4629</a><a class="btn ghost" href="#quote">Get a free quote</a></div>
   </div>
+  <div class="art"><svg viewBox="0 0 480 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a freshly mowed lawn in front of a New England house">
+<defs><linearGradient id="ls" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3f7"/><stop offset="1" stop-color="#eef8fd"/></linearGradient></defs>
+<rect width="480" height="400" fill="url(#ls)"/>
+<g fill="#fff" opacity=".9"><ellipse cx="380" cy="60" rx="40" ry="14"/><ellipse cx="410" cy="52" rx="26" ry="12"/><ellipse cx="110" cy="44" rx="30" ry="10"/></g>
+<path d="M0 200 Q80 130 170 170 T330 150 T480 175 V240 H0Z" fill="#7fa385"/>
+<path d="M0 220 Q100 180 220 205 T480 200 V260 H0Z" fill="#5f8f5f"/>
+<g fill="#2e5c37"><path d="M20 230 l14-50 14 50z"/><path d="M44 230 l12-40 12 40z"/><path d="M430 228 l14-50 14 50z"/><path d="M452 228 l11-36 11 36z"/></g>
+<g transform="translate(150 120)"><path d="M0 70 L90 10 L180 70Z" fill="#3b3f46"/><rect x="12" y="68" width="156" height="92" fill="#f4efe4"/><rect x="12" y="68" width="156" height="6" fill="#d8cfbd"/><rect x="76" y="104" width="30" height="56" fill="#7a2e2e"/><g fill="#cfe7f5" stroke="#fff" stroke-width="3"><rect x="28" y="92" width="34" height="30"/><rect x="120" y="92" width="34" height="30"/></g><rect x="130" y="22" width="16" height="34" fill="#8a4b3a"/></g>
+<rect y="268" width="480" height="132" fill="#5d9b3f"/>
+<g fill="#6fb04c"><path d="M0 268 L60 268 L20 400 L-40 400Z"/><path d="M120 268 L180 268 L160 400 L100 400Z"/><path d="M240 268 L300 268 L300 400 L240 400Z"/><path d="M360 268 L420 268 L440 400 L380 400Z"/><path d="M480 268 L540 268 L580 400 L520 400Z"/></g>
+<rect x="140" y="270" width="200" height="16" rx="6" fill="#6b4a2f"/>
+<g fill="#2f6b34"><circle cx="160" cy="268" r="14"/><circle cx="190" cy="266" r="16"/><circle cx="290" cy="266" r="16"/><circle cx="320" cy="268" r="14"/></g>
+<g><circle cx="215" cy="270" r="5" fill="#f5c84b"/><circle cx="230" cy="266" r="5" fill="#e86a8a"/><circle cx="250" cy="270" r="5" fill="#f5c84b"/><circle cx="265" cy="266" r="5" fill="#e86a8a"/></g>
+<g transform="translate(300 320)"><path d="M0 10 h70 l10 -24 h-60z" fill="#f2b632"/><rect x="0" y="10" width="80" height="16" rx="6" fill="#d99a1a"/><circle cx="12" cy="30" r="10" fill="#23272e"/><circle cx="68" cy="30" r="10" fill="#23272e"/><rect x="26" y="-30" width="10" height="20" rx="3" fill="#3b3f46"/><circle cx="31" cy="-38" r="12" fill="#2b5f8f"/><circle cx="31" cy="-58" r="10" fill="#d9a47a"/><path d="M20 -60 a11 9 0 0 1 22 0z" fill="#2e5c37"/></g>
+</svg></div>
+ </div>
+ <div class="w"><div class="stats"><div><b>Local LLC</b><span>Sanbornville, NH</span></div><div><b>Lawn care</b><span>and landscaping</span></div><div><b>Wakefield</b><span>Chamber member</span></div></div></div>
 </header>
-<section class="b">
-  <div class="w">
-    <h2>What we do</h2>
-    <p class="lede">Sample service list. Swap in your exact services and prices.</p>
-    <div class="grid"><div class="s"><h3>Mowing</h3><p>Weekly or every-other-week lawn mowing.</p></div><div class="s"><h3>Spring and fall cleanups</h3><p>Leaves, brush and beds cleaned up.</p></div><div class="s"><h3>Landscaping</h3><p>Mulch, plantings and garden beds.</p></div><div class="s"><h3>Property care</h3><p>Keep the whole yard looking sharp all season.</p></div></div>
-  </div>
-</section>
-<section class="b pay">
-  <div class="w">
-    <div><h2>Pay your invoice online</h2><p class="lede">Customers can pay by card from their phone, so you get paid faster.</p></div>
-    <a class="btn" href="#">Pay now</a>
-  </div>
-</section>
-<section class="b contact">
-  <div class="w">
-    <div><h3>Call or text</h3><p><a href="tel:+16033874629">603-387-4629</a></p></div>
-    <div><h3>Email</h3><p>nicolehowetwo@yahoo.com</p></div>
-    <div><h3>Service area</h3><p>Sanbornville, NH and surrounding towns</p></div>
-    <div><h3>Reviews</h3><p>Your best customer reviews go here.</p></div>
-  </div>
-</section>
-<footer><div>© 2026 Howe Two Lawncare and Landscaping</div><div>Sample design by Abarca Web Design</div></footer>
+<section class="b" id="services"><div class="w"><span class="kick">What we do</span><h2>Lawn care and landscaping</h2><p class="lede">A sample list to start. We&#x27;ll match it to exactly what Howe Two offers.</p><div class="grid"><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M3 15h14l2-5h-4"/><circle cx="6" cy="18" r="2"/><circle cx="15" cy="18" r="2"/><path d="M15 10l3-6"/></svg><h3>Lawn mowing</h3><p>Weekly or every-other-week mowing, trimming and edging.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 19c0-9 6-14 15-14 0 9-5 15-14 15"/><path d="M5 19l8-8"/></svg><h3>Spring and fall cleanups</h3><p>Leaves, sticks and beds cleaned up for the season.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M14 4l6 6"/><path d="M17 7l-7 7"/><path d="M10 14l-5 1-1 5 5-1z"/></svg><h3>Landscaping</h3><p>New beds, plantings, mulch and stone.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><circle cx="12" cy="9" r="3"/><path d="M12 12v9M9 17c-2 0-4-1-4-3M15 17c2 0 4-1 4-3"/></svg><h3>Bed and shrub care</h3><p>Weeding, pruning and fresh mulch to keep things tidy.</p></div></div></div></section>
+<section class="b about"><div class="w aw"><div><span class="kick">Local, not a franchise</span><h2>Run by Nicole Howe, right here in Sanbornville</h2><p class="lede">Howe Two is a local lawn care and landscaping company and a member of the Greater Wakefield Chamber of Commerce. One call gets you a real quote from people who know the area.</p></div><ul class="checks"><li>Quick quotes</li><li>Spring and fall cleanups</li><li>Greater Wakefield Chamber member</li><li>Pay your invoice online</li></ul></div></section>
+<section class="b band"><div class="w bw"><div><h2>Pay your invoice online</h2><p class="lede">Pay by card from your phone in under a minute. No checks, no waiting.</p></div><a class="btn solid" href="#">Pay now</a></div></section>
+<section class="b" id="quote"><div class="w fw"><div><span class="kick">Free quote</span><h2>Get a quote for your yard</h2><p class="lede">Send a quick message and we&#x27;ll get back to you. Or just call <a href="tel:+16033874629">603-387-4629</a>.</p></div><form class="card" onsubmit="event.preventDefault();this.innerHTML='<h3>Thanks! This is a sample form.</h3>'"><label>Name<input required></label><label>Phone<input type="tel" required></label><label>Town<input></label><label>What would you like done?<textarea rows="3"></textarea></label><button class="btn solid" type="submit">Send request</button></form></div></section>
+<section class="b contact" id="contact"><div class="w"><h2>Get in touch</h2><div class="cg"><div><h3>Call</h3><p><a href="tel:+16033874629">603-387-4629</a></p></div><div><h3>Email</h3><p><a href="mailto:nicolehowetwo@yahoo.com">nicolehowetwo@yahoo.com</a></p></div><div><h3>Mail</h3><p><a href="https://maps.google.com/?q=Sanbornville,+NH" target="_blank" rel="noopener">PO Box 447, Sanbornville, NH 03872</a></p></div><div><h3>Area</h3><p><a href="https://maps.google.com/?q=Wakefield,+NH" target="_blank" rel="noopener">Sanbornville, Wakefield and nearby</a></p></div></div></div></section>
+<footer><div class="w"><div>&copy; 2026 Howe Two Lawncare &amp; Landscaping &middot; Sanbornville, NH</div><div>Sample design by Abarca Web Design</div></div></footer>
+<a class="btn accent mcall" href="tel:+16033874629">Call 603-387-4629</a>
 </body>
 </html>
