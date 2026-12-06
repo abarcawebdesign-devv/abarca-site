@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sidelines Sports Bar + Grill | Sabetha, KS</title>
+<meta name="description" content="Your bar and grill on Main Street in Sabetha. Eat in, or call ahead and grab it to go.">
+<style>
+:root{--c1:#14324a;--c2:#f4a300;--bg2:#eef3f7;--ink:#1a1a1a;--soft:#555b66}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+h1,h2,h3{line-height:1.1;margin:0;letter-spacing:-.015em}
+a{color:var(--c1)}
+.w{max-width:1140px;margin:0 auto}
+.b{padding:clamp(44px,6vw,84px) max(5vw,16px)}
+.demo{background:#111;color:#ddd;text-align:center;font-size:12.5px;padding:6px 12px}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid #eee}
+nav{padding:0 max(5vw,16px)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.logo{font-weight:800;font-size:19px;color:var(--c1);text-decoration:none;line-height:1.15}
+.links{display:flex;gap:22px;align-items:center}
+.links a{text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}
+.links .btn{color:#fff}
+@media(max-width:820px){.links a:not(.btn){display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:16px;font-family:inherit}
+.solid{background:var(--c1);color:#fff}
+.accent{background:var(--c2);color:#1a1a1a}
+.line{background:transparent;color:var(--c1);box-shadow:inset 0 0 0 2px var(--c1)}
+.links .btn{min-height:42px;padding:0 18px;background:var(--c1)}
+.hero{background:var(--bg2);padding-top:clamp(28px,4vw,56px)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,60px);align-items:center}
+.tag{display:inline-block;background:#fff;color:var(--c1);padding:6px 14px;border-radius:99px;font-size:14px;font-weight:700;margin-bottom:18px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.hero h1{font-size:clamp(36px,5.4vw,62px);font-weight:850;color:#111}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:var(--soft);margin:18px 0 0;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.art{border-radius:28px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.35);aspect-ratio:6/5;background:#fff}
+.art svg{display:block;width:100%;height:100%}
+@media(max-width:820px){.hero .w{grid-template-columns:1fr}}
+.hero .w.st{display:block}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(32px,4vw,56px);background:#fff;border-radius:20px;padding:18px;box-shadow:0 10px 30px -12px rgba(0,0,0,.18)}
+.stats div{text-align:center;padding:6px}
+.stats b{display:block;font-size:clamp(17px,2.2vw,26px);color:var(--c1);line-height:1.1}
+.stats span{font-size:14px;color:var(--soft)}
+h2{font-size:clamp(28px,3.8vw,42px)}
+.lede{color:var(--soft);margin:10px 0 0;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:30px}
+.s{background:#fff;border:1px solid #eee;border-radius:20px;padding:24px;transition:transform .2s,box-shadow .2s}
+.s:hover{transform:translateY(-3px);box-shadow:0 14px 30px -14px rgba(0,0,0,.25)}
+.ic{width:42px;height:42px;padding:9px;border-radius:12px;background:var(--bg2);fill:none;stroke:var(--c1);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}
+.s h3{font-size:19px;margin-bottom:6px}.s p{margin:0;color:var(--soft)}
+.rev{background:var(--c1);color:#fff}
+.rev .lede{color:rgba(255,255,255,.8)}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:28px}
+figure{margin:0;background:rgba(255,255,255,.1);border-radius:18px;padding:22px}
+.stars{color:var(--c2);letter-spacing:2px}
+blockquote{margin:10px 0 12px;font-size:18px;font-weight:600;line-height:1.4}
+figcaption{font-size:14px;opacity:.75}
+.band{background:var(--bg2)}
+.bw{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+@media(max-width:700px){.bw{grid-template-columns:1fr}}
+.fw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+@media(max-width:820px){.fw{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #eee;border-radius:22px;padding:24px;box-shadow:0 20px 40px -20px rgba(0,0,0,.25)}
+.card label{display:block;font-size:14px;font-weight:700;color:var(--soft);margin-bottom:12px}
+.card input,.card textarea{display:block;width:100%;margin-top:5px;font:inherit;padding:12px;border:1px solid #d9dce2;border-radius:12px;background:#fafbfc}
+.card .btn{width:100%}
+.contact{border-top:1px solid #eee}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;margin-top:24px}
+.cg h3{font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--c1);margin-bottom:6px}.cg p{margin:0;overflow-wrap:anywhere}
+footer{background:#111;color:#bbb;font-size:14px}
+footer{padding:0 max(5vw,16px)}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding:22px 0}
+.mcall{display:none}
+@media(max-width:700px){.mcall{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;box-shadow:0 10px 30px rgba(0,0,0,.35)}footer{padding-bottom:70px}}
+
+
+</style>
+</head>
+<body>
+<div class="demo">Sample site made for Sidelines Sports Bar + Grill by Abarca Web Design</div>
+<nav><div class="w"><a class="logo" href="#">Sidelines Sports Bar + Grill</a><div class="links"><a href="#services">Menu</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><a class="btn" href="tel:+17852842978">Call</a></div></div></nav>
+<header class="hero b">
+ <div class="w">
+  <div>
+   <span class="tag">On Main Street in Sabetha</span>
+   <h1>Good food, cold drinks, and the game on.</h1>
+   <p>Your bar and grill on Main Street in Sabetha. Eat in, or call ahead and grab it to go.</p>
+   <div class="cta"><a class="btn solid" href="tel:+17852842978">Call (785) 284-2978</a><a class="btn line" href="#quote">Order to go</a></div>
+  </div>
+  <div class="art"><svg viewBox="0 0 480 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Sports bar illustration"><defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14324a"/><stop offset="1" stop-color="#14324a"/></linearGradient></defs><rect width="480" height="400" fill="url(#sk)"/><rect width="480" height="400" fill="#14324a"/><rect x="0" y="280" width="480" height="120" fill="#6b4329"/><rect x="0" y="270" width="480" height="16" fill="#8a5a3b"/>
+<rect x="60" y="40" width="200" height="120" rx="8" fill="#111"/><rect x="70" y="50" width="180" height="100" fill="#2e8b3e"/><path d="M160 50 v100" stroke="#fff" stroke-width="2" opacity=".7"/><circle cx="160" cy="100" r="18" fill="none" stroke="#fff" stroke-width="2" opacity=".7"/>
+<ellipse cx="120" cy="96" rx="12" ry="7" fill="#7a4b2a" transform="rotate(-25 120 96)"/><path d="M114 96 h12" stroke="#fff" stroke-width="2" transform="rotate(-25 120 96)"/>
+<rect x="290" y="40" width="150" height="90" rx="8" fill="#111"/><rect x="298" y="48" width="134" height="74" fill="#2a5fa8"/><rect x="330" y="70" width="70" height="30" rx="4" fill="#f4a300"/><text x="365" y="91" text-anchor="middle" font-family="Arial Black,Arial" font-weight="900" font-size="16" fill="#14324a">GAME</text>
+<path d="M110 250 a50 30 0 0 1 100 0z" fill="#d98e3a"/><rect x="104" y="250" width="112" height="10" rx="4" fill="#5a9e3a"/><rect x="104" y="260" width="112" height="12" rx="4" fill="#7a3b1e"/><path d="M104 272 h112 a8 8 0 0 1 -8 8 h-96 a8 8 0 0 1 -8 -8z" fill="#d98e3a"/>
+<g fill="#f2d16b"><circle cx="132" cy="232" r="2.5"/><circle cx="150" cy="226" r="2.5"/><circle cx="170" cy="230" r="2.5"/><circle cx="190" cy="228" r="2.5"/></g>
+<rect x="300" y="170" width="60" height="100" rx="8" fill="#f4a300" opacity=".95"/><rect x="300" y="170" width="60" height="22" rx="8" fill="#fff"/><path d="M360 195 q26 0 24 28 q-2 24 -24 22" fill="none" stroke="#e8e8e8" stroke-width="9"/>
+<g fill="#f2c14e"><rect x="400" y="236" width="10" height="34" rx="3" transform="rotate(-12 405 253)"/><rect x="414" y="232" width="10" height="38" rx="3"/><rect x="428" y="236" width="10" height="34" rx="3" transform="rotate(12 433 253)"/></g><path d="M392 262 h56 l-8 18 h-40z" fill="#c0392b"/></svg></div>
+ </div>
+ <div class="w st"><div class="stats"><div><b>Open daily</b><span>from 11am</span></div><div><b>Late</b><span>till 2am Fri and Sat</span></div><div><b>To-go</b><span>call ahead</span></div></div></div>
+</header>
+<section class="b" id="services"><div class="w"><h2>Eat, drink, watch</h2><p class="lede">Call ahead for to-go orders.</p><div class="grid"><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M3 11h18a9 9 0 0 1-18 0zM7 7c0-2 2-2 2-4M12 7c0-2 2-2 2-4"/></svg><h3>Grill</h3><p>Hot food from the kitchen.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h2a2 2 0 0 1 0 4h-2M8 3v2M12 3v2"/></svg><h3>Drinks</h3><p>Cold drinks at the bar.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg><h3>Sports</h3><p>Catch the game with friends.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M2 7h11v9H2zM13 10h5l3 3v3h-8M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM17 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg><h3>To-go orders</h3><p>Call it in and pick it up.</p></div></div></div></section>
+<section class="b rev" id="reviews"><div class="w"><h2>What customers say</h2><p class="lede">Highlights from public reviews.</p><div class="rgrid"><figure><div class="stars">★★★★★</div><blockquote>The food is delicious.</blockquote><figcaption>Troy, review on P2Bars</figcaption></figure></div></div></section>
+<section class="b band"><div class="w bw"><div><h2>Pay online</h2><p class="lede">Customers can pay by card from their phone, so you get paid faster.</p></div><a class="btn solid" href="#">Pay now</a></div></section>
+<section class="b" id="quote"><div class="w fw"><div><h2>Order ahead or book a party</h2><p class="lede">Send a quick message and we'll get back to you. Or just call <a href="tel:+17852842978">(785) 284-2978</a>.</p></div><form class="card" onsubmit="event.preventDefault();this.innerHTML='<h3>Thanks! This is a sample form.</h3>'"><label>Name<input required></label><label>Phone<input type=tel required></label><label>What can we get you?<textarea rows="3"></textarea></label><button class="btn solid" type="submit">Send</button></form></div></section>
+<section class="b contact" id="contact"><div class="w"><h2>Find us</h2><div class="cg">
+<div><h3>Call</h3><p><a href="tel:+17852842978">785-284-2978</a></p></div><div><h3>Visit</h3><p><a href="https://maps.google.com/?q=Sidelines+Sports+Bar+1008+Main+Street%2C+Sabetha%2C+KS+66534" target="_blank" rel="noopener">1008 Main Street, Sabetha, KS 66534</a></p></div><div><h3>Hours</h3><p>Mon to Thu 11am to 11pm<br>Fri and Sat 11am to 2am<br>Sun 11am to 9pm</p></div><div><h3>Facebook</h3><p><a href="https://www.facebook.com/p/Sidelines-Sports-Bar-Grill-61573836989835/" target="_blank" rel="noopener">Follow for updates</a></p></div>
+</div></div></section>
+<footer><div class="w"><div>© 2026 Sidelines Sports Bar + Grill · Sabetha, KS</div><div>Sample design by Abarca Web Design</div></div></footer>
+<a class="btn solid mcall" href="tel:+17852842978">Call (785) 284-2978</a>
+</body>
+</html>
