@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hebert's Lawn Care & Snowplowing | Plattsburgh, NY</title>
+<meta name="description" content="Lawn care in summer and snow plowing in winter for Plattsburgh homes and businesses.">
+<style>
+:root{--c1:#2f6d32;--c2:#f2b632;--bg2:#eef5ea;--ink:#1a1a1a;--soft:#555b66;--hf:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--r:999px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+h1,h2,h3{line-height:1.1;margin:0;letter-spacing:-.015em;font-family:var(--hf)}
+a{color:var(--c1)}
+.w{max-width:1140px;margin:0 auto}
+.b{padding:clamp(44px,6vw,84px) max(5vw,16px)}
+.demo{background:#111;color:#ddd;text-align:center;font-size:12.5px;padding:6px 12px}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid #eee;padding:0 max(5vw,16px)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.logo{font-weight:800;font-size:19px;color:var(--c1);text-decoration:none;line-height:1.15;font-family:var(--hf);display:flex;align-items:center;gap:10px}
+.logo svg{width:34px;height:34px;flex:none}
+.logo small{display:block;font:600 12px/1.2 system-ui,sans-serif;color:var(--soft);letter-spacing:.04em;text-transform:uppercase}
+.links{display:flex;gap:22px;align-items:center}
+.links a{text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}
+@media(max-width:820px){.links a:not(.btn){display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:var(--r);font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:16px;font-family:inherit;text-align:center}
+.solid{background:var(--c1);color:#fff}
+.accent{background:var(--c2);color:#1a1a1a}
+.line{background:transparent;color:var(--c1);box-shadow:inset 0 0 0 2px var(--c1)}
+.links .btn{min-height:42px;padding:0 18px;background:var(--c1);color:#fff}
+.hero{background:var(--bg2);padding-top:clamp(28px,4vw,56px)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,60px);align-items:center}
+.tag{display:inline-block;background:#fff;color:var(--c1);padding:6px 14px;border-radius:99px;font-size:14px;font-weight:700;margin-bottom:18px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.hero h1{font-size:clamp(36px,5.2vw,60px);font-weight:850;color:#111}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:var(--soft);margin:18px 0 0;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.art{border-radius:28px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.35);aspect-ratio:6/5;background:#fff}
+.art svg{display:block;width:100%;height:100%}
+@media(max-width:820px){.hero .w{grid-template-columns:1fr}}
+.hero .w.st{display:block}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(32px,4vw,56px);background:#fff;border-radius:20px;padding:18px;box-shadow:0 10px 30px -12px rgba(0,0,0,.18)}
+.stats div{text-align:center;padding:6px}
+.stats b{display:block;font-size:clamp(17px,2.2vw,26px);color:var(--c1);line-height:1.1;font-family:var(--hf)}
+.stats span{font-size:14px;color:var(--soft)}
+h2{font-size:clamp(28px,3.8vw,42px)}
+.lede{color:var(--soft);margin:10px 0 0;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:30px}
+.s{background:#fff;border:1px solid #eee;border-radius:20px;padding:24px;transition:transform .2s,box-shadow .2s}
+.s:hover{transform:translateY(-3px);box-shadow:0 14px 30px -14px rgba(0,0,0,.25)}
+.ic{width:42px;height:42px;padding:9px;border-radius:12px;background:var(--bg2);fill:none;stroke:var(--c1);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}
+.s h3{font-size:19px;margin-bottom:6px}.s p{margin:0;color:var(--soft)}
+.price{float:right;font-weight:800;color:var(--c1)}
+.rev{background:var(--c1);color:#fff}
+.rev .lede{color:rgba(255,255,255,.8)}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:28px}
+figure{margin:0;background:rgba(255,255,255,.1);border-radius:18px;padding:22px}
+.stars{color:var(--c2);letter-spacing:2px}
+blockquote{margin:10px 0 12px;font-size:18px;font-weight:600;line-height:1.4}
+figcaption{font-size:14px;opacity:.75}
+.band{background:var(--bg2)}
+.bw{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+@media(max-width:700px){.bw{grid-template-columns:1fr}}
+.fw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+@media(max-width:820px){.fw{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #eee;border-radius:22px;padding:24px;box-shadow:0 20px 40px -20px rgba(0,0,0,.25)}
+.card label{display:block;font-size:14px;font-weight:700;color:var(--soft);margin-bottom:12px}
+.card input,.card textarea,.card select{display:block;width:100%;margin-top:5px;font:inherit;padding:12px;border:1px solid #d9dce2;border-radius:12px;background:#fafbfc}
+.card .btn{width:100%}
+.checks{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.checks li{display:flex;gap:10px;align-items:flex-start}
+.checks li:before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--c1) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/14px no-repeat}
+.contact{border-top:1px solid #eee}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;margin-top:24px}
+.cg h3{font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--c1);margin-bottom:6px;font-family:system-ui,sans-serif}.cg p{margin:0;overflow-wrap:anywhere}
+footer{background:#111;color:#bbb;font-size:14px;padding:0 max(5vw,16px)}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding:22px 0}
+.mcall{display:none}
+@media(max-width:700px){.mcall{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;box-shadow:0 10px 30px rgba(0,0,0,.35)}footer{padding-bottom:70px}}
+</style>
+</head>
+<body>
+<div class="demo">Sample site made for Hebert's Lawn Care & Snowplowing by Abarca Web Design</div>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 34 34"><circle cx="17" cy="17" r="17" fill="#2f6d32"/><path d="M9 21c0-7 4-11 12-11 0 8-4 12-12 11zM9 21l7-6" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M22 22l4 4M26 22l-4 4M24 21v6" stroke="#cfe9f7" stroke-width="1.8" stroke-linecap="round"/></svg><span>Hebert's Lawn Care & Snowplowing<small>Lawn care · Snow removal</small></span></a><div class="links"><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><a class="btn" href="tel:+15185782068">Call</a></div></div></nav>
+<header class="hero b">
+ <div class="w">
+  <div>
+   <span class="tag">Plattsburgh · lawn care and snow removal</span>
+   <h1>Lawn cut all summer. Driveway clear all winter.</h1>
+   <p>One local crew for every season. Jason Hebert and his team keep Plattsburgh homes and businesses looking sharp, from the first mow to the last snowbank.</p>
+   <div class="cta"><a class="btn solid" href="tel:+15185782068">Call (518) 578-2068</a><a class="btn line" href="#quote">Get a free estimate</a></div>
+  </div>
+  <div class="art"><svg viewBox="0 0 480 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration: a striped summer lawn with a mower beside a snowy driveway with a plow truck">
+<defs><linearGradient id="hs1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9dcf5"/><stop offset="1" stop-color="#eaf8ff"/></linearGradient>
+<linearGradient id="hs2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4d6a8c"/><stop offset="1" stop-color="#c9d8e8"/></linearGradient>
+<clipPath id="hl"><path d="M0 0H300L180 400H0Z"/></clipPath><clipPath id="hr"><path d="M300 0H480V400H180Z"/></clipPath></defs>
+<g clip-path="url(#hl)"><rect width="480" height="400" fill="url(#hs1)"/><circle cx="70" cy="62" r="30" fill="#ffd35c"/>
+<path d="M0 210 Q110 180 240 200 T480 196 V400 H0Z" fill="#5fa043"/>
+<g fill="#6fb24f"><path d="M0 240 L330 222 L330 248 L0 272Z"/><path d="M0 300 L330 276 L330 302 L0 334Z"/><path d="M0 362 L330 330 L330 356 L0 400Z"/></g>
+<rect x="34" y="128" width="16" height="84" rx="4" fill="#6b4a2b"/><circle cx="42" cy="118" r="34" fill="#2f6d32"/><circle cx="66" cy="140" r="24" fill="#3c8a3e"/>
+<g transform="translate(70 238)"><rect x="0" y="18" width="78" height="30" rx="8" fill="#c0392b"/><rect x="10" y="8" width="44" height="14" rx="5" fill="#962d22"/><path d="M72 22 L112 -26" stroke="#333" stroke-width="5" stroke-linecap="round"/><path d="M104 -30 h18" stroke="#333" stroke-width="6" stroke-linecap="round"/><circle cx="14" cy="50" r="11" fill="#222"/><circle cx="64" cy="50" r="11" fill="#222"/><circle cx="14" cy="50" r="4" fill="#aaa"/><circle cx="64" cy="50" r="4" fill="#aaa"/></g>
+<g fill="#2f6d32"><path d="M20 392l4-14 4 14M240 392l4-12 4 12M140 396l4-12 4 12"/></g></g>
+<g clip-path="url(#hr)"><rect width="480" height="400" fill="url(#hs2)"/>
+<path d="M150 210 Q300 185 480 200 V400 H150Z" fill="#f4f8fc"/><path d="M200 250 Q340 236 480 246 V400 H200Z" fill="#e3ecf5"/>
+<path d="M300 140 L360 100 L420 140 V205 H300Z" fill="#7a4b33"/><path d="M290 144 L360 92 L430 144" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round"/><rect x="345" y="165" width="26" height="40" fill="#3b2a1f"/><rect x="312" y="156" width="22" height="20" fill="#ffe39a"/><rect x="386" y="156" width="22" height="20" fill="#ffe39a"/>
+<path d="M330 400 L350 205 H372 L420 400Z" fill="#9aa7b4"/>
+<g transform="translate(300 272)"><rect x="0" y="10" width="110" height="42" rx="8" fill="#2f6d32"/><rect x="58" y="-18" width="52" height="34" rx="6" fill="#2f6d32"/><rect x="66" y="-12" width="36" height="20" rx="3" fill="#cfe9f7"/><rect x="-36" y="24" width="40" height="34" rx="4" fill="#f2b632" transform="skewX(-12)"/><rect x="74" y="-26" width="22" height="7" rx="3" fill="#f2b632"/><circle cx="24" cy="56" r="14" fill="#222"/><circle cx="90" cy="56" r="14" fill="#222"/><circle cx="24" cy="56" r="5" fill="#999"/><circle cx="90" cy="56" r="5" fill="#999"/></g>
+<g fill="#fff"><circle cx="330" cy="40" r="3"/><circle cx="380" cy="70" r="2.5"/><circle cx="440" cy="30" r="3"/><circle cx="460" cy="90" r="2"/><circle cx="270" cy="80" r="2.5"/><circle cx="410" cy="120" r="2"/><circle cx="250" cy="150" r="3"/><circle cx="460" cy="170" r="2.5"/><circle cx="300" cy="110" r="2"/></g></g>
+<path d="M300 0 L180 400" stroke="#fff" stroke-width="6"/></svg></div>
+ </div>
+ <div class="w st"><div class="stats"><div><b>4.9 ★</b><span>41 reviews on Angi</span></div><div><b>20 years</b><span>in business</span></div><div><b>Free</b><span>estimates</span></div></div></div>
+</header>
+<section class="b" id="services"><div class="w"><h2>What we do</h2><p class="lede">Residential and commercial properties, all year long.</p><div class="grid"><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M12 2v20M4 6l16 12M20 6 4 18M9 3l3 3 3-3M9 21l3-3 3 3"/></svg><h3>Snow plowing</h3><p>Driveways and lots plowed so you can get out in the morning.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M14 4l6 6M17 7l-8 8M6 15l3 3-3 3-4-4z"/></svg><h3>Snow removal</h3><p>Clearing and hauling snow for homes and businesses.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M3 17h13l3-6H8l-2-5H3M7 20a2 2 0 1 0 0-.01M17 20a2 2 0 1 0 0-.01"/></svg><h3>Lawn mowing</h3><p>Regular cuts and trimming to keep your yard neat.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M5 19C5 10 11 4 20 4c0 9-6 15-15 15zM5 19l8-8"/></svg><h3>Spring and fall cleanups</h3><p>Leaf removal and seasonal cleanups.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M2 7h11v9H2zM13 10h4l3 3v3h-7M6 19a2 2 0 1 0 0-.01M17 19a2 2 0 1 0 0-.01"/></svg><h3>Mulch delivery</h3><p>Fresh mulch dropped off or spread for you.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M12 22v-6M7 16h10l-3-4h2l-4-6-4 6h2z"/></svg><h3>Hedges, stumps and grading</h3><p>Hedge and stump removal, driveway grading and gravel.</p></div></div></div></section>
+<section class="b band"><div class="w bw"><div><h2>Now booking winter plowing</h2><p class="lede">Get on the route before the next storm. Call or send a quick message with your address.</p></div><a class="btn accent" href="#quote">Save my spot</a></div></section>
+<section class="b rev" id="reviews"><div class="w"><h2>What customers say</h2><p class="lede">Highlights from public reviews on Angi (4.9 out of 5, 41 reviews).</p><div class="rgrid"><figure><div class="stars">★★★★★</div><blockquote>Fast response. Work often gets done the same day or the next.</blockquote><figcaption>Angi review highlight</figcaption></figure><figure><div class="stars">★★★★★</div><blockquote>Courteous, professional and knowledgeable.</blockquote><figcaption>Angi review highlight</figcaption></figure><figure><div class="stars">★★★★★</div><blockquote>Fair, reasonable prices for great work.</blockquote><figcaption>Angi review highlight</figcaption></figure></div></div></section>
+<section class="b band"><div class="w bw"><div><h2>Pay online</h2><p class="lede">Pay your plowing or lawn bill by card from your phone. No checks to mail.</p></div><a class="btn solid" href="#">Pay now</a></div></section>
+<section class="b" id="quote"><div class="w fw"><div><h2>Get a free estimate</h2><p class="lede">Tell us about your property and what you need. Or just call <a href="tel:+15185782068">(518) 578-2068</a>.</p></div><form class="card" action="mailto:heebz125@gmail.com" method="post" enctype="text/plain" onsubmit="event.preventDefault();this.innerHTML='<h3>Thanks! This is a sample form.</h3><p>On the real site this message goes straight to heebz125@gmail.com.</p>'"><label>Name<input name="name" required></label><label>Phone<input name="phone" type="tel" required></label><label>Address<input name="address"></label><label>What do you need?<select name="service"><option>Snow plowing</option><option>Lawn care</option><option>Cleanup</option><option>Something else</option></select></label><button class="btn solid" type="submit">Send</button></form></div></section>
+<section class="b contact" id="contact"><div class="w"><h2>Contact</h2><div class="cg"><div><h3>Call</h3><p><a href="tel:+15185782068">(518) 578-2068</a></p></div><div><h3>Email</h3><p><a href="mailto:heebz125@gmail.com">heebz125@gmail.com</a></p></div><div><h3>Based in</h3><p>Plattsburgh, NY 12901</p></div><div><h3>Facebook</h3><p><a href="https://www.facebook.com/p/Heberts-Lawn-Care-Snow-Plow-Removal-100077205360541" target="_blank" rel="noopener">Follow for updates</a></p></div></div></div></section>
+<footer><div class="w"><div>© 2026 Hebert's Lawn Care & Snowplowing · Plattsburgh, NY · <a href="tel:+15185782068" style="color:#ddd">(518) 578-2068</a></div><div>Sample site by Abarca Web Design</div></div></footer>
+<a class="btn solid mcall" href="tel:+15185782068">Call (518) 578-2068</a>
+</body>
+</html>

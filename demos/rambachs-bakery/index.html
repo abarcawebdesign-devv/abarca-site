@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rambach's Bakery & Fudge | Plattsburgh, NY</title>
+<meta name="description" content="Cakes, pastries, cookies and fudge on South Peru Street in Plattsburgh. Home of the famous Australian Teacake.">
+<style>
+:root{--c1:#9e3b50;--c2:#5a3825;--bg2:#fff4ec;--ink:#1a1a1a;--soft:#555b66;--hf:Georgia,"Times New Roman",serif;--r:16px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+h1,h2,h3{line-height:1.1;margin:0;letter-spacing:-.015em;font-family:var(--hf)}
+a{color:var(--c1)}
+.w{max-width:1140px;margin:0 auto}
+.b{padding:clamp(44px,6vw,84px) max(5vw,16px)}
+.demo{background:#111;color:#ddd;text-align:center;font-size:12.5px;padding:6px 12px}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid #eee;padding:0 max(5vw,16px)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.logo{font-weight:800;font-size:19px;color:var(--c1);text-decoration:none;line-height:1.15;font-family:var(--hf);display:flex;align-items:center;gap:10px}
+.logo svg{width:34px;height:34px;flex:none}
+.logo small{display:block;font:600 12px/1.2 system-ui,sans-serif;color:var(--soft);letter-spacing:.04em;text-transform:uppercase}
+.links{display:flex;gap:22px;align-items:center}
+.links a{text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}
+@media(max-width:820px){.links a:not(.btn){display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:var(--r);font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:16px;font-family:inherit;text-align:center}
+.solid{background:var(--c1);color:#fff}
+.accent{background:var(--c2);color:#fff}
+.line{background:transparent;color:var(--c1);box-shadow:inset 0 0 0 2px var(--c1)}
+.links .btn{min-height:42px;padding:0 18px;background:var(--c1);color:#fff}
+.hero{background:var(--bg2);padding-top:clamp(28px,4vw,56px)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,60px);align-items:center}
+.tag{display:inline-block;background:#fff;color:var(--c1);padding:6px 14px;border-radius:99px;font-size:14px;font-weight:700;margin-bottom:18px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.hero h1{font-size:clamp(36px,5.2vw,60px);font-weight:850;color:#111}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:var(--soft);margin:18px 0 0;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.art{border-radius:28px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.35);aspect-ratio:6/5;background:#fff}
+.art svg{display:block;width:100%;height:100%}
+@media(max-width:820px){.hero .w{grid-template-columns:1fr}}
+.hero .w.st{display:block}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(32px,4vw,56px);background:#fff;border-radius:20px;padding:18px;box-shadow:0 10px 30px -12px rgba(0,0,0,.18)}
+.stats div{text-align:center;padding:6px}
+.stats b{display:block;font-size:clamp(17px,2.2vw,26px);color:var(--c1);line-height:1.1;font-family:var(--hf)}
+.stats span{font-size:14px;color:var(--soft)}
+h2{font-size:clamp(28px,3.8vw,42px)}
+.lede{color:var(--soft);margin:10px 0 0;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:30px}
+.s{background:#fff;border:1px solid #eee;border-radius:20px;padding:24px;transition:transform .2s,box-shadow .2s}
+.s:hover{transform:translateY(-3px);box-shadow:0 14px 30px -14px rgba(0,0,0,.25)}
+.ic{width:42px;height:42px;padding:9px;border-radius:12px;background:var(--bg2);fill:none;stroke:var(--c1);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}
+.s h3{font-size:19px;margin-bottom:6px}.s p{margin:0;color:var(--soft)}
+.price{float:right;font-weight:800;color:var(--c1)}
+.rev{background:var(--c1);color:#fff}
+.rev .lede{color:rgba(255,255,255,.8)}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:28px}
+figure{margin:0;background:rgba(255,255,255,.1);border-radius:18px;padding:22px}
+.stars{color:var(--c2);letter-spacing:2px}
+blockquote{margin:10px 0 12px;font-size:18px;font-weight:600;line-height:1.4}
+figcaption{font-size:14px;opacity:.75}
+.band{background:var(--bg2)}
+.bw{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+@media(max-width:700px){.bw{grid-template-columns:1fr}}
+.fw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+@media(max-width:820px){.fw{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #eee;border-radius:22px;padding:24px;box-shadow:0 20px 40px -20px rgba(0,0,0,.25)}
+.card label{display:block;font-size:14px;font-weight:700;color:var(--soft);margin-bottom:12px}
+.card input,.card textarea,.card select{display:block;width:100%;margin-top:5px;font:inherit;padding:12px;border:1px solid #d9dce2;border-radius:12px;background:#fafbfc}
+.card .btn{width:100%}
+.checks{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.checks li{display:flex;gap:10px;align-items:flex-start}
+.checks li:before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--c1) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/14px no-repeat}
+.contact{border-top:1px solid #eee}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;margin-top:24px}
+.cg h3{font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--c1);margin-bottom:6px;font-family:system-ui,sans-serif}.cg p{margin:0;overflow-wrap:anywhere}
+footer{background:#111;color:#bbb;font-size:14px;padding:0 max(5vw,16px)}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding:22px 0}
+.mcall{display:none}
+@media(max-width:700px){.mcall{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;box-shadow:0 10px 30px rgba(0,0,0,.35)}footer{padding-bottom:70px}}
+.hero h1{color:#3b2416}.rev{background:#5a3825}.stars{color:#f7b2c0}</style>
+</head>
+<body>
+<div class="demo">Sample site made for Rambach's Bakery & Fudge by Abarca Web Design</div>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 34 34"><circle cx="17" cy="17" r="17" fill="#9e3b50"/><path d="M8 24h18M9 24v-6h16v6M11 18v-3h12v3M17 15v-3" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="17" cy="10" r="1.6" fill="#f7b2c0"/></svg><span>Rambach's Bakery & Fudge<small>South Peru Street · Plattsburgh</small></span></a><div class="links"><a href="#services">Our bakes</a><a href="#reviews">Reviews</a><a href="#contact">Visit</a><a class="btn" href="tel:+15185631721">Call</a></div></div></nav>
+<header class="hero b">
+ <div class="w">
+  <div>
+   <span class="tag">Home of the famous Australian Teacake</span>
+   <h1>Baked fresh on South Peru Street.</h1>
+   <p>Birthday and wedding cakes, pastries from around the world, butter cookies and homemade fudge. Plus the tea cake everyone talks about.</p>
+   <div class="cta"><a class="btn solid" href="tel:+15185631721">Call (518) 563-1721</a><a class="btn line" href="#quote">Order a cake</a></div>
+  </div>
+  <div class="art"><svg viewBox="0 0 480 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration: a bakery case with a tiered cake, tea cake, croissants, cookies and fudge">
+<defs><linearGradient id="rbw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbe3e6"/><stop offset="1" stop-color="#fff6ec"/></linearGradient></defs>
+<rect width="480" height="400" fill="url(#rbw)"/>
+<g fill="#b5485d" opacity=".12"><circle cx="40" cy="40" r="18"/><circle cx="120" cy="60" r="10"/><circle cx="440" cy="40" r="22"/><circle cx="380" cy="90" r="10"/></g>
+<path d="M0 0 H480 V34 Q460 54 440 34 Q420 54 400 34 Q380 54 360 34 Q340 54 320 34 Q300 54 280 34 Q260 54 240 34 Q220 54 200 34 Q180 54 160 34 Q140 54 120 34 Q100 54 80 34 Q60 54 40 34 Q20 54 0 34Z" fill="#b5485d"/>
+<path d="M0 34 Q20 54 40 34 Q60 54 80 34 Q100 54 120 34 Q140 54 160 34 Q180 54 200 34 Q220 54 240 34 Q260 54 280 34 Q300 54 320 34 Q340 54 360 34 Q380 54 400 34 Q420 54 440 34 Q460 54 480 34" stroke="#fff" stroke-width="3" fill="none"/>
+<g transform="translate(160 66)"><rect x="70" y="0" width="4" height="18" fill="#f2c14e"/><path d="M72 -6c4 4 0 8 0 8s-4-4 0-8z" fill="#ff8c42"/><rect x="40" y="18" width="64" height="40" rx="4" fill="#fff"/><path d="M40 26q8 8 16 0t16 0t16 0t16 0" stroke="#f7b2c0" stroke-width="5" fill="none"/><rect x="20" y="58" width="104" height="50" rx="4" fill="#fff"/><path d="M20 68q13 10 26 0t26 0t26 0t26 0" stroke="#f7b2c0" stroke-width="6" fill="none"/><rect x="0" y="108" width="144" height="58" rx="4" fill="#fff"/><path d="M0 118q18 12 36 0t36 0t36 0t36 0" stroke="#f7b2c0" stroke-width="7" fill="none"/><g fill="#b5485d"><circle cx="20" cy="146" r="5"/><circle cx="52" cy="146" r="5"/><circle cx="92" cy="146" r="5"/><circle cx="124" cy="146" r="5"/><circle cx="40" cy="88" r="4"/><circle cx="72" cy="88" r="4"/><circle cx="104" cy="88" r="4"/></g><ellipse cx="72" cy="168" rx="86" ry="8" fill="#d8c3b0"/></g>
+<rect x="20" y="246" width="440" height="140" rx="14" fill="#fff" stroke="#e8d5c4" stroke-width="3"/><rect x="20" y="246" width="440" height="20" rx="10" fill="#5a3825"/>
+<rect x="32" y="306" width="416" height="6" fill="#e8d5c4"/>
+<g transform="translate(46 272)"><rect x="0" y="6" width="90" height="26" rx="6" fill="#e9c08a"/><rect x="0" y="0" width="90" height="10" rx="5" fill="#fff"/><path d="M6 8q6 6 12 0t12 0t12 0t12 0t12 0t12 0t12 0" stroke="#fff" stroke-width="5" fill="none"/><g fill="#f7b2c0"><circle cx="20" cy="3" r="3"/><circle cx="46" cy="3" r="3"/><circle cx="72" cy="3" r="3"/></g></g>
+<g transform="translate(168 274)"><path d="M0 26 C6 6 22 0 36 0 S66 6 72 26 C62 30 54 24 50 18 C46 28 40 32 36 32 S26 28 22 18 C18 24 10 30 0 26Z" fill="#d9903d"/><path d="M22 18 C24 10 30 6 36 6 M50 18 C48 10 42 6 36 6" stroke="#a8641f" stroke-width="3" fill="none"/></g>
+<g transform="translate(270 278)"><g fill="#c98a4a"><circle cx="14" cy="14" r="14"/><circle cx="46" cy="14" r="14"/></g><g fill="#5a3825"><circle cx="10" cy="10" r="2.5"/><circle cx="18" cy="17" r="2.5"/><circle cx="42" cy="10" r="2.5"/><circle cx="50" cy="16" r="2.5"/><circle cx="12" cy="20" r="2"/></g></g>
+<g transform="translate(350 272)"><rect x="0" y="6" width="34" height="26" rx="3" fill="#5a3825"/><rect x="38" y="6" width="34" height="26" rx="3" fill="#7a4a30"/><path d="M0 12h34M38 12h34" stroke="#3b2416" stroke-width="2"/><g fill="#f4e3c9"><circle cx="54" cy="20" r="2"/><circle cx="62" cy="26" r="2"/></g></g>
+<g transform="translate(60 324)"><ellipse cx="40" cy="22" rx="42" ry="12" fill="#e8b46a"/><path d="M4 18 L40 8 L76 18" fill="#d1913b"/><path d="M10 14 Q40 2 70 14" stroke="#7a3d14" stroke-width="5" fill="none"/></g>
+<g transform="translate(186 340)"><path d="M0 30 L6 4 H50 L56 30Z" fill="#b5485d"/><path d="M8 6 q20-26 40 0Z" fill="#fff"/><path d="M12 2q8-8 16-4q8-6 16 2" stroke="#f7b2c0" stroke-width="5" fill="none"/><circle cx="28" cy="-10" r="4" fill="#d62839"/></g>
+<g transform="translate(290 326)"><rect x="0" y="4" width="128" height="26" rx="6" fill="#f2d3a1"/><path d="M8 10 L120 10 M8 18 L120 18 M8 26 L120 26" stroke="#c48a3a" stroke-width="3" stroke-dasharray="10 6"/></g>
+</svg></div>
+ </div>
+ <div class="w st"><div class="stats"><div><b>4.7 ★</b><span>307 Google reviews</span></div><div><b>Custom</b><span>birthday and wedding cakes</span></div><div><b>Gluten free</b><span>and sugar free options</span></div></div></div>
+</header>
+<section class="b" id="services"><div class="w"><h2>From our cases</h2><p class="lede">A taste of what's baked here. Call to check today's selection.</p><div class="grid"><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M4 21h16M5 21v-7h14v7M7 14v-3h10v3M12 11V8M12 5v.01M5 17c2 1 3-1 5 0s3 1 5 0 3-1 4 0"/></svg><h3>Australian Teacake</h3><p>Our famous tea cake. Light, not too sweet, with icing on top.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M4 10h16v11H4zM3 7h18v3H3zM12 7v14M12 7c-2-4-6-3-5 0M12 7c2-4 6-3 5 0"/></svg><h3>Birthday and wedding cakes</h3><p>Custom cakes, including gluten free or sugar free.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M3 15c2-6 6-9 9-9s7 3 9 9c-2 1-4 0-5-2-1 2-2 3-4 3s-3-1-4-3c-1 2-3 3-5 2z"/></svg><h3>International pastries</h3><p>German sweet specialties, stollen, Italian desserts, Greek baklava and babka.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M12 3a9 9 0 1 0 9 9 3 3 0 0 1-3-3 3 3 0 0 1-3-3 3 3 0 0 1-3-3zM8 10h.01M10 15h.01M15 14h.01"/></svg><h3>Butter cookies</h3><p>Classic butter cookies and trays for the holidays.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg><h3>Homemade fudge</h3><p>The fudge half of Rambach’s Bakery &amp; Fudge.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M12 21V8M12 8c-3 0-4-3-4-5 3 0 4 3 4 5zM12 8c3 0 4-3 4-5-3 0-4 3-4 5zM12 13c-3 0-4-3-4-5M12 13c3 0 4-3 4-5"/></svg><h3>Savory too</h3><p>Tourtière meat pie and quiche.</p></div></div></div></section>
+<section class="b band"><div class="w bw"><div><h2>Holiday orders</h2><p class="lede">Stollen, cookie trays and cakes for the holidays. Order early so we can set yours aside.</p></div><a class="btn solid" href="#quote">Place a holiday order</a></div></section>
+<section class="b rev" id="reviews"><div class="w"><h2>What customers say</h2><p class="lede">Highlights from public reviews (4.7 out of 5 from 307 Google reviews).</p><div class="rgrid"><figure><div class="stars">★★★★★</div><blockquote>The tea cake is light, not too sweet, and the icing is perfect.</blockquote><figcaption>Review highlight</figcaption></figure><figure><div class="stars">★★★★★</div><blockquote>Friendly, patient staff who help you pick out just the right thing.</blockquote><figcaption>Review highlight</figcaption></figure><figure><div class="stars">★★★★★</div><blockquote>Custom birthday cakes, edible pictures and all, came out great.</blockquote><figcaption>Review highlight</figcaption></figure></div></div></section>
+<section class="b band"><div class="w bw"><div><h2>Pay online</h2><p class="lede">Pay for your cake order or a deposit by card from your phone.</p></div><a class="btn solid" href="#">Pay now</a></div></section>
+<section class="b" id="quote"><div class="w fw"><div><h2>Order a cake</h2><p class="lede">Tell us the date, size and flavor and we'll call to confirm. Or just call <a href="tel:+15185631721">(518) 563-1721</a>.</p></div><form class="card" action="mailto:rambachsbakeryandfudge@gmail.com" method="post" enctype="text/plain" onsubmit="event.preventDefault();this.innerHTML='<h3>Thanks! This is a sample form.</h3><p>On the real site this message goes straight to rambachsbakeryandfudge@gmail.com.</p>'"><label>Name<input name="name" required></label><label>Phone<input name="phone" type="tel" required></label><label>Pickup date<input name="date" type="date"></label><label>What would you like?<textarea name="order" rows="3" placeholder="Birthday cake for 20, chocolate, gluten free..."></textarea></label><button class="btn solid" type="submit">Send</button></form></div></section>
+<section class="b contact" id="contact"><div class="w"><h2>Visit us</h2><div class="cg"><div><h3>Bakery</h3><p><a href="https://maps.google.com/?q=65+South+Peru+Street+Plattsburgh+NY+12901" target="_blank" rel="noopener">65 South Peru Street<br>Plattsburgh, NY 12901</a></p></div><div><h3>Call</h3><p><a href="tel:+15185631721">(518) 563-1721</a></p></div><div><h3>Email</h3><p><a href="mailto:rambachsbakeryandfudge@gmail.com">rambachsbakeryandfudge@gmail.com</a></p></div><div><h3>Facebook</h3><p><a href="https://www.facebook.com/RambachsBakeryAndFudge" target="_blank" rel="noopener">Follow for updates</a></p></div></div></div></section>
+<footer><div class="w"><div>© 2026 Rambach's Bakery & Fudge · Plattsburgh, NY · <a href="tel:+15185631721" style="color:#ddd">(518) 563-1721</a></div><div>Sample site by Abarca Web Design</div></div></footer>
+<a class="btn solid mcall" href="tel:+15185631721">Call (518) 563-1721</a>
+</body>
+</html>
