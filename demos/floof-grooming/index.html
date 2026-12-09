@@ -3,88 +3,109 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Floof Dog and Cat Grooming</title>
-<style>
-:root{--c1:#6b3fa0;--c2:#f2a7c3;--ink:#16181d;--soft:#5a6070;--bg:#fff;--tint:#f4f5f7}
+<title>Floof Dog and Cat Grooming | Sanbornville, NH</title>
+<meta name="description" content="Floof grooms dogs and cats in Sanbornville. Book a bath, a full groom or a quick nail trim right from your phone.">
+<style>:root{--c1:#6b3fa0;--c2:#f2a7c3;--bg2:#f7f0fb;--ink:#16181d;--soft:#545a66}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;font:16px/1.6 "Helvetica Neue",Arial,system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip}
-h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.01em}
-.w{max-width:1120px;margin:0 auto}
-.b{padding:clamp(36px,5vw,72px) max(5vw,16px)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:12px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:16px}
-.demo{background:#111;color:#eee;text-align:center;font-size:13px;padding:7px 12px}
-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px max(5vw,16px);background:var(--c1);color:#fff}
-nav b{font-size:20px}
-nav a{color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
-.hero{background:var(--c1);color:#fff;padding-top:clamp(20px,3vw,40px)}
-.hero .w{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero h1{font-size:clamp(40px,6vw,66px);font-weight:800}
-.hero p{font-size:19px;opacity:.92;margin:16px 0 0;max-width:30em}
-.pill{display:inline-block;background:rgba(255,255,255,.14);padding:6px 14px;border-radius:99px;font-size:14px;font-weight:600;margin-bottom:18px}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.call{background:var(--c2);color:#111}
-.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.7)}
-.card{background:#fff;color:var(--ink);border-radius:20px;padding:24px;box-shadow:0 24px 50px rgba(0,0,0,.28)}
-.card h3{font-size:22px;margin-bottom:12px}
-.card label{display:block;font-size:13px;font-weight:700;color:var(--soft);margin-top:10px}
-.card .f{height:44px;border:1px solid #dcdfe6;border-radius:10px;margin-top:4px;background:#fafbfc}
-.card .btn{width:100%;margin-top:16px;background:var(--c1);color:#fff}
-@media(max-width:760px){.hero .w{grid-template-columns:1fr}}
-h2{font-size:clamp(30px,4vw,42px)}
-.lede{color:var(--soft);margin:10px 0 0;font-size:17px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:28px}
-.s{background:var(--tint);border-radius:16px;padding:22px;border-top:5px solid var(--c2)}
-.s h3{font-size:20px;margin-bottom:6px}.s p{margin:0;color:var(--soft)}
-.pay{background:var(--tint)}
-.pay .w{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
-.pay .btn{background:var(--c1);color:#fff}
-@media(max-width:700px){.pay .w{grid-template-columns:1fr}}
-.contact .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px}
-.contact h3{font-size:18px;color:var(--c1);margin-bottom:6px}.contact p{margin:0}
-footer{background:var(--c1);color:#fff;opacity:.95;font-size:14px;padding:22px max(5vw,16px);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.015em}
+a{color:var(--c1)}
+.w{max-width:1140px;margin:0 auto}
+.b{padding:clamp(48px,6vw,88px) max(5vw,16px)}
+.demo{background:#111;color:#ddd;text-align:center;font-size:12.5px;padding:6px 12px}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.97);backdrop-filter:blur(6px);border-bottom:1px solid #eee;padding:0 max(5vw,16px)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:850;font-size:18px;color:var(--c1);text-decoration:none;line-height:1.1}
+.logo svg{width:36px;height:36px;flex:none}
+.links{display:flex;gap:22px;align-items:center}
+.links a{text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}
+.links .btn{color:#fff;min-height:42px;padding:0 20px;background:var(--c1)}
+@media(max-width:860px){.links a:not(.btn){display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:750;text-decoration:none;border:0;cursor:pointer;font-size:16px;font-family:inherit;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.solid{background:var(--c1);color:#fff}
+.accent{background:var(--c2);color:#14161a}
+.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.75)}
+.hero{background:var(--c1);color:#fff;padding:clamp(32px,5vw,72px) max(5vw,16px) clamp(36px,5vw,64px);position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:auto -10% -40% 40%;height:80%;background:radial-gradient(closest-side,rgba(255,255,255,.10),transparent);pointer-events:none}
+.hw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center;position:relative}
+.tag{display:inline-block;background:rgba(255,255,255,.14);color:#fff;padding:6px 14px;border-radius:99px;font-size:14px;font-weight:700;margin-bottom:18px}
+.hero h1{font-size:clamp(36px,5.2vw,62px);font-weight:850}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:rgba(255,255,255,.88);margin:18px 0 0;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.art{border-radius:28px;overflow:hidden;box-shadow:0 34px 70px -24px rgba(0,0,0,.55);aspect-ratio:6/5;background:#fff;border:6px solid rgba(255,255,255,.12)}
+.art svg{display:block;width:100%;height:100%}
+@media(max-width:860px){.hw{grid-template-columns:1fr}}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(32px,4vw,56px);background:#fff;color:var(--ink);border-radius:20px;padding:18px;box-shadow:0 16px 40px -16px rgba(0,0,0,.4);position:relative}
+.stats div{text-align:center;padding:6px}
+.stats b{display:block;font-size:clamp(17px,2.2vw,26px);color:var(--c1);line-height:1.15}
+.stats span{font-size:14px;color:var(--soft)}
+@media(max-width:520px){.stats{grid-template-columns:1fr}}
+.kick{display:block;text-transform:uppercase;letter-spacing:.1em;font-size:13px;font-weight:800;color:var(--c2);margin-bottom:8px;filter:brightness(.8)}
+h2{font-size:clamp(28px,3.8vw,42px)}
+.lede{color:var(--soft);margin:12px 0 0;font-size:17px;max-width:40em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:32px}
+.s{background:#fff;border:1px solid #ebedf0;border-radius:20px;padding:24px;transition:transform .2s,box-shadow .2s}
+.s:hover{transform:translateY(-3px);box-shadow:0 14px 30px -14px rgba(0,0,0,.25)}
+.ic{width:46px;height:46px;padding:10px;border-radius:14px;background:var(--bg2);fill:none;stroke:var(--c1);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.s h3{font-size:19px;margin-bottom:6px}.s p{margin:0;color:var(--soft)}
+.about{background:var(--bg2)}
+.aw{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,60px);align-items:center}
+@media(max-width:820px){.aw{grid-template-columns:1fr}}
+.checks{list-style:none;margin:0;padding:24px;background:#fff;border-radius:22px;box-shadow:0 20px 40px -22px rgba(0,0,0,.3)}
+.checks li{padding:12px 0 12px 36px;position:relative;font-weight:650;border-bottom:1px solid #f0f0f0}
+.checks li:last-child{border:0}
+.checks li:before{content:"";position:absolute;left:0;top:13px;width:22px;height:22px;border-radius:50%;background:var(--c1);box-shadow:inset 0 0 0 6px var(--c1),inset 0 0 0 11px #fff}
+.band{background:var(--c1);color:#fff}
+.band .lede{color:rgba(255,255,255,.82)}
+.band .btn{background:var(--c2);color:#14161a}
+.bw{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+@media(max-width:700px){.bw{grid-template-columns:1fr}}
+.fw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+@media(max-width:820px){.fw{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #eee;border-radius:22px;padding:24px;box-shadow:0 20px 40px -20px rgba(0,0,0,.25)}
+.card label{display:block;font-size:14px;font-weight:700;color:var(--soft);margin-bottom:12px}
+.card input,.card textarea{display:block;width:100%;margin-top:5px;font:inherit;padding:12px;border:1px solid #d9dce2;border-radius:12px;background:#fafbfc}
+.card .btn{width:100%}
+.contact{border-top:1px solid #eee}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;margin-top:24px}
+.cg h3{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--c1);margin-bottom:6px}.cg p{margin:0;overflow-wrap:anywhere;font-size:17px}
+footer{background:#111;color:#bbb;font-size:14px;padding:0 max(5vw,16px)}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding:22px 0}
+.mcall{display:none}
+@media(max-width:700px){.mcall{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;box-shadow:0 10px 30px rgba(0,0,0,.35)}footer{padding-bottom:76px}}
 </style>
 </head>
 <body>
-<div class="demo">Sample website made for Floof Dog and Cat Grooming by Abarca Web Design. Not live yet.</div>
-<nav><b>Floof Dog and Cat Grooming</b><a href="tel:+16035220106">603-522-0106</a></nav>
-<header class="hero b">
-  <div class="w">
-    <div>
-      <span class="pill">Serving Sanbornville, NH and nearby</span>
-      <h1>Floof Dog and Cat Grooming</h1>
-      <p>Grooming for dogs and cats in Sanbornville, NH. Call, text or request a quote right from your phone.</p>
-      <div class="cta"><a class="btn call" href="tel:+16035220106">Call 603-522-0106</a><a class="btn ghost" href="#quote">Request a quote</a></div>
-    </div>
-    <div class="card" id="quote">
-      <h3>Get a quote</h3>
-      <label>Name</label><div class="f"></div>
-      <label>Phone</label><div class="f"></div>
-      <label>What do you need?</label><div class="f"></div>
-      <a class="btn" href="#quote">Send request</a>
-    </div>
+<div class="demo">Sample site made for Floof Dog and Cat Grooming by Abarca Web Design</div>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#6b3fa0"/><text x="18" y="23" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="14" fill="#f2a7c3">FD</text></svg><span>Floof Dog and Cat Grooming</span></a><div class="links"><a href="#services">Services</a><a href="#quote">Free quote</a><a href="#contact">Contact</a><a class="btn" href="tel:+16035220106">Call</a></div></div></nav>
+<header class="hero">
+ <div class="w hw">
+  <div class="htxt">
+   <span class="tag">Dog and cat grooming in Sanbornville, NH</span>
+   <h1>Fresh, fluffy and happy to go home.</h1>
+   <p>Floof grooms dogs and cats in Sanbornville. Book a bath, a full groom or a quick nail trim right from your phone.</p>
+   <div class="cta"><a class="btn accent" href="tel:+16035220106">Call 603-522-0106</a><a class="btn ghost" href="#quote">Get a free quote</a></div>
   </div>
+  <div class="art"><svg viewBox="0 0 480 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a fluffy dog and a cat after grooming">
+<rect width="480" height="400" fill="#fbeef5"/>
+<g fill="#f2a7c3" opacity=".35"><circle cx="70" cy="70" r="40"/><circle cx="420" cy="90" r="56"/><circle cx="400" cy="340" r="40"/></g>
+<g fill="#fff" stroke="#e9c7d8" stroke-width="2"><circle cx="110" cy="130" r="14"/><circle cx="132" cy="112" r="10"/><circle cx="360" cy="180" r="12"/><circle cx="380" cy="160" r="8"/><circle cx="90" cy="250" r="9"/></g>
+<rect x="60" y="300" width="360" height="60" rx="30" fill="#6b3fa0"/><rect x="60" y="300" width="360" height="14" rx="7" fill="#8a5cc4"/>
+<g transform="translate(190 170)"><ellipse cx="0" cy="110" rx="90" ry="30" fill="#f3e2c9"/><circle cx="-50" cy="90" r="40" fill="#fff4e3"/><circle cx="0" cy="80" r="48" fill="#fff4e3"/><circle cx="50" cy="92" r="38" fill="#fff4e3"/><circle cx="0" cy="20" r="56" fill="#fff4e3"/><circle cx="-44" cy="-14" r="26" fill="#fff4e3"/><circle cx="44" cy="-14" r="26" fill="#fff4e3"/><ellipse cx="-58" cy="20" rx="18" ry="36" fill="#e8cfa8"/><ellipse cx="58" cy="20" rx="18" ry="36" fill="#e8cfa8"/><circle cx="-18" cy="14" r="6" fill="#2a1a10"/><circle cx="18" cy="14" r="6" fill="#2a1a10"/><ellipse cx="0" cy="34" rx="10" ry="7" fill="#2a1a10"/><path d="M-10 46q10 8 20 0" stroke="#2a1a10" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M-30 -36l14 10 -16 6z" fill="#f2a7c3"/><path d="M-6 -32l-14 8 16 8z" fill="#f2a7c3"/><circle cx="-18" cy="-30" r="5" fill="#e0789f"/></g>
+<g transform="translate(340 250)"><ellipse cx="0" cy="44" rx="44" ry="16" fill="#9b8fb0"/><circle cx="0" cy="10" r="34" fill="#7f7393"/><path d="M-30 -10l-4-34 22 16zM30 -10l4-34 -22 16z" fill="#7f7393"/><path d="M-26 -14l-2-18 12 10zM26 -14l2-18 -12 10z" fill="#f2a7c3"/><ellipse cx="-12" cy="6" rx="5" ry="7" fill="#f7d34a"/><ellipse cx="12" cy="6" rx="5" ry="7" fill="#f7d34a"/><ellipse cx="-12" cy="6" rx="2" ry="6" fill="#222"/><ellipse cx="12" cy="6" rx="2" ry="6" fill="#222"/><path d="M-4 18l4 4 4-4z" fill="#e0789f"/><path d="M40 40q30-10 20-40" stroke="#7f7393" stroke-width="9" fill="none" stroke-linecap="round"/></g>
+<g fill="#6b3fa0"><path d="M60 60l4 10 10 2-8 6 2 10-8-6-8 6 2-10-8-6 10-2z"/><path d="M420 230l3 7 7 1-5 4 1 7-6-4-6 4 1-7-5-4 7-1z"/></g>
+</svg></div>
+ </div>
+ <div class="w"><div class="stats"><div><b>Dogs</b><span>and cats too</span></div><div><b>Sanbornville</b><span>NH</span></div><div><b>Local</b><span>Greater Wakefield Chamber member</span></div></div></div>
 </header>
-<section class="b">
-  <div class="w">
-    <h2>What we do</h2>
-    <p class="lede">Sample service list. Swap in your exact services and prices.</p>
-    <div class="grid"><div class="s"><h3>Dog grooming</h3><p>Baths, haircuts and full grooms.</p></div><div class="s"><h3>Cat grooming</h3><p>Gentle grooming for cats too.</p></div><div class="s"><h3>Nails and ears</h3><p>Quick add-ons or stand-alone visits.</p></div><div class="s"><h3>Book ahead</h3><p>Request an appointment right from your phone.</p></div></div>
-  </div>
-</section>
-<section class="b pay">
-  <div class="w">
-    <div><h2>Pay your invoice online</h2><p class="lede">Customers can pay by card from their phone, so you get paid faster.</p></div>
-    <a class="btn" href="#">Pay now</a>
-  </div>
-</section>
-<section class="b contact">
-  <div class="w">
-    <div><h3>Call or text</h3><p><a href="tel:+16035220106">603-522-0106</a></p></div>
-    <div><h3>Email</h3><p>floofgroomingnh@gmail.com</p></div>
-    <div><h3>Service area</h3><p>Sanbornville, NH and surrounding towns</p></div>
-    <div><h3>Reviews</h3><p>Your best customer reviews go here.</p></div>
-  </div>
-</section>
-<footer><div>© 2026 Floof Dog and Cat Grooming</div><div>Sample design by Abarca Web Design</div></footer>
+<section class="b" id="services"><div class="w"><span class="kick">What we do</span><h2>How we can help</h2><p class="lede">Tell us what's going on and we'll get back to you with a straight answer.</p><div class="grid"><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><circle cx="9" cy="10" r="1"/><circle cx="15" cy="10" r="1"/><path d="M5 7l-2 6 3 1M19 7l2 6-3 1M6 8c1-3 3-4 6-4s5 1 6 4v6a6 6 0 0 1-12 0z"/></svg><h3>Dog grooming</h3><p>Baths, haircuts and full grooms for every size and coat.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 4l3 5h8l3-5v11a7 7 0 0 1-14 0z"/><circle cx="9" cy="13" r="1"/><circle cx="15" cy="13" r="1"/></svg><h3>Cat grooming</h3><p>Gentle grooming for cats, which a lot of groomers won&#x27;t do.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8 8l12 10M8 16L20 6"/></svg><h3>Nails and touch-ups</h3><p>Nail trims and quick tidy-ups between full grooms.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><h3>Easy booking</h3><p>Request an appointment from your phone in under a minute.</p></div></div></div></section>
+<section class="b about"><div class="w aw"><div><span class="kick">Dogs and cats welcome</span><h2>Grooming for every pet in the family</h2><p class="lede">Floof is a Sanbornville grooming shop and a member of the Greater Wakefield Chamber of Commerce. Not every groomer takes cats, so it&#x27;s worth saying loud and clear: Floof does.</p></div><ul class="checks"><li>Dogs of all sizes</li><li>Cats welcome</li><li>Based in Sanbornville, NH</li><li>Book by phone or online</li></ul></div></section>
+<section class="b band"><div class="w bw"><div><h2>Pay your invoice online</h2><p class="lede">Pay by card from your phone in under a minute. No checks, no waiting.</p></div><a class="btn solid" href="#">Pay now</a></div></section>
+<section class="b" id="quote"><div class="w fw"><div><span class="kick">Free quote</span><h2>Send us a quick message</h2><p class="lede">We'll get back to you. Or just call <a href="tel:+16035220106">603-522-0106</a>.</p></div><form class="card" onsubmit="event.preventDefault();this.innerHTML='<h3>Thanks! This is a sample form.</h3>'"><label>Name<input required></label><label>Phone<input type="tel" required></label><label>Town<input></label><label>Pet&#x27;s name, breed and what they need<textarea rows="3"></textarea></label><button class="btn solid" type="submit">Send request</button></form></div></section>
+<section class="b contact" id="contact"><div class="w"><h2>Get in touch</h2><div class="cg"><div><h3>Call</h3><p><a href="tel:+16035220106">603-522-0106</a></p></div><div><h3>Email</h3><p><a href="mailto:floofgroomingnh@gmail.com">floofgroomingnh@gmail.com</a></p></div><div><h3>Area</h3><p>Sanbornville, NH and nearby</p></div><div><h3>Hours</h3><p>By appointment</p></div></div></div></section>
+<footer><div class="w"><div>&copy; 2026 Floof Dog and Cat Grooming &middot; Sanbornville, NH</div><div>Sample design by Abarca Web Design</div></div></footer>
+<a class="btn accent mcall" href="tel:+16035220106">Call 603-522-0106</a>
 </body>
 </html>
