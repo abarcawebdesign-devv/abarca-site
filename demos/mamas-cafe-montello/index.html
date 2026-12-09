@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mama's Café | Montello, WI</title>
+<meta name="description" content="Home cooking on Main St in Montello, Wisconsin: the Peanut Butter Burger, Friday fish fry, homemade soup and catering.">
+<style>
+:root{--c1:#2d6a4f;--on1:#fff;--c2:#e76f51;--on2:#fff;--c2k:#c2502f;--bg2:#f6f3ea;--ink:#1d2a23;--soft:#5d6b63;--navbg:rgba(255,255,255,.96);--navline:#e4dfd0;--logo:#2d6a4f;--navink:#1d2a23;--heroink:#1d2a23;--herosoft:#5d6b63;--tagbg:#fff;--tagink:#2d6a4f;--lineink:#2d6a4f;--rad:14px;--herobg:linear-gradient(180deg,#f6f3ea,#e9e2cc);--hl:#c2502f;--artrad:24px;--statbg:#fff;--cardline:#e4dfd0;--icbg:#f6f3ea;--revbg:#1f4a37;--star:#f4d35e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.015em}
+a{color:var(--c1)}
+.w{max-width:1140px;margin:0 auto}
+.b{padding:clamp(44px,6vw,84px) max(5vw,16px)}
+.demo{background:#111;color:#ddd;text-align:center;font-size:12.5px;padding:6px 12px}
+nav{position:sticky;top:0;z-index:5;background:var(--navbg);backdrop-filter:blur(6px);border-bottom:1px solid var(--navline);padding:0 max(5vw,16px)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:850;font-size:19px;color:var(--logo);text-decoration:none;line-height:1.1}
+.logo svg{width:34px;height:34px;flex:none}
+.logo small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.7}
+.links{display:flex;gap:22px;align-items:center}
+.links a{text-decoration:none;color:var(--navink);font-weight:600;font-size:15px}
+.links a.btn{color:var(--on1)}
+@media(max-width:820px){.links a:not(.btn){display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:var(--rad);font-weight:750;text-decoration:none;border:0;cursor:pointer;font-size:16px;font-family:inherit;white-space:nowrap}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.solid{background:var(--c1);color:var(--on1)}
+.accent{background:var(--c2);color:var(--on2)}
+.line{background:transparent;color:var(--lineink);box-shadow:inset 0 0 0 2px var(--lineink)}
+.links .btn{min-height:42px;padding:0 18px}
+.hero{background:var(--herobg);color:var(--heroink);padding-top:clamp(28px,4vw,56px);position:relative;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,60px);align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;background:var(--tagbg);color:var(--tagink);padding:6px 14px;border-radius:99px;font-size:14px;font-weight:700;margin-bottom:18px}
+.hero h1{font-size:clamp(36px,5.4vw,62px);font-weight:850}
+.hero h1 em{font-style:normal;color:var(--hl)}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:var(--herosoft);margin:18px 0 0;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.art{border-radius:var(--artrad);overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.45);aspect-ratio:6/5;background:#fff}
+.art svg{display:block;width:100%;height:100%}
+@media(max-width:820px){.hero .w{grid-template-columns:1fr}}
+.hero .w.st{display:block}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(32px,4vw,56px);background:var(--statbg);color:var(--ink);border-radius:20px;padding:18px;box-shadow:0 10px 30px -12px rgba(0,0,0,.25);position:relative;z-index:1}
+.stats div{text-align:center;padding:6px}
+.stats b{display:block;font-size:clamp(17px,2.2vw,26px);color:var(--c1);line-height:1.15}
+.stats span{font-size:14px;color:var(--soft);line-height:1.3;display:block;margin-top:4px}
+h2{font-size:clamp(28px,3.8vw,42px)}
+.kick{display:block;font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--c2k);margin-bottom:8px}
+.lede{color:var(--soft);margin:10px 0 0;font-size:17px;max-width:40em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:30px}
+.s{background:#fff;border:1px solid var(--cardline);border-radius:20px;padding:24px;transition:transform .2s,box-shadow .2s}
+.s:hover{transform:translateY(-3px);box-shadow:0 14px 30px -14px rgba(0,0,0,.25)}
+.ic{width:46px;height:46px;padding:10px;border-radius:14px;background:var(--icbg);fill:none;stroke:var(--c1);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}
+.s h3{font-size:19px;margin-bottom:6px}.s p{margin:0;color:var(--soft)}
+.rev{background:var(--revbg);color:#fff}
+.rev .lede{color:rgba(255,255,255,.82)}
+.rev .kick{color:var(--c2)}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:28px}
+figure{margin:0;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:22px}
+.stars{color:var(--star);letter-spacing:2px}
+blockquote{margin:10px 0 12px;font-size:18px;font-weight:600;line-height:1.4}
+figcaption{font-size:14px;opacity:.75}
+.band{background:var(--bg2)}
+.bw{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+@media(max-width:700px){.bw{grid-template-columns:1fr}.bw .btn{width:100%}}
+.fw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+@media(max-width:820px){.fw{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--cardline);border-radius:22px;padding:24px;box-shadow:0 20px 40px -20px rgba(0,0,0,.25)}
+.card label{display:block;font-size:14px;font-weight:700;color:var(--soft);margin-bottom:12px}
+.card input,.card textarea,.card select{display:block;width:100%;margin-top:5px;font:inherit;padding:12px;border:1px solid #d9dce2;border-radius:12px;background:#fafbfc;color:var(--ink)}
+.card .btn{width:100%}
+.note{font-size:13px;color:var(--soft);margin-top:10px}
+.contact{border-top:1px solid var(--cardline)}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;margin-top:24px}
+.cg h3{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--c1);margin-bottom:6px}.cg p{margin:0;overflow-wrap:anywhere}
+footer{background:#111;color:#bbb;font-size:14px;padding:0 max(5vw,16px)}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding:22px 0}
+footer a{color:#ddd}
+.mcall{display:none}
+@media(max-width:700px){.mcall{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;box-shadow:0 10px 30px rgba(0,0,0,.35)}footer{padding-bottom:76px}}
+
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px 32px;margin-top:26px}.menu div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--cardline);padding:10px 0}.menu b{font-size:17px}.menu span{color:var(--soft);font-size:15px;text-align:right}
+</style>
+</head>
+<body>
+<div class="demo">Sample site made for Mama's Café by Abarca Web Design</div>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#2d6a4f"/><path d="M20 30s-9-6-9-12a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6-9 12-9 12z" fill="#e76f51"/></svg><span>Mama's Café<small>Family café · Montello, WI</small></span></a><div class="links"><a href="#services">Menu</a><a href="#contact">Contact</a><a class="btn solid" href="tel:+16082972500"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call</a></div></div></nav>
+<header class="hero b">
+ <div class="w">
+  <div>
+   <span class="tag">638 Main St, Montello</span>
+   <h1>Home cooking, <em>like Mama makes it.</em></h1>
+   <p>The famous Peanut Butter Burger, Friday fish fry, homemade soup and chili, corned beef hash and pizza, plus catering for your next gathering.</p>
+   <div class="cta"><a class="btn accent" href="tel:+16082972500"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call 608-297-2500</a><a class="btn line" href="#quote">Catering</a></div>
+  </div>
+  <div class="art"><svg viewBox="0 0 480 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a cozy cafe table with a burger, a bowl of soup and a checkered tablecloth"><defs><linearGradient id="mc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e6c8"/><stop offset="1" stop-color="#f6f3ea"/></linearGradient></defs><rect width="480" height="400" fill="url(#mc)"/><rect x="40" y="30" width="180" height="140" rx="8" fill="#bde0d3"/><path d="M130 30v140M40 100h180" stroke="#fff" stroke-width="8"/><rect x="34" y="24" width="192" height="152" rx="10" fill="none" stroke="#2d6a4f" stroke-width="8"/><g transform="translate(300 40)"><rect x="0" y="0" width="140" height="100" rx="8" fill="#2d6a4f"/><text x="70" y="34" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="18" fill="#fff">Today</text><g fill="#f6f3ea" opacity=".8"><rect x="20" y="48" width="100" height="6" rx="3"/><rect x="20" y="62" width="80" height="6" rx="3"/><rect x="20" y="76" width="90" height="6" rx="3"/></g></g><rect y="230" width="480" height="170" fill="#fff"/><g fill="#e76f51" opacity=".85"><rect x="0" y="230" width="40" height="34"/><rect x="80" y="230" width="40" height="34"/><rect x="160" y="230" width="40" height="34"/><rect x="240" y="230" width="40" height="34"/><rect x="320" y="230" width="40" height="34"/><rect x="400" y="230" width="40" height="34"/><rect x="40" y="264" width="40" height="34"/><rect x="120" y="264" width="40" height="34"/><rect x="200" y="264" width="40" height="34"/><rect x="280" y="264" width="40" height="34"/><rect x="360" y="264" width="40" height="34"/><rect x="440" y="264" width="40" height="34"/><rect x="0" y="298" width="40" height="34"/><rect x="80" y="298" width="40" height="34"/><rect x="160" y="298" width="40" height="34"/><rect x="240" y="298" width="40" height="34"/><rect x="320" y="298" width="40" height="34"/><rect x="400" y="298" width="40" height="34"/><rect x="40" y="332" width="40" height="34"/><rect x="120" y="332" width="40" height="34"/><rect x="200" y="332" width="40" height="34"/><rect x="280" y="332" width="40" height="34"/><rect x="360" y="332" width="40" height="34"/><rect x="440" y="332" width="40" height="34"/></g><ellipse cx="150" cy="320" rx="100" ry="34" fill="#fff" stroke="#ddd" stroke-width="3"/><g transform="translate(90 240)"><path d="M0 60 q0 -44 60 -44 q60 0 60 44z" fill="#d99a43"/><rect x="-4" y="58" width="128" height="10" fill="#c58b3a"/><rect x="-2" y="66" width="124" height="16" rx="6" fill="#6b3a1e"/><path d="M0 82 h120 q0 14 -60 14 q-60 0 -60 -14z" fill="#d99a43"/></g><ellipse cx="350" cy="318" rx="80" ry="30" fill="#fff" stroke="#ddd" stroke-width="3"/><path d="M290 300 h120 q0 50 -60 50 q-60 0 -60 -50z" fill="#f6f3ea" stroke="#2d6a4f" stroke-width="4"/><ellipse cx="350" cy="300" rx="60" ry="14" fill="#b5541c"/><g fill="#7a2e10"><circle cx="330" cy="300" r="4"/><circle cx="356" cy="296" r="4"/><circle cx="372" cy="302" r="3"/></g><path d="M330 270 q-10 -14 4 -26 M360 270 q-10 -14 4 -26" stroke="#c9c2bd" stroke-width="5" fill="none" stroke-linecap="round"/></svg></div>
+ </div>
+ <div class="w st"><div class="stats"><div><b>Friday</b><span>fish fry</span></div><div><b>Homemade</b><span>soup and chili</span></div><div><b>Catering</b><span>for any gathering</span></div></div></div>
+</header>
+<section class="b" id="services"><div class="w"><span class="kick">The menu</span><h2>What people come back for</h2><p class="lede">Comfort food made from scratch on Main St.</p><div class="grid"><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M6 13h12l-2 8H8zM5 13c0-4 3-7 7-7s7 3 7 7z"/></svg><h3>Peanut Butter Burger</h3><p>The one everybody asks about. Trust us.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.5 6.9L12 17.6 5.7 21l1.5-6.9L2 9.3l7-.8z"/></svg><h3>Friday fish fry</h3><p>A Wisconsin Friday the way it should be.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h2a2 2 0 0 1 0 4h-2M8 2v3M12 2v3"/></svg><h3>Soup &amp; chili</h3><p>Homemade, every time.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><h3>Catering</h3><p>Pizza and home cooking for your gathering.</p></div></div></div></section>
+<section class="b band"><div class="w"><span class="kick">Hours</span><h2>When we are open</h2><div class="menu"><div><b>Wednesday &amp; Thursday</b><span>8am – 7pm</span></div><div><b>Friday</b><span>8am – 8pm</span></div><div><b>Saturday &amp; Sunday</b><span>8am – 3pm</span></div><div><b>Monday &amp; Tuesday</b><span>Closed</span></div></div></div></section>
+<section class="b rev" id="reviews"><div class="w"><span class="kick">Reviews</span><h2>What customers say</h2><p class="lede">From public reviews on Tripadvisor.</p><div class="rgrid"><figure><div class="stars">★★★★★</div><blockquote>The food was delicious and the atmosphere was charming.</blockquote><figcaption>Nancy J., Tripadvisor</figcaption></figure><figure><div class="stars">★★★★★</div><blockquote>You would be hard pressed to find a finer place to eat.</blockquote><figcaption>Steven B., Tripadvisor</figcaption></figure></div></div></section>
+<section class="b band"><div class="w bw"><div><span class="kick">Easy payments</span><h2>Pay online</h2><p class="lede">Pay for catering orders or gift cards by card.</p></div><a class="btn solid" href="#">Pay now</a></div></section>
+<section class="b" id="quote"><div class="w fw"><div><span class="kick">Catering</span><h2>Having a get-together?</h2><p class="lede">Tell us the date, how many people and what you would like. Or just call <a href="tel:+16082972500">608-297-2500</a>.</p></div><form class="card" onsubmit="event.preventDefault();var f=this;location.href='mailto:mamascafe638@yahoo.com?subject='+encodeURIComponent('Catering request')+'&body='+encodeURIComponent('Name: '+f.n.value+'\nPhone: '+f.p.value+'\n\n'+f.m.value);"><label>Your name<input name="n" required></label><label>Phone<input name="p" type="tel" required></label><label>Date, number of people and what you would like<textarea name="m" rows="3"></textarea></label><button class="btn solid" type="submit">Send</button><p class="note">Opens your email app with the message ready to send.</p></form></div></section>
+<section class="b contact" id="contact"><div class="w"><span class="kick">Contact</span><h2>Pull up a chair</h2><div class="cg"><div><h3>Call</h3><p><a href="tel:+16082972500">608-297-2500</a></p></div><div><h3>Visit</h3><p><a href="https://maps.google.com/?q=Mama%27s%20Caf%C3%A9%20638%20Main%20St%2C%20Montello%2C%20WI%2053949" target="_blank" rel="noopener">638 Main St, Montello, WI 53949</a></p></div><div><h3>Email</h3><p><a href="mailto:mamascafe638@yahoo.com">mamascafe638@yahoo.com</a></p></div></div></div></section>
+<footer><div class="w"><div>© 2026 Mama's Café · Montello, WI · <a href="tel:+16082972500">608-297-2500</a></div><div>Sample site by Abarca Web Design</div></div></footer>
+<a class="btn accent mcall" href="tel:+16082972500"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call 608-297-2500</a>
+</body>
+</html>
