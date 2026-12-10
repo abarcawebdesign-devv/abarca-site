@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Irasburg Auto Body &amp; Collision Center | Irasburg, VT</title>
+<meta name="description" content="Auto body and collision repair in Irasburg, Vermont since 1991. Call (802) 754-6323.">
+<style>
+:root{--c1:#1d2b3a;--on1:#fff;--c2:#e03a3e;--on2:#fff;--c2k:#b0272b;--bg2:#eef1f5;--ink:#141c26;--soft:#566273;--navbg:rgba(255,255,255,.96);--navline:#d9dfe7;--logo:#1d2b3a;--navink:#141c26;--heroink:#141c26;--herosoft:#566273;--tagbg:#fff;--tagink:#1d2b3a;--lineink:#1d2b3a;--rad:12px;--herobg:linear-gradient(180deg,#eef1f5,#d6dde6);--hl:#1d2b3a;--artrad:24px;--statbg:#fff;--cardline:#d9dfe7;--icbg:#eef1f5;--revbg:#141c26;--star:#ff8a8d}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.015em}
+a{color:var(--c1)}
+.w{max-width:1140px;margin:0 auto}
+.b{padding:clamp(44px,6vw,84px) max(5vw,16px)}
+.demo{background:#111;color:#ddd;text-align:center;font-size:12.5px;padding:6px 12px}
+nav{position:sticky;top:0;z-index:5;background:var(--navbg);backdrop-filter:blur(6px);border-bottom:1px solid var(--navline);padding:0 max(5vw,16px)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:850;font-size:19px;color:var(--logo);text-decoration:none;line-height:1.1}
+.logo svg{width:34px;height:34px;flex:none}
+.logo small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.7}
+.links{display:flex;gap:22px;align-items:center}
+.links a{text-decoration:none;color:var(--navink);font-weight:600;font-size:15px}
+.links a.btn{color:var(--on1)}
+@media(max-width:820px){.links a:not(.btn){display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:var(--rad);font-weight:750;text-decoration:none;border:0;cursor:pointer;font-size:16px;font-family:inherit;white-space:nowrap}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.solid{background:var(--c1);color:var(--on1)}
+.accent{background:var(--c2);color:var(--on2)}
+.line{background:transparent;color:var(--lineink);box-shadow:inset 0 0 0 2px var(--lineink)}
+.links .btn{min-height:42px;padding:0 18px}
+.hero{background:var(--herobg);color:var(--heroink);padding-top:clamp(28px,4vw,56px);position:relative;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,60px);align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;background:var(--tagbg);color:var(--tagink);padding:6px 14px;border-radius:99px;font-size:14px;font-weight:700;margin-bottom:18px}
+.hero h1{font-size:clamp(36px,5.4vw,62px);font-weight:850}
+.hero h1 em{font-style:normal;color:var(--hl)}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:var(--herosoft);margin:18px 0 0;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.art{border-radius:var(--artrad);overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.45);aspect-ratio:6/5;background:#fff}
+.art svg{display:block;width:100%;height:100%}
+@media(max-width:820px){.hero .w{grid-template-columns:1fr}}
+.hero .w.st{display:block}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(32px,4vw,56px);background:var(--statbg);color:var(--ink);border-radius:20px;padding:18px;box-shadow:0 10px 30px -12px rgba(0,0,0,.25);position:relative;z-index:1}
+.stats div{text-align:center;padding:6px}
+.stats b{display:block;font-size:clamp(17px,2.2vw,26px);color:var(--c1);line-height:1.15}
+.stats span{font-size:14px;color:var(--soft);line-height:1.3;display:block;margin-top:4px}
+h2{font-size:clamp(28px,3.8vw,42px)}
+.kick{display:block;font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--c2k);margin-bottom:8px}
+.lede{color:var(--soft);margin:10px 0 0;font-size:17px;max-width:40em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:30px}
+.s{background:#fff;border:1px solid var(--cardline);border-radius:20px;padding:24px;transition:transform .2s,box-shadow .2s}
+.s:hover{transform:translateY(-3px);box-shadow:0 14px 30px -14px rgba(0,0,0,.25)}
+.ic{width:46px;height:46px;padding:10px;border-radius:14px;background:var(--icbg);fill:none;stroke:var(--c1);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}
+.s h3{font-size:19px;margin-bottom:6px}.s p{margin:0;color:var(--soft)}
+.rev{background:var(--revbg);color:#fff}
+.rev .lede{color:rgba(255,255,255,.82)}
+.rev .kick{color:var(--c2)}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:28px}
+figure{margin:0;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:22px}
+.stars{color:var(--star);letter-spacing:2px}
+blockquote{margin:10px 0 12px;font-size:18px;font-weight:600;line-height:1.4}
+figcaption{font-size:14px;opacity:.75}
+.band{background:var(--bg2)}
+.bw{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+@media(max-width:700px){.bw{grid-template-columns:1fr}.bw .btn{width:100%}}
+.fw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+@media(max-width:820px){.fw{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--cardline);border-radius:22px;padding:24px;box-shadow:0 20px 40px -20px rgba(0,0,0,.25)}
+.card label{display:block;font-size:14px;font-weight:700;color:var(--soft);margin-bottom:12px}
+.card input,.card textarea,.card select{display:block;width:100%;margin-top:5px;font:inherit;padding:12px;border:1px solid #d9dce2;border-radius:12px;background:#fafbfc;color:var(--ink)}
+.card .btn{width:100%}
+.note{font-size:13px;color:var(--soft);margin-top:10px}
+.contact{border-top:1px solid var(--cardline)}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;margin-top:24px}
+.cg h3{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--c1);margin-bottom:6px}.cg p{margin:0;overflow-wrap:anywhere}
+footer{background:#111;color:#bbb;font-size:14px;padding:0 max(5vw,16px)}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding:22px 0}
+footer a{color:#ddd}
+.mcall{display:none}
+@media(max-width:700px){.mcall{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;box-shadow:0 10px 30px rgba(0,0,0,.35)}footer{padding-bottom:76px}}
+</style>
+</head>
+<body>
+<div class="demo">Sample site made for Irasburg Auto Body &amp; Collision Center by Abarca Web Design</div>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#1d2b3a"/><path d="M9 23l3-7h16l3 7v5H9z" fill="#e03a3e"/><circle cx="14" cy="28" r="3" fill="#fff"/><circle cx="26" cy="28" r="3" fill="#fff"/></svg><span>Irasburg Auto Body &amp; Collision Center<small>Auto body &amp; collision &middot; Irasburg, VT</small></span></a><div class="links"><a href="#services">Services</a><a href="#why">Why us</a><a href="#contact">Contact</a><a class="btn solid" href="tel:+18027546323"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call</a></div></div></nav>
+<header class="hero b">
+ <div class="w">
+  <div>
+   <span class="tag">On Route 14 since 1991</span>
+   <h1>Back on the road <em>looking like new.</em></h1>
+   <p>Collision repair, body work and paint for the Northeast Kingdom. After a deer hit, a fender bender or winter rust, bring it to Irasburg Auto Body.</p>
+   <div class="cta"><a class="btn accent" href="tel:+18027546323"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call (802) 754-6323</a><a class="btn line" href="#quote">Get an estimate</a></div>
+  </div>
+  <div class="art"><svg viewBox="0 0 480 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a car in a body shop bay getting a fresh coat of paint with snowy hills outside"><rect width="480" height="400" fill="#dfe6ee"/>
+<path d="M0 130 80 80l70 40 90-60 110 70 130-50v60H0z" fill="#fff"/><path d="M0 150 80 100l70 40 90-60 110 70 130-50v40H0z" fill="#b9c6d4"/>
+<g fill="#2f5d3e"><path d="M40 160l14 -40 14 40z"/><path d="M420 160l14 -44 14 44z"/><path d="M450 160l10 -30 10 30z"/></g>
+<rect x="0" y="160" width="480" height="240" fill="#4a5563"/>
+<rect x="40" y="180" width="400" height="190" fill="#2a323d"/><rect x="40" y="180" width="400" height="190" fill="none" stroke="#e03a3e" stroke-width="6"/>
+<g stroke="#3a4450" stroke-width="3"><path d="M40 200h400M40 220h400"/></g>
+<rect x="40" y="340" width="400" height="30" fill="#5b6675"/>
+<g transform="translate(100 250)"><path d="M0 70V40l40 -10 40 -30h110l50 30 40 10v30z" fill="#e03a3e"/><path d="M0 70V40l40 -10 40 -30h40v110z" fill="#9aa6b4"/><path d="M90 6h90l40 24H70z" fill="#bfe3f2"/><circle cx="60" cy="72" r="22" fill="#1b1b1b"/><circle cx="220" cy="72" r="22" fill="#1b1b1b"/><circle cx="60" cy="72" r="9" fill="#888"/><circle cx="220" cy="72" r="9" fill="#888"/><path d="M150 40h20" stroke="#fff" stroke-width="3"/></g>
+<g transform="translate(70 220)"><circle cx="0" cy="0" r="12" fill="#e0b48a"/><rect x="-12" y="-14" width="24" height="10" rx="3" fill="#fff"/><rect x="-12" y="12" width="24" height="44" rx="6" fill="#dfe6ee"/><path d="M10 22l26 10" stroke="#dfe6ee" stroke-width="8" stroke-linecap="round"/><rect x="34" y="26" width="16" height="10" rx="2" fill="#555"/><rect x="-10" y="54" width="9" height="34" fill="#dfe6ee"/><rect x="1" y="54" width="9" height="34" fill="#dfe6ee"/></g>
+<g fill="#e03a3e" opacity=".35"><circle cx="135" cy="262" r="6"/><circle cx="148" cy="270" r="4"/><circle cx="140" cy="250" r="3"/><circle cx="156" cy="258" r="3"/></g></svg></div>
+ </div>
+ <div class="w st"><div class="stats"><div><b>Since 1991</b><span>35 years on Route 14</span></div><div><b>Collision</b><span>body work &amp; paint</span></div><div><b>Call</b><span>(802) 754-6323</span></div></div></div>
+</header>
+<section class="b" id="services"><div class="w"><span class="kick">Services</span><h2>Body work done right</h2><p class="lede">From small dents to major collision damage.</p><div class="grid"><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M5 17h14M3 13l2-6h14l2 6v5H3zM7 17v2M17 17v2"/><circle cx="7.5" cy="13.5" r="1"/><circle cx="16.5" cy="13.5" r="1"/></svg><h3>Collision repair</h3><p>Repairs after accidents, big or small.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M18 2l4 4-10 10-4-4zM8 12l-4 4c-1 1-2 4-2 6 2 0 5-1 6-2l4-4"/></svg><h3>Body work &amp; paint</h3><p>Panels straightened and paint matched to the rest of the car.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="m12 2 3 7 7 .6-5.3 4.6L18.2 22 12 18l-6.2 4 1.5-7.8L2 9.6 9 9z"/></svg><h3>Dents &amp; scratches</h3><p>Scratches, dings and hail damage cleaned up.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M12 2 4 5v6c0 5 3.5 9 8 11 4.5-2 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg><h3>Appearance &amp; protection</h3><p>Keep your car looking good through Vermont winters.</p></div></div></div></section>
+<section class="b rev" id="why"><div class="w"><span class="kick">Why Irasburg Auto Body</span><h2>35 years in Irasburg</h2><p class="lede">A local shop serving Irasburg and the surrounding area.</p><div class="rgrid"><figure><div class="stars">&#9670;</div><blockquote>In business since 1991, right on Route 14.</blockquote><figcaption>Irasburg Auto Body</figcaption></figure><figure><div class="stars">&#9670;</div><blockquote>Owned by Albert Beaudry.</blockquote><figcaption>Albert Beaudry, owner</figcaption></figure><figure><div class="stars">&#9670;</div><blockquote>A member of the Jay Peak Area Chamber of Commerce.</blockquote><figcaption>Jay Peak Area Chamber</figcaption></figure></div></div></section>
+<section class="b band"><div class="w bw"><div><span class="kick">Easy payments</span><h2>Pay online</h2><p class="lede">Pay your repair bill by card.</p></div><a class="btn solid" href="#">Pay now</a></div></section>
+<section class="b" id="quote"><div class="w fw"><div><span class="kick">Estimate</span><h2>Get a repair estimate</h2><p class="lede">Tell us your vehicle and what happened, and we’ll get back to you. Or just call <a href="tel:+18027546323">(802) 754-6323</a>.</p></div><form class="card" onsubmit="event.preventDefault();var f=this;location.href=&#x27;mailto:irasburgautobody@gmail.com?subject=&#x27;+encodeURIComponent(&#x27;Repair estimate request&#x27;)+&#x27;&amp;body=&#x27;+encodeURIComponent(&#x27;Name: &#x27;+f.n.value+&#x27;\nPhone: &#x27;+f.p.value+&#x27;\nService: &#x27;+f.s.value+&#x27;\n\n&#x27;+f.m.value);"><label>Your name<input name="n" required></label><label>Phone<input name="p" type="tel" required></label><label>What do you need?<select name="s"><option>Collision repair</option><option>Dent or scratch</option><option>Paint work</option><option>Rust repair</option><option>Something else</option></select></label><label>Year, make, model and what happened<textarea name="m" rows="3"></textarea></label><button class="btn solid" type="submit">Request estimate</button><p class="note">Opens your email app with the message ready to send.</p></form></div></section>
+<section class="b contact" id="contact"><div class="w"><span class="kick">Contact</span><h2>Bring it in</h2><div class="cg"><div><h3>Call</h3><p><a href="tel:+18027546323">(802) 754-6323</a></p></div><div><h3>Find us</h3><p><a href="https://maps.google.com/?q=5361%20Route%2014%2C%20Irasburg%2C%20VT%2005845" target="_blank" rel="noopener">5361 Route 14, Irasburg, VT 05845</a></p></div><div><h3>Hours</h3><p>Call for hours</p></div><div><h3>Email</h3><p><a href="mailto:irasburgautobody@gmail.com">irasburgautobody@gmail.com</a></p></div></div></div></section>
+<footer><div class="w"><div>&copy; 2026 Irasburg Auto Body &amp; Collision Center &middot; Irasburg, VT &middot; <a href="tel:+18027546323">(802) 754-6323</a></div><div>Sample site by Abarca Web Design</div></div></footer>
+<a class="btn accent mcall" href="tel:+18027546323"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call (802) 754-6323</a>
+</body>
+</html>
