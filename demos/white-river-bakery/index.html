@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>White River Bakery | Montello, WI</title>
+<meta name="description" content="Sourdough breads, scoafs, sweet breads and pastries baked fresh the same day on Main Street in Montello, Wisconsin.">
+<style>
+:root{--c1:#7a3e22;--on1:#fff;--c2:#d9913f;--on2:#2b1a10;--c2k:#a2601f;--bg2:#fbf1e4;--ink:#2b1a10;--soft:#6e5646;--navbg:rgba(255,253,249,.96);--navline:#efdcc6;--logo:#7a3e22;--navink:#2b1a10;--heroink:#2b1a10;--herosoft:#6e5646;--tagbg:#fff;--tagink:#7a3e22;--lineink:#7a3e22;--rad:999px;--herobg:linear-gradient(180deg,#fdf6ec,#f5e1c8);--hl:#a2601f;--artrad:32px;--statbg:#fff;--cardline:#efdcc6;--icbg:#fbf1e4;--revbg:#4a2414;--star:#f4c46a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.015em}
+a{color:var(--c1)}
+.w{max-width:1140px;margin:0 auto}
+.b{padding:clamp(44px,6vw,84px) max(5vw,16px)}
+.demo{background:#111;color:#ddd;text-align:center;font-size:12.5px;padding:6px 12px}
+nav{position:sticky;top:0;z-index:5;background:var(--navbg);backdrop-filter:blur(6px);border-bottom:1px solid var(--navline);padding:0 max(5vw,16px)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:850;font-size:19px;color:var(--logo);text-decoration:none;line-height:1.1}
+.logo svg{width:34px;height:34px;flex:none}
+.logo small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.7}
+.links{display:flex;gap:22px;align-items:center}
+.links a{text-decoration:none;color:var(--navink);font-weight:600;font-size:15px}
+.links a.btn{color:var(--on1)}
+@media(max-width:820px){.links a:not(.btn){display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:var(--rad);font-weight:750;text-decoration:none;border:0;cursor:pointer;font-size:16px;font-family:inherit;white-space:nowrap}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.solid{background:var(--c1);color:var(--on1)}
+.accent{background:var(--c2);color:var(--on2)}
+.line{background:transparent;color:var(--lineink);box-shadow:inset 0 0 0 2px var(--lineink)}
+.links .btn{min-height:42px;padding:0 18px}
+.hero{background:var(--herobg);color:var(--heroink);padding-top:clamp(28px,4vw,56px);position:relative;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,60px);align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;background:var(--tagbg);color:var(--tagink);padding:6px 14px;border-radius:99px;font-size:14px;font-weight:700;margin-bottom:18px}
+.hero h1{font-size:clamp(36px,5.4vw,62px);font-weight:850}
+.hero h1 em{font-style:normal;color:var(--hl)}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:var(--herosoft);margin:18px 0 0;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.art{border-radius:var(--artrad);overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.45);aspect-ratio:6/5;background:#fff}
+.art svg{display:block;width:100%;height:100%}
+@media(max-width:820px){.hero .w{grid-template-columns:1fr}}
+.hero .w.st{display:block}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(32px,4vw,56px);background:var(--statbg);color:var(--ink);border-radius:20px;padding:18px;box-shadow:0 10px 30px -12px rgba(0,0,0,.25);position:relative;z-index:1}
+.stats div{text-align:center;padding:6px}
+.stats b{display:block;font-size:clamp(17px,2.2vw,26px);color:var(--c1);line-height:1.15}
+.stats span{font-size:14px;color:var(--soft);line-height:1.3;display:block;margin-top:4px}
+h2{font-size:clamp(28px,3.8vw,42px)}
+.kick{display:block;font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--c2k);margin-bottom:8px}
+.lede{color:var(--soft);margin:10px 0 0;font-size:17px;max-width:40em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:30px}
+.s{background:#fff;border:1px solid var(--cardline);border-radius:20px;padding:24px;transition:transform .2s,box-shadow .2s}
+.s:hover{transform:translateY(-3px);box-shadow:0 14px 30px -14px rgba(0,0,0,.25)}
+.ic{width:46px;height:46px;padding:10px;border-radius:14px;background:var(--icbg);fill:none;stroke:var(--c1);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}
+.s h3{font-size:19px;margin-bottom:6px}.s p{margin:0;color:var(--soft)}
+.rev{background:var(--revbg);color:#fff}
+.rev .lede{color:rgba(255,255,255,.82)}
+.rev .kick{color:var(--c2)}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:28px}
+figure{margin:0;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:22px}
+.stars{color:var(--star);letter-spacing:2px}
+blockquote{margin:10px 0 12px;font-size:18px;font-weight:600;line-height:1.4}
+figcaption{font-size:14px;opacity:.75}
+.band{background:var(--bg2)}
+.bw{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+@media(max-width:700px){.bw{grid-template-columns:1fr}.bw .btn{width:100%}}
+.fw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+@media(max-width:820px){.fw{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--cardline);border-radius:22px;padding:24px;box-shadow:0 20px 40px -20px rgba(0,0,0,.25)}
+.card label{display:block;font-size:14px;font-weight:700;color:var(--soft);margin-bottom:12px}
+.card input,.card textarea,.card select{display:block;width:100%;margin-top:5px;font:inherit;padding:12px;border:1px solid #d9dce2;border-radius:12px;background:#fafbfc;color:var(--ink)}
+.card .btn{width:100%}
+.note{font-size:13px;color:var(--soft);margin-top:10px}
+.contact{border-top:1px solid var(--cardline)}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;margin-top:24px}
+.cg h3{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--c1);margin-bottom:6px}.cg p{margin:0;overflow-wrap:anywhere}
+footer{background:#111;color:#bbb;font-size:14px;padding:0 max(5vw,16px)}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding:22px 0}
+footer a{color:#ddd}
+.mcall{display:none}
+@media(max-width:700px){.mcall{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;box-shadow:0 10px 30px rgba(0,0,0,.35)}footer{padding-bottom:76px}}
+
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px 32px;margin-top:26px}.menu div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--cardline);padding:10px 0}.menu b{font-size:17px}.menu span{color:var(--soft);font-size:15px;text-align:right}
+.rev figure h3{font-size:19px;margin-bottom:6px}.rev figure p{margin:0;opacity:.85}
+</style>
+
+</head>
+<body>
+<div class="demo">Sample site made for White River Bakery by Abarca Web Design</div>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#7a3e22"/><path d="M8 24c0-7 5-11 12-11s12 4 12 11c0 2-1 3-3 3H11c-2 0-3-1-3-3z" fill="#e7b66b"/><path d="M14 17l3 5M20 15v6M26 17l-3 5" stroke="#7a3e22" stroke-width="2" stroke-linecap="round"/><path d="M7 31c4-2 8 2 13 0s9-2 13 0" stroke="#bfe0f0" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>White River Bakery<small>Montello, WI</small></span></a><div class="links"><a href="#services">Bakes</a><a href="#order">Order</a><a href="#contact">Visit</a><a class="btn solid" href="tel:+19207659600"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call</a></div></div></nav>
+<header class="hero b">
+ <div class="w">
+  <div>
+   <span class="tag">33 Main Street, Montello</span>
+   <h1>Sourdough and sweet treats, <em>baked fresh the same day.</em></h1>
+   <p>Ashley Hoffman bakes sourdough breads, scoafs, sweet breads and breakfast pastries from scratch, without unnecessary preservatives.</p>
+   <div class="cta"><a class="btn accent" href="tel:+19207659600"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call 920-765-9600</a><a class="btn line" href="#order">Pre-order</a></div>
+  </div>
+  <div class="art"><svg viewBox="0 0 480 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a scored sourdough loaf, scones and wheat on a wooden board by a window">
+<defs><linearGradient id="ws" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbeedd"/><stop offset="1" stop-color="#f3dcc0"/></linearGradient><radialGradient id="wl" cx=".45" cy=".35" r=".7"><stop offset="0" stop-color="#e9b86c"/><stop offset=".7" stop-color="#c47e3a"/><stop offset="1" stop-color="#8f4f22"/></radialGradient></defs>
+<rect width="480" height="400" fill="url(#ws)"/>
+<g><rect x="250" y="34" width="190" height="150" rx="8" fill="#fff" stroke="#d9b892" stroke-width="6"/><rect x="258" y="42" width="174" height="134" fill="#cfe6f2"/><path d="M258 140 Q300 120 345 138 T432 132 V176 H258z" fill="#9cc47f"/><path d="M258 160 Q320 150 432 162 V176 H258z" fill="#bfe0f0"/><path d="M345 42v134M258 109h174" stroke="#fff" stroke-width="5"/><circle cx="395" cy="76" r="14" fill="#ffd27a"/></g>
+<g stroke="#c99a3e" stroke-width="3" fill="#e2b85a"><path d="M60 230 Q70 150 80 90" fill="none"/><path d="M90 230 Q92 160 110 100" fill="none"/><ellipse cx="80" cy="92" rx="6" ry="12"/><ellipse cx="72" cy="110" rx="5" ry="10" transform="rotate(-30 72 110)"/><ellipse cx="88" cy="112" rx="5" ry="10" transform="rotate(30 88 112)"/><ellipse cx="110" cy="102" rx="6" ry="12"/><ellipse cx="102" cy="120" rx="5" ry="10" transform="rotate(-30 102 120)"/><ellipse cx="118" cy="122" rx="5" ry="10" transform="rotate(30 118 122)"/></g>
+<path d="M30 220 h70 l-8 60 h-54z" fill="#bfe0f0" opacity=".7"/>
+<rect y="285" width="480" height="115" fill="#7a3e22"/>
+<path d="M0 285h480" stroke="#5c2c16" stroke-width="5"/>
+<rect x="70" y="262" width="300" height="36" rx="16" fill="#c98b4e"/>
+<rect x="70" y="262" width="300" height="10" rx="5" fill="#dba46a"/>
+<circle cx="360" cy="280" r="7" fill="#7a3e22"/>
+<ellipse cx="200" cy="230" rx="110" ry="58" fill="url(#wl)"/>
+<path d="M130 210 Q200 170 270 210" stroke="#f6deb0" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M150 236 Q200 214 252 236" stroke="#f6deb0" stroke-width="6" fill="none" stroke-linecap="round" opacity=".8"/>
+<g fill="#fff" opacity=".55"><circle cx="160" cy="250" r="2"/><circle cx="230" cy="258" r="2"/><circle cx="270" cy="236" r="2"/><circle cx="185" cy="200" r="2"/></g>
+<g transform="translate(320 222)"><rect x="0" y="12" width="70" height="44" rx="14" fill="#d99b55"/><rect x="0" y="12" width="70" height="16" rx="8" fill="#ebbd7a"/><g fill="#3f5fa8"><circle cx="18" cy="34" r="4"/><circle cx="36" cy="40" r="4"/><circle cx="52" cy="30" r="4"/><circle cx="28" cy="48" r="3"/></g></g>
+<g transform="translate(398 238)"><rect x="0" y="8" width="56" height="38" rx="12" fill="#cf9150"/><rect x="0" y="8" width="56" height="13" rx="6" fill="#e6b26e"/><g fill="#5e8b3a"><circle cx="16" cy="30" r="3"/><circle cx="34" cy="34" r="3"/><circle cx="44" cy="26" r="3"/></g></g>
+<g transform="translate(20 300)" stroke="#a0603a" stroke-width="2" fill="none" opacity=".5"><path d="M0 30 h440 M30 60 h420 M0 90 h460"/></g>
+<g stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><path d="M180 160 q-8 -14 0 -28 q8 -14 0 -28"/><path d="M215 156 q-8 -14 0 -28 q8 -14 0 -28"/></g>
+</svg></div>
+ </div>
+ <div class="w st"><div class="stats"><div><b>Made same day</b><span>fresh breads and treats</span></div><div><b>Sourdough</b><span>the house specialty</span></div><div><b>Main Street</b><span>in downtown Montello</span></div></div></div>
+</header>
+<section class="b" id="services"><div class="w"><span class="kick">From the oven</span><h2>What Ashley bakes</h2><p class="lede">Simple ingredients, no unnecessary preservatives. What's on the shelf changes, so call to ask what's fresh today.</p><div class="grid">
+<div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M3 15c0-5 4-8 9-8s9 3 9 8c0 2-1 3-3 3H6c-2 0-3-1-3-3zM9 10l2 3M14 9l1 3"/></svg><h3>Sourdough breads</h3><p>Naturally leavened loaves, including flavors like cheesy herb.</p></div>
+<div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M4 18h16v-6a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4zM8 12h.01M12 14h.01M16 12h.01"/></svg><h3>Scoafs</h3><p>Scones shaped like mini loaves. Blueberry honey is a favorite.</p></div>
+<div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M5 19h14l-1-7H6zM6 12c0-3 3-5 6-5s6 2 6 5M12 7V4"/></svg><h3>Yeast &amp; sweet breads</h3><p>Soft sandwich loaves and sweet breads for the week.</p></div>
+<div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M4 8h16v10H4zM4 13h16M9 8v10M15 8v10"/></svg><h3>Pastries &amp; treats</h3><p>Breakfast pastries, brownies and other sweet treats.</p></div>
+</div></div></section>
+<section class="b rev" id="why"><div class="w"><span class="kick">About the bakery</span><h2>A small bakery with a lot of practice</h2><p class="lede">White River Bakery is Ashley Hoffman's bakery, now on Main Street in Montello.</p><div class="rgrid">
+<figure><h3>About 20 years of baking</h3><p>Ashley has been baking on and off for around two decades.</p></figure>
+<figure><h3>Sourdough done right</h3><p>The house specialty, with flavors like cheesy herb, baked the same day you buy it.</p></figure>
+<figure><h3>At local markets</h3><p>You may have seen us at the From the Land Folk Art Festival in Green Lake.</p></figure>
+</div></div></section>
+<section class="b band"><div class="w bw"><div><span class="kick">Easy payments</span><h2>Pay for your order online</h2><p class="lede">Pay ahead by card and just pick it up.</p></div><a class="btn solid" href="#">Pay now</a></div></section>
+<section class="b" id="order"><div class="w fw"><div><span class="kick">Pre-orders</span><h2>Save a loaf for yourself</h2><p class="lede">Sourdough can sell out. Call ahead with what you'd like and when you'll pick it up, and we'll set it aside.</p></div><div class="card"><h3 style="font-size:22px;margin-bottom:8px">Call to pre-order</h3><p class="note" style="font-size:15px;margin:0 0 16px">Loaves, scoafs, pastries and orders for gatherings.</p><a class="btn solid" href="tel:+19207659600">Call 920-765-9600</a><p class="note">Or message us on <a href="https://www.facebook.com/profile.php?id=61571402906906" target="_blank" rel="noopener">Facebook</a>.</p></div></div></section>
+<section class="b contact" id="contact"><div class="w"><span class="kick">Visit</span><h2>Come by the bakery</h2><div class="cg"><div><h3>Call</h3><p><a href="tel:+19207659600">920-765-9600</a></p></div><div><h3>Find us</h3><p><a href="https://maps.google.com/?q=33%20Main%20St%2C%20Montello%2C%20WI%2053949" target="_blank" rel="noopener">33 Main St, Montello, WI 53949</a></p></div><div><h3>Hours</h3><p>Call or check Facebook for this week's hours</p></div><div><h3>Facebook</h3><p><a href="https://www.facebook.com/profile.php?id=61571402906906" target="_blank" rel="noopener">White River Bakery</a></p></div></div></div></section>
+<footer><div class="w"><div>© 2026 White River Bakery · Montello, WI · <a href="tel:+19207659600">920-765-9600</a></div><div>Sample site by Abarca Web Design</div></div></footer>
+<a class="btn accent mcall" href="tel:+19207659600"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call 920-765-9600</a>
+</body>
+</html>
