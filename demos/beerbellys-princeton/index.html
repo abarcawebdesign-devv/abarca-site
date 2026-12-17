@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BeerBellys | Princeton, WI</title>
+<meta name="description" content="BeerBellys pours seven craft beers on tap and makes its soups and sauces in-house, with no deep fryers, plus pool and darts on Water Street in Princeton.">
+<style>:root{--c1:#1f3b3a;--c2:#f0a330;--bg2:#f1efe8;--revbg:#142827;--star:#f5b301;--ink:#16181d;--soft:#545a66}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.015em}
+a{color:var(--c1)}
+.w{max-width:1140px;margin:0 auto}
+.b{padding:clamp(48px,6vw,88px) max(5vw,16px)}
+.demo{background:#111;color:#ddd;text-align:center;font-size:12.5px;padding:6px 12px}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.97);backdrop-filter:blur(6px);border-bottom:1px solid #eee;padding:0 max(5vw,16px)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:850;font-size:18px;color:var(--c1);text-decoration:none;line-height:1.1}
+.logo svg{width:36px;height:36px;flex:none}
+.links{display:flex;gap:22px;align-items:center}
+.links a{text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}
+.links .btn{color:#fff;min-height:42px;padding:0 20px;background:var(--c1)}
+@media(max-width:860px){.links a:not(.btn){display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:750;text-decoration:none;border:0;cursor:pointer;font-size:16px;font-family:inherit;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.solid{background:var(--c1);color:#fff}
+.accent{background:var(--c2);color:#14161a}
+.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.75)}
+.hero{background:var(--c1);color:#fff;padding:clamp(32px,5vw,72px) max(5vw,16px) clamp(36px,5vw,64px);position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:auto -10% -40% 40%;height:80%;background:radial-gradient(closest-side,rgba(255,255,255,.10),transparent);pointer-events:none}
+.hw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center;position:relative}
+.tag{display:inline-block;background:rgba(255,255,255,.14);color:#fff;padding:6px 14px;border-radius:99px;font-size:14px;font-weight:700;margin-bottom:18px}
+.hero h1{font-size:clamp(36px,5.2vw,62px);font-weight:850}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:rgba(255,255,255,.88);margin:18px 0 0;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.art{border-radius:28px;overflow:hidden;box-shadow:0 34px 70px -24px rgba(0,0,0,.55);aspect-ratio:6/5;background:#fff;border:6px solid rgba(255,255,255,.12)}
+.art svg{display:block;width:100%;height:100%}
+@media(max-width:860px){.hw{grid-template-columns:1fr}}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(32px,4vw,56px);background:#fff;color:var(--ink);border-radius:20px;padding:18px;box-shadow:0 16px 40px -16px rgba(0,0,0,.4);position:relative}
+.stats div{text-align:center;padding:6px}
+.stats b{display:block;font-size:clamp(17px,2.2vw,26px);color:var(--c1);line-height:1.15}
+.stats span{font-size:14px;color:var(--soft)}
+@media(max-width:520px){.stats{grid-template-columns:1fr}}
+.kick{display:block;text-transform:uppercase;letter-spacing:.1em;font-size:13px;font-weight:800;color:var(--c2);margin-bottom:8px;filter:brightness(.8)}
+h2{font-size:clamp(28px,3.8vw,42px)}
+.lede{color:var(--soft);margin:12px 0 0;font-size:17px;max-width:40em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:32px}
+.s{background:#fff;border:1px solid #ebedf0;border-radius:20px;padding:24px;transition:transform .2s,box-shadow .2s}
+.s:hover{transform:translateY(-3px);box-shadow:0 14px 30px -14px rgba(0,0,0,.25)}
+.ic{width:46px;height:46px;padding:10px;border-radius:14px;background:var(--bg2);fill:none;stroke:var(--c1);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.s h3{font-size:19px;margin-bottom:6px}.s p{margin:0;color:var(--soft)}
+.about{background:var(--bg2)}
+.aw{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,60px);align-items:center}
+@media(max-width:820px){.aw{grid-template-columns:1fr}}
+.checks{list-style:none;margin:0;padding:24px;background:#fff;border-radius:22px;box-shadow:0 20px 40px -22px rgba(0,0,0,.3)}
+.checks li{padding:12px 0 12px 36px;position:relative;font-weight:650;border-bottom:1px solid #f0f0f0}
+.checks li:last-child{border:0}
+.checks li:before{content:"";position:absolute;left:0;top:13px;width:22px;height:22px;border-radius:50%;background:var(--c1);box-shadow:inset 0 0 0 6px var(--c1),inset 0 0 0 11px #fff}
+.band{background:var(--c1);color:#fff}
+.band .lede{color:rgba(255,255,255,.82)}
+.band .btn{background:var(--c2);color:#14161a}
+.bw{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+@media(max-width:700px){.bw{grid-template-columns:1fr}}
+.fw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+@media(max-width:820px){.fw{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #eee;border-radius:22px;padding:24px;box-shadow:0 20px 40px -20px rgba(0,0,0,.25)}
+.card label{display:block;font-size:14px;font-weight:700;color:var(--soft);margin-bottom:12px}
+.card input,.card textarea{display:block;width:100%;margin-top:5px;font:inherit;padding:12px;border:1px solid #d9dce2;border-radius:12px;background:#fafbfc}
+.card .btn{width:100%}
+.contact{border-top:1px solid #eee}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;margin-top:24px}
+.cg h3{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--c1);margin-bottom:6px}.cg p{margin:0;overflow-wrap:anywhere;font-size:17px}
+footer{background:#111;color:#bbb;font-size:14px;padding:0 max(5vw,16px)}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding:22px 0}
+.mcall{display:none}
+@media(max-width:700px){.mcall{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;box-shadow:0 10px 30px rgba(0,0,0,.35)}footer{padding-bottom:76px}}
+
+.rev{background:var(--revbg);color:#fff}
+.rev .lede{color:rgba(255,255,255,.82)}
+.rev .kick{color:var(--c2);filter:none}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:28px}
+figure{margin:0;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:22px}
+.stars{color:var(--star);letter-spacing:2px}
+blockquote{margin:10px 0 12px;font-size:18px;font-weight:600;line-height:1.4}
+figcaption{font-size:14px;opacity:.75}
+</style>
+</head>
+<body>
+<div class="demo">Sample site made for BeerBellys by Abarca Web Design</div>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#1f3b3a"/><g fill="none" stroke="#f0a330" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="translate(6 6)"><path d="M6 7h9v13H6z"/><path d="M15 10h2a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-2"/><path d="M6 7a3 3 0 0 1 5-2 3 3 0 0 1 4 2"/></g></svg><span>BeerBellys</span></a><div class="links"><a href="#services">Menu</a><a href="#quote">Order</a><a href="#contact">Contact</a><a class="btn" href="tel:+19202953746">Call</a></div></div></nav>
+<header class="hero">
+ <div class="w hw">
+  <div class="htxt">
+   <span class="tag">Bar and grill on Water Street, Princeton</span>
+   <h1>Craft beer and food you won&#x27;t find at other bars.</h1>
+   <p>BeerBellys pours seven craft beers on tap and makes its soups and sauces in-house, with no deep fryers, plus pool and darts on Water Street in Princeton.</p>
+   <div class="cta"><a class="btn accent" href="tel:+19202953746">Call 920-295-3746</a><a class="btn ghost" href="#quote">Call in an order</a></div>
+  </div>
+  <div class="art"><svg viewBox="0 0 480 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a bar counter with beer taps, a pint and a dartboard"><rect width="480" height="400" fill="#2a4a48"/><rect x="0" y="0" width="480" height="230" fill="#24403e"/><g fill="#3a5f5c"><rect x="30" y="40" width="160" height="10" rx="3"/><rect x="30" y="100" width="160" height="10" rx="3"/></g><g><rect x="40" y="14" width="18" height="26" rx="3" fill="#7a4e30"/><rect x="66" y="18" width="18" height="22" rx="3" fill="#3d7a5a"/><rect x="92" y="12" width="18" height="28" rx="3" fill="#a33b2f"/><rect x="118" y="16" width="18" height="24" rx="3" fill="#d79a2b"/><rect x="144" y="14" width="18" height="26" rx="3" fill="#5a3a7a"/><rect x="50" y="72" width="18" height="28" rx="3" fill="#d79a2b"/><rect x="80" y="76" width="18" height="24" rx="3" fill="#7a4e30"/><rect x="110" y="70" width="18" height="30" rx="3" fill="#3d7a5a"/></g><g transform="translate(360 90)"><circle r="56" fill="#1a1a1a"/><circle r="46" fill="#e8d9b5"/><circle r="34" fill="#1a1a1a"/><circle r="24" fill="#c0392b"/><circle r="14" fill="#2e8b57"/><circle r="5" fill="#c0392b"/><path d="M30-40l-26 36" stroke="#f0a330" stroke-width="4"/></g><rect y="230" width="480" height="30" fill="#7a4e30"/><rect y="260" width="480" height="140" fill="#5a3a24"/><g transform="translate(70 150)"><rect width="200" height="14" rx="4" fill="#c7ccd2"/><rect x="12" y="14" width="12" height="40" fill="#9aa3ad"/><rect x="10" y="-26" width="16" height="30" rx="5" fill="#f0a330"/><rect x="39" y="14" width="12" height="40" fill="#9aa3ad"/><rect x="37" y="-26" width="16" height="30" rx="5" fill="#1f3b3a"/><rect x="66" y="14" width="12" height="40" fill="#9aa3ad"/><rect x="64" y="-26" width="16" height="30" rx="5" fill="#a33b2f"/><rect x="93" y="14" width="12" height="40" fill="#9aa3ad"/><rect x="91" y="-26" width="16" height="30" rx="5" fill="#3d7a5a"/><rect x="120" y="14" width="12" height="40" fill="#9aa3ad"/><rect x="118" y="-26" width="16" height="30" rx="5" fill="#f0a330"/><rect x="147" y="14" width="12" height="40" fill="#9aa3ad"/><rect x="145" y="-26" width="16" height="30" rx="5" fill="#5a3a7a"/><rect x="174" y="14" width="12" height="40" fill="#9aa3ad"/><rect x="172" y="-26" width="16" height="30" rx="5" fill="#d79a2b"/></g><g transform="translate(320 160)"><path d="M0 0h60l-6 70H6z" fill="#f0a330"/><path d="M-2 -6h64v16H-2z" fill="#fff" rx="6"/><circle cx="10" cy="-6" r="10" fill="#fff"/><circle cx="30" cy="-10" r="12" fill="#fff"/><circle cx="50" cy="-6" r="10" fill="#fff"/><path d="M60 14h10a10 10 0 0 1 0 30h-8" fill="none" stroke="#f6c35b" stroke-width="7"/></g><text x="240" y="330" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="42" fill="#f0a330">BEERBELLYS</text><text x="240" y="362" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="15" letter-spacing="3" fill="#e8d9b5">7 CRAFT TAPS &#183; POOL &#183; DARTS</text></svg></div>
+ </div>
+ <div class="w"><div class="stats"><div><b>4.7 stars</b><span>from 135 Restaurantji reviews</span></div><div><b>7 taps</b><span>of craft beer</span></div><div><b>No fryers</b><span>house-made food</span></div></div></div>
+</header>
+<section class="b" id="services"><div class="w"><span class="kick">On the menu</span><h2>Better than bar food</h2><p class="lede">Soups and sauces made in-house, and no deep fryers in the kitchen.</p><div class="grid"><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/></svg><h3>Gyros and fish tacos</h3><p>Fish tacos come with a house-made lime crema.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><h3>Bowls and mac</h3><p>Rice and potato bowls and a six-cheese mac and cheese.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg><h3>Bomb Breakfast Burrito</h3><p>Plus Naked Wings, house soups and spinach dip.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M6 7h9v13H6z"/><path d="M15 10h2a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-2"/><path d="M6 7a3 3 0 0 1 5-2 3 3 0 0 1 4 2"/></svg><h3>Seven craft taps</h3><p>Plus craft sodas, with pool and darts.</p></div></div></div></section>
+<section class="b rev" id="reviews"><div class="w"><span class="kick">Reviews</span><h2>Why people come back</h2><p class="lede">Rated 4.7 on Restaurantji.</p><div class="rgrid"><figure><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>The owner and bartenders were a lot of fun, with a great atmosphere.</blockquote><figcaption>What Restaurantji reviewers mention</figcaption></figure><figure><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>Food better than standard bar fare. Try the mashed potato bowl.</blockquote><figcaption>What Yelp reviewers mention</figcaption></figure><figure><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>Friendly staff, fair beer prices and a good beer selection.</blockquote><figcaption>What Yelp reviewers mention</figcaption></figure></div></div></section>
+<section class="b about"><div class="w aw"><div><span class="kick">Your Water Street spot</span><h2>A bar that takes its food seriously</h2><p class="lede">BeerBellys is a Princeton bar and grill with seven craft beers on tap, craft sodas, pool and darts, and a kitchen that makes its own soups and sauces instead of running a fryer.</p></div><ul class="checks"><li>7 craft beers on tap</li><li>Soups and sauces made in-house</li><li>No deep fryers</li><li>Pool and darts</li></ul></div></section>
+<section class="b band"><div class="w bw"><div><h2>Order ahead for pickup</h2><p class="lede">Order your food from your phone and it will be ready when you walk in.</p></div><a class="btn solid" href="#">Order online</a></div></section>
+<section class="b" id="quote"><div class="w fw"><div><span class="kick">Parties and orders</span><h2>Planning a group night?</h2><p class="lede">Tell us how many people and when, and we will get back to you. Or just call <a href="tel:+19202953746">920-295-3746</a>.</p></div><form class="card" onsubmit="event.preventDefault();this.innerHTML='<h3>Thanks! This is a sample form.</h3>'"><label>Name<input required></label><label>Phone<input type="tel" required></label><label>Date and group size<input></label><label>Anything we should know?<textarea rows="3"></textarea></label><button class="btn solid" type="submit">Send request</button></form></div></section>
+<section class="b contact" id="contact"><div class="w"><h2>Get in touch</h2><div class="cg"><div><h3>Call</h3><p><a href="tel:+19202953746">920-295-3746</a></p></div><div><h3>Email</h3><p><a href="mailto:BeerBellys@hotmail.com">BeerBellys@hotmail.com</a></p></div><div><h3>Find us</h3><p><a href="https://maps.google.com/?q=512+W+Water+St,+Princeton,+WI+54968" target="_blank" rel="noopener">512 W Water St, Princeton, WI 54968</a></p></div><div><h3>Hours</h3><p><a href="tel:+19202953746">Call for today&#x27;s kitchen hours</a></p></div></div></div></section>
+<footer><div class="w"><div>&copy; 2026 BeerBellys &middot; Princeton, WI</div><div>Sample design by Abarca Web Design</div></div></footer>
+<a class="btn accent mcall" href="tel:+19202953746">Call 920-295-3746</a>
+</body>
+</html>
