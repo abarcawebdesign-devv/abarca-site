@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mocha Town | Coldwater, MI</title>
+<meta name="description" content="Named after the old coffee port of Mocha in Yemen, Mocha Town serves Yemeni coffee, teas, matcha, smoothies and pastries on South Willowbrook Road.">
+<style>:root{--c1:#6b3d1f;--c2:#e2a95a;--bg2:#f6eee4;--revbg:#3f2312;--star:#f5b301;--ink:#16181d;--soft:#545a66}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.015em}
+a{color:var(--c1)}
+.w{max-width:1140px;margin:0 auto}
+.b{padding:clamp(48px,6vw,88px) max(5vw,16px)}
+.demo{background:#111;color:#ddd;text-align:center;font-size:12.5px;padding:6px 12px}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.97);backdrop-filter:blur(6px);border-bottom:1px solid #eee;padding:0 max(5vw,16px)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:850;font-size:18px;color:var(--c1);text-decoration:none;line-height:1.1}
+.logo svg{width:36px;height:36px;flex:none}
+.links{display:flex;gap:22px;align-items:center}
+.links a{text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}
+.links .btn{color:#fff;min-height:42px;padding:0 20px;background:var(--c1)}
+@media(max-width:860px){.links a:not(.btn){display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:750;text-decoration:none;border:0;cursor:pointer;font-size:16px;font-family:inherit;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.solid{background:var(--c1);color:#fff}
+.accent{background:var(--c2);color:#14161a}
+.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.75)}
+.hero{background:var(--c1);color:#fff;padding:clamp(32px,5vw,72px) max(5vw,16px) clamp(36px,5vw,64px);position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:auto -10% -40% 40%;height:80%;background:radial-gradient(closest-side,rgba(255,255,255,.10),transparent);pointer-events:none}
+.hw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center;position:relative}
+.tag{display:inline-block;background:rgba(255,255,255,.14);color:#fff;padding:6px 14px;border-radius:99px;font-size:14px;font-weight:700;margin-bottom:18px}
+.hero h1{font-size:clamp(36px,5.2vw,62px);font-weight:850}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:rgba(255,255,255,.88);margin:18px 0 0;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.art{border-radius:28px;overflow:hidden;box-shadow:0 34px 70px -24px rgba(0,0,0,.55);aspect-ratio:6/5;background:#fff;border:6px solid rgba(255,255,255,.12)}
+.art svg{display:block;width:100%;height:100%}
+@media(max-width:860px){.hw{grid-template-columns:1fr}}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(32px,4vw,56px);background:#fff;color:var(--ink);border-radius:20px;padding:18px;box-shadow:0 16px 40px -16px rgba(0,0,0,.4);position:relative}
+.stats div{text-align:center;padding:6px}
+.stats b{display:block;font-size:clamp(17px,2.2vw,26px);color:var(--c1);line-height:1.15}
+.stats span{font-size:14px;color:var(--soft)}
+@media(max-width:520px){.stats{grid-template-columns:1fr}}
+.kick{display:block;text-transform:uppercase;letter-spacing:.1em;font-size:13px;font-weight:800;color:var(--c2);margin-bottom:8px;filter:brightness(.8)}
+h2{font-size:clamp(28px,3.8vw,42px)}
+.lede{color:var(--soft);margin:12px 0 0;font-size:17px;max-width:40em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:32px}
+.s{background:#fff;border:1px solid #ebedf0;border-radius:20px;padding:24px;transition:transform .2s,box-shadow .2s}
+.s:hover{transform:translateY(-3px);box-shadow:0 14px 30px -14px rgba(0,0,0,.25)}
+.ic{width:46px;height:46px;padding:10px;border-radius:14px;background:var(--bg2);fill:none;stroke:var(--c1);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.s h3{font-size:19px;margin-bottom:6px}.s p{margin:0;color:var(--soft)}
+.about{background:var(--bg2)}
+.aw{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,60px);align-items:center}
+@media(max-width:820px){.aw{grid-template-columns:1fr}}
+.checks{list-style:none;margin:0;padding:24px;background:#fff;border-radius:22px;box-shadow:0 20px 40px -22px rgba(0,0,0,.3)}
+.checks li{padding:12px 0 12px 36px;position:relative;font-weight:650;border-bottom:1px solid #f0f0f0}
+.checks li:last-child{border:0}
+.checks li:before{content:"";position:absolute;left:0;top:13px;width:22px;height:22px;border-radius:50%;background:var(--c1);box-shadow:inset 0 0 0 6px var(--c1),inset 0 0 0 11px #fff}
+.band{background:var(--c1);color:#fff}
+.band .lede{color:rgba(255,255,255,.82)}
+.band .btn{background:var(--c2);color:#14161a}
+.bw{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+@media(max-width:700px){.bw{grid-template-columns:1fr}}
+.fw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+@media(max-width:820px){.fw{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #eee;border-radius:22px;padding:24px;box-shadow:0 20px 40px -20px rgba(0,0,0,.25)}
+.card label{display:block;font-size:14px;font-weight:700;color:var(--soft);margin-bottom:12px}
+.card input,.card textarea{display:block;width:100%;margin-top:5px;font:inherit;padding:12px;border:1px solid #d9dce2;border-radius:12px;background:#fafbfc}
+.card .btn{width:100%}
+.contact{border-top:1px solid #eee}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;margin-top:24px}
+.cg h3{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--c1);margin-bottom:6px}.cg p{margin:0;overflow-wrap:anywhere;font-size:17px}
+footer{background:#111;color:#bbb;font-size:14px;padding:0 max(5vw,16px)}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding:22px 0}
+.mcall{display:none}
+@media(max-width:700px){.mcall{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;box-shadow:0 10px 30px rgba(0,0,0,.35)}footer{padding-bottom:76px}}
+
+.rev{background:var(--revbg);color:#fff}
+.rev .lede{color:rgba(255,255,255,.82)}
+.rev .kick{color:var(--c2);filter:none}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:28px}
+figure{margin:0;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:22px}
+.stars{color:var(--star);letter-spacing:2px}
+blockquote{margin:10px 0 12px;font-size:18px;font-weight:600;line-height:1.4}
+figcaption{font-size:14px;opacity:.75}
+</style>
+
+</head>
+<body>
+<div class="demo">Sample site made for Mocha Town by Abarca Web Design</div>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#6b3d1f"/><g fill="none" stroke="#e2a95a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="translate(6 6)"><path d="M4 8h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z"/><path d="M17 9h2a2 2 0 0 1 0 4h-2"/><path d="M8 3v2M12 3v2"/></g></svg><span>Mocha Town</span></a><div class="links"><a href="#services">Menu</a><a href="#quote">Reserve</a><a href="#contact">Contact</a><a class="btn" href="tel:+15173170138">Call</a></div></div></nav>
+<header class="hero">
+ <div class="w hw">
+  <div class="htxt">
+   <span class="tag">Family-owned, Yemeni-inspired coffee</span>
+   <h1>Traditional Yemeni coffee in Coldwater.</h1>
+   <p>Named after the old coffee port of Mocha in Yemen, Mocha Town serves Yemeni coffee, teas, matcha, smoothies and pastries on South Willowbrook Road.</p>
+   <div class="cta"><a class="btn accent" href="tel:+15173170138">Call (517) 317-0138</a><a class="btn ghost" href="#quote">See the menu</a></div>
+  </div>
+  <div class="art"><svg viewBox="0 0 480 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a traditional coffee pot pouring into a cup beside pastries"><rect width="480" height="400" fill="#f3e7d7"/><rect y="318" width="480" height="82" fill="#d8bf9e"/><g fill="#e5d3bb"><path d="M30 318V140l40-40 40 40v178zM370 318V170l30-30 30 30v148z"/></g><g transform="translate(170 170)"><path d="M-30 120l-14-80q44-24 88 0l-14 80z" fill="#c8963e"/><path d="M-44 40q44-24 88 0l-8-30q-36-18-72 0z" fill="#b07f2c"/><path d="M-8 -6q8-26 16 0" fill="#c8963e"/><circle cy="-14" r="8" fill="#b07f2c"/><path d="M44 50q30 0 36 26" stroke="#b07f2c" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M-40 40l-36-22" stroke="#b07f2c" stroke-width="10" stroke-linecap="round"/><path d="M-76 18q-6 40-2 80" stroke="#6b3d1f" stroke-width="6" fill="none" stroke-linecap="round"/></g><g transform="translate(110 300)"><path d="M-34 -30h68l-6 34a16 16 0 0 1-16 12h-24a16 16 0 0 1-16-12z" fill="#fff"/><ellipse cy="-30" rx="34" ry="8" fill="#6b3d1f"/><path d="M34 -22q18 2 14 18-4 10-16 8" stroke="#fff" stroke-width="7" fill="none"/></g><g transform="translate(340 290)"><ellipse cy="26" rx="100" ry="16" fill="#fff"/><path d="M-70 18q10-46 50-40 34 2 36 40z" fill="#e2a95a"/><path d="M-52 4q20-16 50-6" stroke="#b9772f" stroke-width="5" fill="none"/><path d="M20 20q4-34 30-34t30 34z" fill="#f1c27a"/><circle cx="40" cy="0" r="4" fill="#6b3d1f"/><circle cx="58" cy="6" r="4" fill="#6b3d1f"/></g><g stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".9"><path d="M100 250c-8-12 8-20 0-34"/><path d="M122 250c-8-12 8-20 0-34"/></g><text x="340" y="120" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="34" fill="#6b3d1f">Mocha Town</text></svg></div>
+ </div>
+ <div class="w"><div class="stats"><div><b>Open 6:30am</b><span>Monday to Friday</span></div><div><b>Late Fridays</b><span>open until 10pm</span></div><div><b>Meeting room</b><span>plus a gaming lounge</span></div></div></div>
+</header>
+<section class="b" id="services"><div class="w"><span class="kick">The menu</span><h2>Something for every cup</h2><p class="lede">Coffee the traditional way, plus plenty for non-coffee drinkers.</p><div class="grid"><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M4 8h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z"/><path d="M17 9h2a2 2 0 0 1 0 4h-2"/><path d="M8 3v2M12 3v2"/></svg><h3>Yemeni coffee</h3><p>Traditional Yemeni coffee, the drink Mocha Town is named for.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 19c0-8 6-14 15-14 0 9-6 15-14 15"/><path d="M5 19l7-7"/></svg><h3>Teas and matcha</h3><p>Hot teas and matcha drinks.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/></svg><h3>Smoothies and refreshers</h3><p>Fruit smoothies and fruit refreshers.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M4 20h16v-7H4z"/><path d="M4 15c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 4 0"/><path d="M12 13V9M12 6v.5"/></svg><h3>Pastries and treats</h3><p>Muffins, pastries and other treats to go with your drink.</p></div></div></div></section>
+<section class="b rev" id="reviews"><div class="w"><span class="kick">In the news</span><h2>A new favorite in Coldwater</h2><p class="lede">Featured on WTVB when the shop opened in 2025.</p><div class="rgrid"><figure><blockquote>Named after the port of Mocha in Yemen, long known for its coffee trade.</blockquote><figcaption>WTVB Business Beat, April 2025</figcaption></figure><figure><blockquote>Seating for customers plus a small conference room for meetings.</blockquote><figcaption>WTVB Business Beat, April 2025</figcaption></figure><figure><blockquote>Specialty coffee, matcha and pastries, with a gaming lounge and more.</blockquote><figcaption>Coldwater Area Chamber listing</figcaption></figure></div></div></section>
+<section class="b about"><div class="w aw"><div><span class="kick">About us</span><h2>Run by the Abdullah family</h2><p class="lede">Mocha Town is owned by members of Coldwater&#x27;s Abdullah family and managed by Hashed Abdullah. You will find it in the plaza near the Coldwater UPS Store, with room to sit, a meeting room and a gaming lounge.</p></div><ul class="checks"><li>Family owned</li><li>Traditional Yemeni coffee</li><li>Meeting room available</li><li>Near the Coldwater UPS Store</li></ul></div></section>
+<section class="b band"><div class="w bw"><div><h2>Need a spot to meet?</h2><p class="lede">Call to book the conference room for your next meeting.</p></div><a class="btn solid" href="tel:+15173170138">Call the shop</a></div></section>
+<section class="b" id="quote"><div class="w fw"><div><span class="kick">Reserve</span><h2>Book the meeting room</h2><p class="lede">Tell us the day, the time and how many people. Or just call <a href="tel:+15173170138">(517) 317-0138</a>.</p></div><form class="card" onsubmit="event.preventDefault();this.innerHTML='<h3>Thanks! This is a sample form.</h3>'"><label>Name<input required></label><label>Phone<input type="tel" required></label><label>Day and time<input></label><label>How many people, and anything else?<textarea rows="3"></textarea></label><button class="btn solid" type="submit">Send</button></form></div></section>
+<section class="b contact" id="contact"><div class="w"><h2>Visit or call</h2><div class="cg"><div><h3>Call</h3><p><a href="tel:+15173170138">(517) 317-0138</a></p></div><div><h3>Email</h3><p><a href="mailto:mochatowncw@gmail.com">mochatowncw@gmail.com</a></p></div><div><h3>Find us</h3><p><a href="https://maps.google.com/?q=352+S+Willowbrook+Rd,+Ste+D,+Coldwater,+MI+49036" target="_blank" rel="noopener">352 S Willowbrook Rd, Ste D, Coldwater, MI 49036</a></p></div><div><h3>Hours</h3><p>Mon&ndash;Thu 6:30am&ndash;8pm<br>Fri 6:30am&ndash;10pm<br>Sat 9am&ndash;10pm</p></div></div></div></section>
+<footer><div class="w"><div>&copy; 2026 Mocha Town &middot; Coldwater, MI</div><div>Sample design by Abarca Web Design</div></div></footer>
+<a class="btn accent mcall" href="tel:+15173170138">Call (517) 317-0138</a>
+</body>
+</html>
