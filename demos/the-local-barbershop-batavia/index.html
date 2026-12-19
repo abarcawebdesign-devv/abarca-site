@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Local Barbershop | Batavia, NY</title>
+<meta name="description" content="Skin fades, hot-towel razor shaves and beard trims from three local barbers on Ellicott Street in Batavia.">
+<style>:root{--c1:#1d2b3a;--c2:#c8102e;--bg2:#eef1f5;--revbg:#2b3e52;--star:#f5b301;--ink:#16181d;--soft:#545a66}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.015em}
+a{color:var(--c1)}
+.w{max-width:1140px;margin:0 auto}
+.b{padding:clamp(48px,6vw,88px) max(5vw,16px)}
+.demo{background:#111;color:#ddd;text-align:center;font-size:12.5px;padding:6px 12px}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.97);backdrop-filter:blur(6px);border-bottom:1px solid #eee;padding:0 max(5vw,16px)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:850;font-size:18px;color:var(--c1);text-decoration:none;line-height:1.1}
+.logo svg{width:36px;height:36px;flex:none}
+.links{display:flex;gap:22px;align-items:center}
+.links a{text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}
+.links .btn{color:#fff;min-height:42px;padding:0 20px;background:var(--c1)}
+@media(max-width:860px){.links a:not(.btn){display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:750;text-decoration:none;border:0;cursor:pointer;font-size:16px;font-family:inherit;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.solid{background:var(--c1);color:#fff}
+.accent{background:var(--c2);color:#14161a}
+.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.75)}
+.hero{background:var(--c1);color:#fff;padding:clamp(32px,5vw,72px) max(5vw,16px) clamp(36px,5vw,64px);position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:auto -10% -40% 40%;height:80%;background:radial-gradient(closest-side,rgba(255,255,255,.10),transparent);pointer-events:none}
+.hw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center;position:relative}
+.tag{display:inline-block;background:rgba(255,255,255,.14);color:#fff;padding:6px 14px;border-radius:99px;font-size:14px;font-weight:700;margin-bottom:18px}
+.hero h1{font-size:clamp(36px,5.2vw,62px);font-weight:850}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:rgba(255,255,255,.88);margin:18px 0 0;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.art{border-radius:28px;overflow:hidden;box-shadow:0 34px 70px -24px rgba(0,0,0,.55);aspect-ratio:6/5;background:#fff;border:6px solid rgba(255,255,255,.12)}
+.art svg{display:block;width:100%;height:100%}
+@media(max-width:860px){.hw{grid-template-columns:1fr}}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(32px,4vw,56px);background:#fff;color:var(--ink);border-radius:20px;padding:18px;box-shadow:0 16px 40px -16px rgba(0,0,0,.4);position:relative}
+.stats div{text-align:center;padding:6px}
+.stats b{display:block;font-size:clamp(17px,2.2vw,26px);color:var(--c1);line-height:1.15}
+.stats span{font-size:14px;color:var(--soft)}
+@media(max-width:520px){.stats{grid-template-columns:1fr}}
+.kick{display:block;text-transform:uppercase;letter-spacing:.1em;font-size:13px;font-weight:800;color:var(--c2);margin-bottom:8px;filter:brightness(.8)}
+h2{font-size:clamp(28px,3.8vw,42px)}
+.lede{color:var(--soft);margin:12px 0 0;font-size:17px;max-width:40em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:32px}
+.s{background:#fff;border:1px solid #ebedf0;border-radius:20px;padding:24px;transition:transform .2s,box-shadow .2s}
+.s:hover{transform:translateY(-3px);box-shadow:0 14px 30px -14px rgba(0,0,0,.25)}
+.ic{width:46px;height:46px;padding:10px;border-radius:14px;background:var(--bg2);fill:none;stroke:var(--c1);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.s h3{font-size:19px;margin-bottom:6px}.s p{margin:0;color:var(--soft)}
+.about{background:var(--bg2)}
+.aw{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,60px);align-items:center}
+@media(max-width:820px){.aw{grid-template-columns:1fr}}
+.checks{list-style:none;margin:0;padding:24px;background:#fff;border-radius:22px;box-shadow:0 20px 40px -22px rgba(0,0,0,.3)}
+.checks li{padding:12px 0 12px 36px;position:relative;font-weight:650;border-bottom:1px solid #f0f0f0}
+.checks li:last-child{border:0}
+.checks li:before{content:"";position:absolute;left:0;top:13px;width:22px;height:22px;border-radius:50%;background:var(--c1);box-shadow:inset 0 0 0 6px var(--c1),inset 0 0 0 11px #fff}
+.band{background:var(--c1);color:#fff}
+.band .lede{color:rgba(255,255,255,.82)}
+.band .btn{background:var(--c2);color:#14161a}
+.bw{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+@media(max-width:700px){.bw{grid-template-columns:1fr}}
+.fw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+@media(max-width:820px){.fw{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #eee;border-radius:22px;padding:24px;box-shadow:0 20px 40px -20px rgba(0,0,0,.25)}
+.card label{display:block;font-size:14px;font-weight:700;color:var(--soft);margin-bottom:12px}
+.card input,.card textarea{display:block;width:100%;margin-top:5px;font:inherit;padding:12px;border:1px solid #d9dce2;border-radius:12px;background:#fafbfc}
+.card .btn{width:100%}
+.contact{border-top:1px solid #eee}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;margin-top:24px}
+.cg h3{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--c1);margin-bottom:6px}.cg p{margin:0;overflow-wrap:anywhere;font-size:17px}
+footer{background:#111;color:#bbb;font-size:14px;padding:0 max(5vw,16px)}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding:22px 0}
+.mcall{display:none}
+@media(max-width:700px){.mcall{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;box-shadow:0 10px 30px rgba(0,0,0,.35)}footer{padding-bottom:76px}}
+
+.rev{background:var(--revbg);color:#fff}
+.rev .lede{color:rgba(255,255,255,.82)}
+.rev .kick{color:var(--c2);filter:none}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:28px}
+figure{margin:0;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:22px}
+.stars{color:var(--star);letter-spacing:2px}
+blockquote{margin:10px 0 12px;font-size:18px;font-weight:600;line-height:1.4}
+figcaption{font-size:14px;opacity:.75}
+
+</style>
+</head>
+<body>
+<div class="demo">Sample site made for The Local Barbershop by Abarca Web Design</div>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#1d2b3a"/><g fill="none" stroke="#c8102e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="translate(6 6)"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></g></svg><span>The Local Barbershop</span></a><div class="links"><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><a class="btn" href="tel:+15854833060">Call</a></div></div></nav>
+<header class="hero">
+ <div class="w hw">
+  <div class="htxt">
+   <span class="tag">466 Ellicott St, Batavia</span>
+   <h1>Fresh cuts in a shop that feels like home.</h1>
+   <p>Skin fades, hot-towel razor shaves and beard trims from three local barbers on Ellicott Street in Batavia.</p>
+   <div class="cta"><a class="btn accent" href="tel:+15854833060">Call (585) 483-3060</a><a class="btn ghost" href="#quote">Book a cut</a></div>
+  </div>
+  <div class="art"><svg viewBox="0 0 480 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a barber shop with a striped pole and a barber chair"><rect width="480" height="400" fill="#f3ede4"/><rect y="300" width="480" height="100" fill="#3a2f2a"/><g fill="#4a3c35"><path d="M0 300h480v8H0z"/></g>
+<g transform="translate(70 70)"><rect x="-16" y="0" width="32" height="170" rx="16" fill="#fff" stroke="#ccc" stroke-width="3"/><clipPath id="pole"><rect x="-13" y="4" width="26" height="162" rx="13"/></clipPath><g clip-path="url(#pole)"><g fill="#c8102e"><path d="M-20 10l40-30v16l-40 30zM-20 50l40-30v16l-40 30zM-20 90l40-30v16l-40 30zM-20 130l40-30v16l-40 30zM-20 170l40-30v16l-40 30z"/></g><g fill="#1d2b3a"><path d="M-20 30l40-30v8l-40 30zM-20 70l40-30v8l-40 30zM-20 110l40-30v8l-40 30zM-20 150l40-30v8l-40 30z"/></g></g><rect x="-20" y="-12" width="40" height="14" rx="6" fill="#bbb"/><rect x="-20" y="168" width="40" height="14" rx="6" fill="#bbb"/></g>
+<rect x="150" y="50" width="280" height="170" rx="14" fill="#d9e3ea" stroke="#b9a58f" stroke-width="10"/><path d="M180 70l60 0-80 120M300 70l-90 140" fill="none" stroke="#fff" stroke-width="6" opacity=".6"/>
+<g transform="translate(290 260)"><rect x="-70" y="-30" width="140" height="70" rx="22" fill="#1d2b3a"/><rect x="-80" y="-80" width="30" height="110" rx="12" fill="#1d2b3a"/><rect x="50" y="-80" width="30" height="110" rx="12" fill="#1d2b3a"/><rect x="-60" y="-120" width="120" height="100" rx="24" fill="#1d2b3a"/><rect x="-10" y="40" width="20" height="40" fill="#999"/><ellipse cy="84" rx="60" ry="10" fill="#777"/><rect x="-44" y="-112" width="88" height="80" rx="18" fill="#000" opacity=".12"/></g>
+<g transform="translate(410 260)"><rect x="-6" y="-4" width="12" height="44" rx="5" fill="#222"/><path d="M-6 -4h12l-3-22h-6z" fill="#ccc"/></g>
+<text x="290" y="100" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="22" fill="#3a2f2a" opacity=".7">The Local Barbershop</text></svg></div>
+ </div>
+ <div class="w"><div class="stats"><div><b>5.0 stars</b><span>198 reviews on Booksy</span></div><div><b>3 barbers</b><span>Alton, Tommy and Damian</span></div><div><b>Ellicott St</b><span>downtown Batavia</span></div></div></div>
+</header>
+<section class="b" id="services"><div class="w"><span class="kick">Services</span><h2>Cuts, shaves and the works</h2><p class="lede">Walk in or book ahead. Call the shop for current prices.</p><div class="grid"><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg><h3>Skin fades</h3><p>Clean, sharp fades done the way you ask.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M4 20 14 10"/><rect x="13" y="3" width="8" height="5" rx="1" transform="rotate(45 17 5.5)"/></svg><h3>Hot-towel razor shave</h3><p>A classic straight-razor shave with a hot towel.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><h3>VIP package</h3><p>Cut, hot towel shave or beard trim, eyebrows and neck shave.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg><h3>First responders</h3><p>Discounted cuts for first responders. Ask about after-hours cuts.</p></div></div></div></section>
+<section class="b rev" id="reviews"><div class="w"><span class="kick">What customers mention</span><h2>Why people keep coming back</h2><p class="lede">Short paraphrases of real review themes and local coverage.</p><div class="rgrid"><figure><blockquote>A relaxed shop with couches, chairs and a cooler. It feels like hanging out with friends.</blockquote><figcaption>The Batavian, Feb 2025</figcaption></figure><figure><blockquote>Three friends from Alexander High School who wanted the shop to feel like home.</blockquote><figcaption>The Batavian, Feb 2025</figcaption></figure><figure><blockquote>5.0 stars across 198 reviews.</blockquote><figcaption>Booksy</figcaption></figure></div></div></section>
+<section class="b about"><div class="w aw"><div><span class="kick">About us</span><h2>Three barbers, one hometown shop</h2><p class="lede">Alton, Tommy and Damian took over the former Canzoneri&#x27;s Barbershop on Ellicott Street in early 2025. They kept it a neighborhood shop: good cuts, good conversation and a spot where everybody feels welcome.</p></div><ul class="checks"><li>Skin fades and classic cuts</li><li>Hot-towel razor shaves</li><li>First responder discount</li><li>After-hours cuts on request</li></ul></div></section>
+<section class="b band"><div class="w bw"><div><h2>Need a cut this week?</h2><p class="lede">Call the shop and grab a chair.</p></div><a class="btn solid" href="tel:+15854833060">Call the shop</a></div></section>
+<section class="b" id="quote"><div class="w fw"><div><span class="kick">Book</span><h2>Request a time</h2><p class="lede">Tell us when works and which barber you want. Or just call <a href="tel:+15854833060">(585) 483-3060</a>.</p></div><form class="card" onsubmit="event.preventDefault();this.innerHTML='<h3>Thanks! This is a sample form.</h3>'"><label>Name<input required></label><label>Phone<input type="tel" required></label><label>Preferred day and time<input></label><label>Barber (Alton, Tommy or Damian)<input></label><label>Anything else?<textarea rows="3"></textarea></label><button class="btn solid" type="submit">Send</button></form></div></section>
+<section class="b contact" id="contact"><div class="w"><h2>Visit or call</h2><div class="cg"><div><h3>Call</h3><p><a href="tel:+15854833060">(585) 483-3060</a></p></div><div><h3>Email</h3><p><a href="mailto:thelocalbarbershop01@gmail.com">thelocalbarbershop01@gmail.com</a></p></div><div><h3>Find us</h3><p><a href="https://maps.google.com/?q=466+Ellicott+St,+Batavia,+NY+14020" target="_blank" rel="noopener">466 Ellicott St, Batavia, NY 14020</a></p></div><div><h3>Hours</h3><p><a href="tel:+15854833060">Call for today&#x27;s hours</a></p></div></div></div></section>
+<footer><div class="w"><div>&copy; 2026 The Local Barbershop &middot; Batavia, NY</div><div>Sample design by Abarca Web Design</div></div></footer>
+<a class="btn accent mcall" href="tel:+15854833060">Call (585) 483-3060</a>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Coffee Press | Batavia, NY</title>
+<meta name="description" content="The Coffee Press - Eatery &amp; Wine Bar serves lattes, breakfast sandwiches and generous lunches in a roomy brick-and-wood space in downtown Batavia.">
+<style>:root{--c1:#4a2c1d;--c2:#f2c14e;--bg2:#f6efe7;--revbg:#6b3f2a;--star:#f5b301;--ink:#16181d;--soft:#545a66}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.015em}
+a{color:var(--c1)}
+.w{max-width:1140px;margin:0 auto}
+.b{padding:clamp(48px,6vw,88px) max(5vw,16px)}
+.demo{background:#111;color:#ddd;text-align:center;font-size:12.5px;padding:6px 12px}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.97);backdrop-filter:blur(6px);border-bottom:1px solid #eee;padding:0 max(5vw,16px)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:850;font-size:18px;color:var(--c1);text-decoration:none;line-height:1.1}
+.logo svg{width:36px;height:36px;flex:none}
+.links{display:flex;gap:22px;align-items:center}
+.links a{text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}
+.links .btn{color:#fff;min-height:42px;padding:0 20px;background:var(--c1)}
+@media(max-width:860px){.links a:not(.btn){display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:750;text-decoration:none;border:0;cursor:pointer;font-size:16px;font-family:inherit;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.solid{background:var(--c1);color:#fff}
+.accent{background:var(--c2);color:#14161a}
+.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.75)}
+.hero{background:var(--c1);color:#fff;padding:clamp(32px,5vw,72px) max(5vw,16px) clamp(36px,5vw,64px);position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:auto -10% -40% 40%;height:80%;background:radial-gradient(closest-side,rgba(255,255,255,.10),transparent);pointer-events:none}
+.hw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center;position:relative}
+.tag{display:inline-block;background:rgba(255,255,255,.14);color:#fff;padding:6px 14px;border-radius:99px;font-size:14px;font-weight:700;margin-bottom:18px}
+.hero h1{font-size:clamp(36px,5.2vw,62px);font-weight:850}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:rgba(255,255,255,.88);margin:18px 0 0;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.art{border-radius:28px;overflow:hidden;box-shadow:0 34px 70px -24px rgba(0,0,0,.55);aspect-ratio:6/5;background:#fff;border:6px solid rgba(255,255,255,.12)}
+.art svg{display:block;width:100%;height:100%}
+@media(max-width:860px){.hw{grid-template-columns:1fr}}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(32px,4vw,56px);background:#fff;color:var(--ink);border-radius:20px;padding:18px;box-shadow:0 16px 40px -16px rgba(0,0,0,.4);position:relative}
+.stats div{text-align:center;padding:6px}
+.stats b{display:block;font-size:clamp(17px,2.2vw,26px);color:var(--c1);line-height:1.15}
+.stats span{font-size:14px;color:var(--soft)}
+@media(max-width:520px){.stats{grid-template-columns:1fr}}
+.kick{display:block;text-transform:uppercase;letter-spacing:.1em;font-size:13px;font-weight:800;color:var(--c2);margin-bottom:8px;filter:brightness(.8)}
+h2{font-size:clamp(28px,3.8vw,42px)}
+.lede{color:var(--soft);margin:12px 0 0;font-size:17px;max-width:40em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:32px}
+.s{background:#fff;border:1px solid #ebedf0;border-radius:20px;padding:24px;transition:transform .2s,box-shadow .2s}
+.s:hover{transform:translateY(-3px);box-shadow:0 14px 30px -14px rgba(0,0,0,.25)}
+.ic{width:46px;height:46px;padding:10px;border-radius:14px;background:var(--bg2);fill:none;stroke:var(--c1);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.s h3{font-size:19px;margin-bottom:6px}.s p{margin:0;color:var(--soft)}
+.about{background:var(--bg2)}
+.aw{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,60px);align-items:center}
+@media(max-width:820px){.aw{grid-template-columns:1fr}}
+.checks{list-style:none;margin:0;padding:24px;background:#fff;border-radius:22px;box-shadow:0 20px 40px -22px rgba(0,0,0,.3)}
+.checks li{padding:12px 0 12px 36px;position:relative;font-weight:650;border-bottom:1px solid #f0f0f0}
+.checks li:last-child{border:0}
+.checks li:before{content:"";position:absolute;left:0;top:13px;width:22px;height:22px;border-radius:50%;background:var(--c1);box-shadow:inset 0 0 0 6px var(--c1),inset 0 0 0 11px #fff}
+.band{background:var(--c1);color:#fff}
+.band .lede{color:rgba(255,255,255,.82)}
+.band .btn{background:var(--c2);color:#14161a}
+.bw{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+@media(max-width:700px){.bw{grid-template-columns:1fr}}
+.fw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+@media(max-width:820px){.fw{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #eee;border-radius:22px;padding:24px;box-shadow:0 20px 40px -20px rgba(0,0,0,.25)}
+.card label{display:block;font-size:14px;font-weight:700;color:var(--soft);margin-bottom:12px}
+.card input,.card textarea{display:block;width:100%;margin-top:5px;font:inherit;padding:12px;border:1px solid #d9dce2;border-radius:12px;background:#fafbfc}
+.card .btn{width:100%}
+.contact{border-top:1px solid #eee}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;margin-top:24px}
+.cg h3{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--c1);margin-bottom:6px}.cg p{margin:0;overflow-wrap:anywhere;font-size:17px}
+footer{background:#111;color:#bbb;font-size:14px;padding:0 max(5vw,16px)}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding:22px 0}
+.mcall{display:none}
+@media(max-width:700px){.mcall{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;box-shadow:0 10px 30px rgba(0,0,0,.35)}footer{padding-bottom:76px}}
+
+.rev{background:var(--revbg);color:#fff}
+.rev .lede{color:rgba(255,255,255,.82)}
+.rev .kick{color:var(--c2);filter:none}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:28px}
+figure{margin:0;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:22px}
+.stars{color:var(--star);letter-spacing:2px}
+blockquote{margin:10px 0 12px;font-size:18px;font-weight:600;line-height:1.4}
+figcaption{font-size:14px;opacity:.75}
+
+</style>
+</head>
+<body>
+<div class="demo">Sample site made for The Coffee Press by Abarca Web Design</div>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#4a2c1d"/><g fill="none" stroke="#f2c14e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="translate(6 6)"><path d="M4 8h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z"/><path d="M17 10h2a2 2 0 0 1 0 4h-2"/><path d="M8 4c0 1 1 1 1 2M12 4c0 1 1 1 1 2"/></g></svg><span>The Coffee Press</span></a><div class="links"><a href="#services">Menu</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><a class="btn" href="tel:+15854833096">Call</a></div></div></nav>
+<header class="hero">
+ <div class="w hw">
+  <div class="htxt">
+   <span class="tag">Eatery &amp; Wine Bar · 13 Jackson St</span>
+   <h1>Coffee, breakfast and lunch on Jackson Street.</h1>
+   <p>The Coffee Press - Eatery &amp; Wine Bar serves lattes, breakfast sandwiches and generous lunches in a roomy brick-and-wood space in downtown Batavia.</p>
+   <div class="cta"><a class="btn accent" href="tel:+15854833096">Call (585) 483-3096</a><a class="btn ghost" href="#quote">Order ahead</a></div>
+  </div>
+  <div class="art"><svg viewBox="0 0 480 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a coffee cup and a breakfast sandwich on a cafe counter"><rect width="480" height="400" fill="#f6ece1"/><g fill="#b5653f" opacity=".25"><path d="M0 0h480v40H0z"/></g><g stroke="#c98e6a" stroke-width="2" opacity=".35"><path d="M0 80h480M0 120h480M0 160h480M0 200h480"/><path d="M60 40v40M180 80v40M300 40v40M420 80v40M120 120v40M240 160v40M360 120v40"/></g>
+<rect y="270" width="480" height="130" fill="#6b4a33"/><rect y="262" width="480" height="14" fill="#8a603f"/>
+<g transform="translate(170 228)"><path d="M-55 -60h110l-12 96a20 20 0 0 1-20 18h-46a20 20 0 0 1-20-18z" fill="#fff"/><path d="M55 -40h18a22 22 0 0 1 0 44H48" fill="none" stroke="#fff" stroke-width="12"/><ellipse cy="-60" rx="55" ry="12" fill="#7a4a2a"/><path d="M-20 -64q20 -14 40 0q-20 10 -40 0z" fill="#e9d2b4"/><ellipse cy="62" rx="90" ry="12" fill="#fff" opacity=".9"/></g>
+<g stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".9"><path d="M150 140c-10-16 10-24 0-42"/><path d="M180 140c-10-16 10-24 0-42"/></g>
+<g transform="translate(350 240)"><ellipse cy="48" rx="80" ry="12" fill="#fff"/><path d="M-60 40q0-50 60-50t60 50z" fill="#f2c14e"/><path d="M-60 40q0-50 60-50t60 50" fill="none" stroke="#b07a3a" stroke-width="4"/><rect x="-64" y="18" width="128" height="10" rx="5" fill="#6aa84f"/><rect x="-62" y="28" width="124" height="8" rx="4" fill="#e9a23b"/><path d="M-60 40q60 18 120 0" fill="#d7a35f"/></g>
+<g transform="translate(240 60)"><rect x="-120" y="-26" width="240" height="52" rx="12" fill="#4a2c1d"/><text y="9" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="22" fill="#fff">The Coffee Press</text></g></svg></div>
+ </div>
+ <div class="w"><div class="stats"><div><b>4.5 stars</b><span>51 reviews on Yelp</span></div><div><b>Mon–Sat</b><span>7:30am to 3pm</span></div><div><b>Beer &amp; wine</b><span>plus vegan options</span></div></div></div>
+</header>
+<section class="b" id="services"><div class="w"><span class="kick">On the menu</span><h2>Something for every part of the day</h2><p class="lede">Stop in for a coffee, stay for lunch.</p><div class="grid"><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M4 8h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z"/><path d="M17 10h2a2 2 0 0 1 0 4h-2"/><path d="M8 4c0 1 1 1 1 2M12 4c0 1 1 1 1 2"/></svg><h3>Espresso &amp; lattes</h3><p>Seasonal lattes and a Dirty Chai people talk about.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M4 11a4 4 0 0 1 2-7h12a4 4 0 0 1 2 7v8H4z"/></svg><h3>Breakfast sandwiches</h3><p>Like the blueberry bagel breakfast sandwich.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 19c0-9 6-14 15-14 0 9-5 15-14 15"/><path d="M5 19 13 11"/></svg><h3>Lunch &amp; salads</h3><p>Generous plates like the grilled chicken salad. Vegan and non-dairy options too.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M8 3h8l-1 7a3 3 0 0 1-6 0z"/><path d="M12 13v8M8 21h8"/></svg><h3>Beer &amp; wine</h3><p>A relaxed spot to unwind in the afternoon.</p></div></div></div></section>
+<section class="b rev" id="reviews"><div class="w"><span class="kick">What Yelp reviewers mention</span><h2>Why people love it here</h2><p class="lede">Short paraphrases of real review themes.</p><div class="rgrid"><figure><div class=stars>★★★★★</div><blockquote>The blueberry bagel breakfast sandwich is a favorite.</blockquote><figcaption>Yelp review, 2025</figcaption></figure><figure><div class=stars>★★★★★</div><blockquote>Lunch portions are generous for the price.</blockquote><figcaption>Yelp review, 2025</figcaption></figure><figure><div class=stars>★★★★★</div><blockquote>Friendly, helpful baristas, and the Dirty Chai is great.</blockquote><figcaption>Yelp review, Aug 2025</figcaption></figure><figure><div class=stars>★★★★★</div><blockquote>Lots of room to sit, work or catch up.</blockquote><figcaption>Yelp review</figcaption></figure></div></div></section>
+<section class="b about"><div class="w aw"><div><span class="kick">About us</span><h2>Downtown Batavia&#x27;s living room</h2><p class="lede">The Coffee Press is a cozy brick-and-wood cafe on Jackson Street with plenty of seating, good coffee and real food. Come in to work, meet a friend or grab lunch on the go.</p></div><ul class="checks"><li>Open Monday to Saturday</li><li>Vegan and non-dairy options</li><li>Seasonal lattes</li><li>Beer and wine</li></ul></div></section>
+<section class="b band"><div class="w bw"><div><h2>Running late? Call it in.</h2><p class="lede">Call ahead and your order will be ready when you get here.</p></div><a class="btn solid" href="tel:+15854833096">Call to order</a></div></section>
+<section class="b" id="quote"><div class="w fw"><div><span class="kick">Catering &amp; groups</span><h2>Coffee for the office?</h2><p class="lede">Tell us how many people and when. Or just call <a href="tel:+15854833096">(585) 483-3096</a>.</p></div><form class="card" onsubmit="event.preventDefault();this.innerHTML='<h3>Thanks! This is a sample form.</h3>'"><label>Name<input required></label><label>Phone<input type="tel" required></label><label>Date and headcount<input></label><label>Anything else?<textarea rows="3"></textarea></label><button class="btn solid" type="submit">Send</button></form></div></section>
+<section class="b contact" id="contact"><div class="w"><h2>Visit or call</h2><div class="cg"><div><h3>Call</h3><p><a href="tel:+15854833096">(585) 483-3096</a></p></div><div><h3>Email</h3><p><a href="mailto:thecoffeepress13@gmail.com">thecoffeepress13@gmail.com</a></p></div><div><h3>Find us</h3><p><a href="https://maps.google.com/?q=13+Jackson+St,+Batavia,+NY+14020" target="_blank" rel="noopener">13 Jackson St, Batavia, NY 14020</a></p></div><div><h3>Hours</h3><p>Mon–Sat 7:30am–3pm, closed Sunday</p></div></div></div></section>
+<footer><div class="w"><div>&copy; 2026 The Coffee Press &middot; Batavia, NY</div><div>Sample design by Abarca Web Design</div></div></footer>
+<a class="btn accent mcall" href="tel:+15854833096">Call (585) 483-3096</a>
+</body>
+</html>
