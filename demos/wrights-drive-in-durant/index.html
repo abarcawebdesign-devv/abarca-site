@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wright&#x27;s Drive In | Durant, OK</title>
+<meta name="description" content="Wright&#x27;s Drive In serves burgers, steak fingers, chili, hamburger steak dinners, burrito plates and thick milkshakes on South 9th Avenue.">
+<style>:root{--c1:#c0392b;--c2:#2f80c1;--bg2:#fdf1e4;--revbg:#922b21;--star:#f5b301;--ink:#16181d;--soft:#545a66}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.015em}
+a{color:var(--c1)}
+.w{max-width:1140px;margin:0 auto}
+.b{padding:clamp(48px,6vw,88px) max(5vw,16px)}
+.demo{background:#111;color:#ddd;text-align:center;font-size:12.5px;padding:6px 12px}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.97);backdrop-filter:blur(6px);border-bottom:1px solid #eee;padding:0 max(5vw,16px)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:850;font-size:18px;color:var(--c1);text-decoration:none;line-height:1.1}
+.logo svg{width:36px;height:36px;flex:none}
+.links{display:flex;gap:22px;align-items:center}
+.links a{text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}
+.links .btn{color:#fff;min-height:42px;padding:0 20px;background:var(--c1)}
+@media(max-width:860px){.links a:not(.btn){display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:750;text-decoration:none;border:0;cursor:pointer;font-size:16px;font-family:inherit;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.solid{background:var(--c1);color:#fff}
+.accent{background:var(--c2);color:#14161a}
+.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.75)}
+.hero{background:var(--c1);color:#fff;padding:clamp(32px,5vw,72px) max(5vw,16px) clamp(36px,5vw,64px);position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:auto -10% -40% 40%;height:80%;background:radial-gradient(closest-side,rgba(255,255,255,.10),transparent);pointer-events:none}
+.hw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center;position:relative}
+.tag{display:inline-block;background:rgba(255,255,255,.14);color:#fff;padding:6px 14px;border-radius:99px;font-size:14px;font-weight:700;margin-bottom:18px}
+.hero h1{font-size:clamp(36px,5.2vw,62px);font-weight:850}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:rgba(255,255,255,.88);margin:18px 0 0;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.art{border-radius:28px;overflow:hidden;box-shadow:0 34px 70px -24px rgba(0,0,0,.55);aspect-ratio:6/5;background:#fff;border:6px solid rgba(255,255,255,.12)}
+.art svg{display:block;width:100%;height:100%}
+@media(max-width:860px){.hw{grid-template-columns:1fr}}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(32px,4vw,56px);background:#fff;color:var(--ink);border-radius:20px;padding:18px;box-shadow:0 16px 40px -16px rgba(0,0,0,.4);position:relative}
+.stats div{text-align:center;padding:6px}
+.stats b{display:block;font-size:clamp(17px,2.2vw,26px);color:var(--c1);line-height:1.15}
+.stats span{font-size:14px;color:var(--soft)}
+@media(max-width:520px){.stats{grid-template-columns:1fr}}
+.kick{display:block;text-transform:uppercase;letter-spacing:.1em;font-size:13px;font-weight:800;color:var(--c2);margin-bottom:8px;filter:brightness(.8)}
+h2{font-size:clamp(28px,3.8vw,42px)}
+.lede{color:var(--soft);margin:12px 0 0;font-size:17px;max-width:40em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:32px}
+.s{background:#fff;border:1px solid #ebedf0;border-radius:20px;padding:24px;transition:transform .2s,box-shadow .2s}
+.s:hover{transform:translateY(-3px);box-shadow:0 14px 30px -14px rgba(0,0,0,.25)}
+.ic{width:46px;height:46px;padding:10px;border-radius:14px;background:var(--bg2);fill:none;stroke:var(--c1);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.s h3{font-size:19px;margin-bottom:6px}.s p{margin:0;color:var(--soft)}
+.about{background:var(--bg2)}
+.aw{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,60px);align-items:center}
+@media(max-width:820px){.aw{grid-template-columns:1fr}}
+.checks{list-style:none;margin:0;padding:24px;background:#fff;border-radius:22px;box-shadow:0 20px 40px -22px rgba(0,0,0,.3)}
+.checks li{padding:12px 0 12px 36px;position:relative;font-weight:650;border-bottom:1px solid #f0f0f0}
+.checks li:last-child{border:0}
+.checks li:before{content:"";position:absolute;left:0;top:13px;width:22px;height:22px;border-radius:50%;background:var(--c1);box-shadow:inset 0 0 0 6px var(--c1),inset 0 0 0 11px #fff}
+.band{background:var(--c1);color:#fff}
+.band .lede{color:rgba(255,255,255,.82)}
+.band .btn{background:var(--c2);color:#14161a}
+.bw{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+@media(max-width:700px){.bw{grid-template-columns:1fr}}
+.fw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+@media(max-width:820px){.fw{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #eee;border-radius:22px;padding:24px;box-shadow:0 20px 40px -20px rgba(0,0,0,.25)}
+.card label{display:block;font-size:14px;font-weight:700;color:var(--soft);margin-bottom:12px}
+.card input,.card textarea{display:block;width:100%;margin-top:5px;font:inherit;padding:12px;border:1px solid #d9dce2;border-radius:12px;background:#fafbfc}
+.card .btn{width:100%}
+.contact{border-top:1px solid #eee}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;margin-top:24px}
+.cg h3{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--c1);margin-bottom:6px}.cg p{margin:0;overflow-wrap:anywhere;font-size:17px}
+footer{background:#111;color:#bbb;font-size:14px;padding:0 max(5vw,16px)}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding:22px 0}
+.mcall{display:none}
+@media(max-width:700px){.mcall{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;box-shadow:0 10px 30px rgba(0,0,0,.35)}footer{padding-bottom:76px}}
+
+.rev{background:var(--revbg);color:#fff}
+.rev .lede{color:rgba(255,255,255,.82)}
+.rev .kick{color:var(--c2);filter:none}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:28px}
+figure{margin:0;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:22px}
+.stars{color:var(--star);letter-spacing:2px}
+blockquote{margin:10px 0 12px;font-size:18px;font-weight:600;line-height:1.4}
+figcaption{font-size:14px;opacity:.75}
+
+</style>
+</head>
+<body>
+<div class="demo">Sample site made for Wright&#x27;s Drive In by Abarca Web Design</div>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#c0392b"/><g fill="none" stroke="#2f80c1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="translate(6 6)"><path d="M4 11a8 6 0 0 1 16 0z"/><path d="M3 14h18"/><path d="M4 17h16a2 2 0 0 1-2 3H6a2 2 0 0 1-2-3z"/></g></svg><span>Wright&#x27;s Drive In</span></a><div class="links"><a href="#services">Menu</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><a class="btn" href="tel:+15809244793">Call</a></div></div></nav>
+<header class="hero">
+ <div class="w hw">
+  <div class="htxt">
+   <span class="tag">Classic drive-in · since 1946</span>
+   <h1>Durant&#x27;s drive-in since 1946.</h1>
+   <p>Wright&#x27;s Drive In serves burgers, steak fingers, chili, hamburger steak dinners, burrito plates and thick milkshakes on South 9th Avenue.</p>
+   <div class="cta"><a class="btn accent" href="tel:+15809244793">Call (580) 924-4793</a><a class="btn ghost" href="#services">See the menu</a></div>
+  </div>
+  <div class="art"><svg viewBox="0 0 480 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration for Wright&#x27;s Drive In"><rect width="480" height="400" fill="#fdf1e4"/><g fill="#2f80c1" opacity=".18"><rect x="0" y="90" width="40" height="40"/><rect x="0" y="170" width="40" height="40"/><rect x="0" y="250" width="40" height="40"/><rect x="80" y="90" width="40" height="40"/><rect x="80" y="170" width="40" height="40"/><rect x="80" y="250" width="40" height="40"/><rect x="160" y="90" width="40" height="40"/><rect x="160" y="170" width="40" height="40"/><rect x="160" y="250" width="40" height="40"/><rect x="240" y="90" width="40" height="40"/><rect x="240" y="170" width="40" height="40"/><rect x="240" y="250" width="40" height="40"/><rect x="320" y="90" width="40" height="40"/><rect x="320" y="170" width="40" height="40"/><rect x="320" y="250" width="40" height="40"/><rect x="400" y="90" width="40" height="40"/><rect x="400" y="170" width="40" height="40"/><rect x="400" y="250" width="40" height="40"/><rect x="40" y="130" width="40" height="40"/><rect x="40" y="210" width="40" height="40"/><rect x="120" y="130" width="40" height="40"/><rect x="120" y="210" width="40" height="40"/><rect x="200" y="130" width="40" height="40"/><rect x="200" y="210" width="40" height="40"/><rect x="280" y="130" width="40" height="40"/><rect x="280" y="210" width="40" height="40"/><rect x="360" y="130" width="40" height="40"/><rect x="360" y="210" width="40" height="40"/><rect x="440" y="130" width="40" height="40"/><rect x="440" y="210" width="40" height="40"/></g>
+<rect y="280" width="480" height="120" fill="#8f2d2d"/><rect y="272" width="480" height="14" fill="#c7c7c7"/>
+<g transform="translate(180 240)"><ellipse cy="40" rx="110" ry="14" fill="#fff"/><path d="M-80 0a80 55 0 0 1 160 0z" fill="#e3a857"/><g fill="#fff" opacity=".8"><ellipse cx="-30" cy="-30" rx="5" ry="3"/><ellipse cx="10" cy="-40" rx="5" ry="3"/><ellipse cx="40" cy="-25" rx="5" ry="3"/></g><rect x="-88" y="0" width="176" height="10" rx="5" fill="#6aa84f"/><rect x="-84" y="10" width="168" height="16" rx="8" fill="#6b3a24"/><rect x="-86" y="24" width="172" height="8" rx="4" fill="#f2c14e"/><path d="M-80 32h160a10 10 0 0 1-10 12h-140a10 10 0 0 1-10-12z" fill="#e3a857"/></g>
+<g transform="translate(370 220)"><path d="M-34 -70h68l-10 130h-48z" fill="#fff" stroke="#e0e0e0" stroke-width="3"/><path d="M-30 -40h60l-6 70h-48z" fill="#f7c6d4"/><circle cy="-78" r="26" fill="#fff"/><circle cx="6" cy="-104" r="8" fill="#c0392b"/><rect x="10" y="-150" width="6" height="90" fill="#c0392b" transform="rotate(12)"/></g><g transform="translate(240 52)"><rect x="-150" y="-26" width="300" height="52" rx="12" fill="#c0392b"/><text y="9" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="22" fill="#fff">Wright&#x27;s Drive In</text></g></svg></div>
+ </div>
+ <div class="w"><div class="stats"><div><b>4.6 stars</b><span>1,185 Google reviews</span></div><div><b>Since 1946</b><span>family run</span></div><div><b>Mon–Sat</b><span>11am to 9pm</span></div></div></div>
+</header>
+<section class="b" id="services"><div class="w"><span class="kick">On the menu</span><h2>Drive-in classics</h2><p class="lede">Eat inside, on the patio or take it home.</p><div class="grid"><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M4 11a8 6 0 0 1 16 0z"/><path d="M3 14h18"/><path d="M4 17h16a2 2 0 0 1-2 3H6a2 2 0 0 1-2-3z"/></svg><h3>Burgers &amp; steak fingers</h3><p>The drive-in staples.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/></svg><h3>Chili &amp; tater tots</h3><p>Chili bowls and crispy tots.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/></svg><h3>Dinners</h3><p>Hamburger steak, patty melts, meatloaf and chicken fried steak.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M4 8h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z"/><path d="M17 10h2a2 2 0 0 1 0 4h-2"/><path d="M8 4c0 1 1 1 1 2M12 4c0 1 1 1 1 2"/></svg><h3>Shakes, sundaes &amp; cobbler</h3><p>The milkshakes get rave reviews.</p></div></div></div></section>
+<section class="b rev" id="reviews"><div class="w"><span class="kick">What Google reviewers mention</span><h2>Why Durant loves Wright&#x27;s</h2><p class="lede">Short paraphrases of real review themes.</p><div class="rgrid"><figure><div class=stars>★★★★★</div><blockquote>Comfort food like burgers, homemade meatloaf and chicken fried steak.</blockquote><figcaption>Google review</figcaption></figure><figure><div class=stars>★★★★★</div><blockquote>Great milkshakes.</blockquote><figcaption>Google review</figcaption></figure><figure><div class=stars>★★★★★</div><blockquote>Friendly service and good prices.</blockquote><figcaption>Google review</figcaption></figure><figure><div class=stars>★★★★★</div><blockquote>That nostalgic drive-in feel, inside and on the patio.</blockquote><figcaption>Google review</figcaption></figure></div></div></section>
+<section class="b about"><div class="w aw"><div><span class="kick">About us</span><h2>Almost 80 years on 9th Avenue</h2><p class="lede">It started in 1946 as Emery&#x27;s Drive-In and has been in the Wright family for decades. Courtney took over in 2015, and after a kitchen fire we remodeled and reopened in December 2022. There&#x27;s a second location in Kingston too.</p></div><ul class="checks"><li>Serving Durant since 1946</li><li>Indoor and patio seating</li><li>Family owned</li><li>Second location in Kingston</li></ul></div></section>
+<section class="b band"><div class="w bw"><div><h2>Call ahead, skip the wait</h2><p class="lede">Your order will be ready when you pull up.</p></div><a class="btn solid" href="tel:+15809244793">Call to order</a></div></section>
+<section class="b" id="quote"><div class="w fw"><div><span class="kick">Big orders</span><h2>Feeding the team?</h2><p class="lede">Tell us how many and when. Or just call <a href="tel:+15809244793">(580) 924-4793</a>.</p></div><form class="card" onsubmit="event.preventDefault();this.innerHTML='<h3>Thanks! This is a sample form.</h3>'"><label>Name<input required></label><label>Phone<input type="tel" required></label><label>Date and headcount<input></label><label>Anything else?<textarea rows="3"></textarea></label><button class="btn solid" type="submit">Send</button></form></div></section>
+<section class="b contact" id="contact"><div class="w"><h2>Visit or call</h2><div class="cg"><div><h3>Call</h3><p><a href="tel:+15809244793">(580) 924-4793</a></p></div><div><h3>Email</h3><p><a href="mailto:wrightsdrivein@gmail.com">wrightsdrivein@gmail.com</a></p></div><div><h3>Find us</h3><p><a href="https://maps.google.com/?q=319+S+9th+Ave,+Durant,+OK+74701" target="_blank" rel="noopener">319 S 9th Ave, Durant, OK 74701</a></p></div><div><h3>Hours</h3><p>Mon–Sat 11am–9pm, closed Sun</p></div></div></div></section>
+<footer><div class="w"><div>&copy; 2026 Wright&#x27;s Drive In &middot; Durant, OK</div><div>Sample design by Abarca Web Design</div></div></footer>
+<a class="btn accent mcall" href="tel:+15809244793">Call (580) 924-4793</a>
+</body>
+</html>
