@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Azadero Mexican Grill | Anaheim, CA</title>
+<meta name="description" content="Azadero Mexican Grill on Magnolia Ave in Anaheim: Michoacan-style enchiladas, pozole, morisqueta and homestyle Mexican food. 4.3 stars. Call (714) 226-0046.">
+<style>
+:root{--c1:#0f5132;--on1:#fff;--c2:#f4a300;--on2:#1a1206;--c2k:#a86b00;--bg2:#fff6e5;--ink:#1f2328;--soft:#5a606b;--navbg:rgba(255,255,255,.96);--navline:#e6e2dc;--logo:#0f5132;--navink:#1f2328;--heroink:#fff;--herosoft:rgba(255,255,255,.86);--tagbg:rgba(255,255,255,.14);--tagink:#fff;--lineink:#fff;--hl:#f4a300;--rad:12px;--herobg:linear-gradient(160deg,#06291a,#0f5132);--artrad:24px;--statbg:#fff;--cardline:#e6e2dc;--icbg:#fff1c9;--revbg:#3b0d0c;--star:#ffc94d}
+
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.015em}
+a{color:var(--c1)}
+.w{max-width:1140px;margin:0 auto}
+.b{padding:clamp(44px,6vw,84px) max(5vw,16px)}
+.demo{background:#111;color:#ddd;text-align:center;font-size:12.5px;padding:6px 12px}
+nav{position:sticky;top:0;z-index:5;background:var(--navbg);backdrop-filter:blur(6px);border-bottom:1px solid var(--navline);padding:0 max(5vw,16px)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:850;font-size:19px;color:var(--logo);text-decoration:none;line-height:1.1}
+.logo svg{width:34px;height:34px;flex:none}
+.logo small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.7}
+.links{display:flex;gap:22px;align-items:center}
+.links a{text-decoration:none;color:var(--navink);font-weight:600;font-size:15px}
+.links a.btn{color:var(--on1)}
+@media(max-width:820px){.links a:not(.btn){display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:var(--rad);font-weight:750;text-decoration:none;border:0;cursor:pointer;font-size:16px;font-family:inherit;white-space:nowrap}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.solid{background:var(--c1);color:var(--on1)}
+.accent{background:var(--c2);color:var(--on2)}
+.line{background:transparent;color:var(--lineink);box-shadow:inset 0 0 0 2px var(--lineink)}
+.links .btn{min-height:42px;padding:0 18px}
+.hero{background:var(--herobg);color:var(--heroink);padding-top:clamp(28px,4vw,56px);position:relative;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,60px);align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;background:var(--tagbg);color:var(--tagink);padding:6px 14px;border-radius:99px;font-size:14px;font-weight:700;margin-bottom:18px}
+.hero h1{font-size:clamp(36px,5.4vw,62px);font-weight:850}
+.hero h1 em{font-style:normal;color:var(--hl)}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:var(--herosoft);margin:18px 0 0;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.art{border-radius:var(--artrad);overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.45);aspect-ratio:6/5;background:#fff}
+.art svg{display:block;width:100%;height:100%}
+@media(max-width:820px){.hero .w{grid-template-columns:1fr}}
+.hero .w.st{display:block}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(32px,4vw,56px);background:var(--statbg);color:var(--ink);border-radius:20px;padding:18px;box-shadow:0 10px 30px -12px rgba(0,0,0,.25);position:relative;z-index:1}
+.stats div{text-align:center;padding:6px}
+.stats b{display:block;font-size:clamp(17px,2.2vw,26px);color:var(--c1);line-height:1.15}
+.stats span{font-size:14px;color:var(--soft);line-height:1.3;display:block;margin-top:4px}
+h2{font-size:clamp(28px,3.8vw,42px)}
+.kick{display:block;font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--c2k);margin-bottom:8px}
+.lede{color:var(--soft);margin:10px 0 0;font-size:17px;max-width:40em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:30px}
+.s{background:#fff;border:1px solid var(--cardline);border-radius:20px;padding:24px;transition:transform .2s,box-shadow .2s}
+.s:hover{transform:translateY(-3px);box-shadow:0 14px 30px -14px rgba(0,0,0,.25)}
+.ic{width:46px;height:46px;padding:10px;border-radius:14px;background:var(--icbg);fill:none;stroke:var(--c1);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}
+.s h3{font-size:19px;margin-bottom:6px}.s p{margin:0;color:var(--soft)}
+.rev{background:var(--revbg);color:#fff}
+.rev .lede{color:rgba(255,255,255,.82)}
+.rev .kick{color:var(--c2)}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:28px}
+figure{margin:0;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:22px}
+.stars{color:var(--star);letter-spacing:2px}
+blockquote{margin:10px 0 12px;font-size:18px;font-weight:600;line-height:1.4}
+figcaption{font-size:14px;opacity:.75}
+.band{background:var(--bg2)}
+.bw{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+@media(max-width:700px){.bw{grid-template-columns:1fr}.bw .btn{width:100%}}
+.fw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+@media(max-width:820px){.fw{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--cardline);border-radius:22px;padding:24px;box-shadow:0 20px 40px -20px rgba(0,0,0,.25)}
+.card label{display:block;font-size:14px;font-weight:700;color:var(--soft);margin-bottom:12px}
+.card input,.card textarea,.card select{display:block;width:100%;margin-top:5px;font:inherit;padding:12px;border:1px solid #d9dce2;border-radius:12px;background:#fafbfc;color:var(--ink)}
+.card .btn{width:100%}
+.note{font-size:13px;color:var(--soft);margin-top:10px}
+.contact{border-top:1px solid var(--cardline)}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;margin-top:24px}
+.cg h3{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--c1);margin-bottom:6px}.cg p{margin:0;overflow-wrap:anywhere}
+footer{background:#111;color:#bbb;font-size:14px;padding:0 max(5vw,16px)}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding:22px 0}
+footer a{color:#ddd}
+.mcall{display:none}
+@media(max-width:700px){.mcall{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;box-shadow:0 10px 30px rgba(0,0,0,.35)}footer{padding-bottom:76px}}
+
+
+</style>
+</head>
+<body>
+<div class="demo">Sample site made for Azadero Mexican Grill by Abarca Web Design</div>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#0f5132"/><text x="20" y="25" text-anchor="middle" font-size="18" font-weight="800" fill="#fff1c9" font-family="system-ui,sans-serif">A</text></svg><span>Azadero Mexican Grill<small>Mexican grill · Anaheim, CA</small></span></a><div class="links"><a href="#services">Menu</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><a class="btn solid" href="tel:+17142260046"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call</a></div></div></nav>
+<header class="hero b">
+ <div class="w">
+  <div>
+   <span class="tag">Magnolia Ave · Anaheim · Michoacán-style</span>
+   <h1>Homestyle cooking <em>from Michoacán.</em></h1>
+   <p>Enchiladas michoacanas with cecina, pozole, morisqueta and fresh salsas, made to order in a clean, family-friendly dining room.</p>
+   <div class="cta"><a class="btn accent" href="tel:+17142260046"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call (714) 226-0046</a><a class="btn line" href="#book">Order or ask</a></div>
+  </div>
+  <div class="art"><svg viewBox="0 0 480 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a Mexican restaurant table with a plate of enchiladas, a bowl of pozole, salsa and a glass of horchata under colorful papel picado" xmlns="http://www.w3.org/2000/svg">
+<rect width="480" height="400" fill="#fff6e5"/>
+<path d="M0 30 Q240 70 480 30" stroke="#7c2d12" stroke-width="2" fill="none"/>
+<g><path d="M20 36 h44 v40 l-6 -6 -6 6 -6 -6 -6 6 -6 -6 -6 6 -8 -6z" fill="#e11d48"/><path d="M80 44 h44 v40 l-6 -6 -6 6 -6 -6 -6 6 -6 -6 -6 6 -8 -6z" fill="#f4a300"/><path d="M140 50 h44 v40 l-6 -6 -6 6 -6 -6 -6 6 -6 -6 -6 6 -8 -6z" fill="#0f5132"/><path d="M200 52 h44 v40 l-6 -6 -6 6 -6 -6 -6 6 -6 -6 -6 6 -8 -6z" fill="#7c3aed"/><path d="M260 52 h44 v40 l-6 -6 -6 6 -6 -6 -6 6 -6 -6 -6 6 -8 -6z" fill="#0ea5e9"/><path d="M320 48 h44 v40 l-6 -6 -6 6 -6 -6 -6 6 -6 -6 -6 6 -8 -6z" fill="#e11d48"/><path d="M380 42 h44 v40 l-6 -6 -6 6 -6 -6 -6 6 -6 -6 -6 6 -8 -6z" fill="#f4a300"/></g>
+<rect x="150" y="110" width="180" height="46" rx="10" fill="#0f5132"/>
+<text x="240" y="141" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-weight="700" fill="#fff1c9">Azadero</text>
+<rect x="0" y="240" width="480" height="160" fill="#9a3412"/>
+<g fill="#c2410c" opacity=".5"><rect x="0" y="270" width="480" height="6"/><rect x="0" y="310" width="480" height="6"/><rect x="0" y="350" width="480" height="6"/></g>
+<g transform="translate(150 210)"><ellipse cx="80" cy="60" rx="100" ry="30" fill="#f8fafc"/><ellipse cx="80" cy="56" rx="84" ry="22" fill="#fde68a"/>
+<g><rect x="20" y="40" width="110" height="18" rx="9" fill="#b91c1c"/><rect x="26" y="52" width="110" height="18" rx="9" fill="#991b1b"/></g>
+<g fill="#fef9c3"><circle cx="50" cy="44" r="4"/><circle cx="80" cy="48" r="3"/><circle cx="110" cy="44" r="4"/></g>
+<g fill="#7c2d12"><rect x="40" y="66" width="20" height="8" rx="3"/><rect x="90" y="68" width="24" height="7" rx="3"/></g>
+<g fill="#16a34a"><circle cx="140" cy="54" r="6"/><circle cx="150" cy="60" r="5"/></g></g>
+<g transform="translate(40 220)"><path d="M0 20 h90 a45 36 0 0 1 -90 0z" fill="#fef3c7"/><ellipse cx="45" cy="20" rx="45" ry="9" fill="#b91c1c"/><g fill="#fef9c3"><circle cx="30" cy="18" r="4"/><circle cx="50" cy="22" r="4"/><circle cx="62" cy="17" r="3"/></g><g fill="#16a34a"><circle cx="40" cy="16" r="3"/></g>
+<path d="M28 0 q-6 -12 0 -22 M50 -2 q-6 -12 0 -22" stroke="#d6d3d1" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<g transform="translate(370 170)"><path d="M0 0 h46 l-6 76 h-34z" fill="#fff" opacity=".9"/><path d="M3 16 h40 l-5 58 h-30z" fill="#fef3c7"/><circle cx="23" cy="30" r="2" fill="#a16207"/><circle cx="16" cy="44" r="2" fill="#a16207"/><circle cx="30" cy="54" r="2" fill="#a16207"/><rect x="30" y="-16" width="4" height="30" fill="#16a34a" transform="rotate(10 32 0)"/></g>
+<g transform="translate(330 238)"><ellipse cx="0" cy="10" rx="22" ry="8" fill="#e7e5e4"/><ellipse cx="0" cy="6" rx="18" ry="6" fill="#dc2626"/></g>
+</svg></div>
+ </div>
+ <div class="w st"><div class="stats"><div><b>4.3 ★</b><span>530 Google reviews</span></div><div><b>Made to order</b><span>Fresh every plate</span></div><div><b>Family-friendly</b><span>Bring everyone</span></div></div></div>
+</header>
+<section class="b" id="services"><div class="w"><span class="kick">Menu</span><h2>What people come for</h2><p class="lede">Michoacán favorites and the classics, cooked fresh.</p><div class="grid"><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M3 16a9 9 0 0 1 18 0z"/><path d="M7 13c1-1 2-1 3 0s2 1 3 0 2-1 3 0"/></svg><h3>Enchiladas michoacanas</h3><p>The house favorite, served with cecina.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M3 11h18a9 9 0 0 1-18 0z"/><path d="M8 7c0-1 1-1.5 1-2.5M12 7c0-1 1-1.5 1-2.5M16 7c0-1 1-1.5 1-2.5"/></svg><h3>Pozole &amp; menudo</h3><p>Warm, hearty bowls the way they're made at home.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg><h3>Morisqueta</h3><p>Rice and beans with a rich sauce, a Michoacán classic.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M3 16a9 9 0 0 1 18 0z"/><path d="M7 13c1-1 2-1 3 0s2 1 3 0 2-1 3 0"/></svg><h3>Tacos &amp; chile rellenos</h3><p>Shrimp tacos, tacos dorados and chile rellenos.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M7 3h10l-1.5 18h-7z"/><path d="M7.5 8h9"/></svg><h3>Aguas frescas</h3><p>Horchata, jamaica and tamarindo.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><h3>Takeout</h3><p>Call it in and pick it up hot.</p></div></div></div></section>
+<section class="b rev" id="reviews"><div class="w"><span class="kick">Reviews</span><h2>Why people drive across town</h2><p class="lede">4.3 stars from about 530 Google reviews.</p><div class="rgrid"><figure><div class="stars">★★★★★</div><blockquote>Authentic Michoacán dishes, especially the cecina enchiladas.</blockquote><figcaption>What reviewers mention</figcaption></figure><figure><div class="stars">★★★★★</div><blockquote>Flavorful homestyle food and great salsas.</blockquote><figcaption>What reviewers mention</figcaption></figure><figure><div class="stars">★★★★★</div><blockquote>Clean, family-friendly place with kind, attentive staff.</blockquote><figcaption>What reviewers mention</figcaption></figure></div></div></section>
+<section class="b band"><div class="w bw"><div><span class="kick">Picking up?</span><h2>Call ahead for pickup</h2><p class="lede">Call your order in and it will be ready when you get here.</p></div><a class="btn solid" href="tel:+17142260046"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call (714) 226-0046</a></div></section>
+<section class="b" id="book"><div class="w fw"><div><span class="kick">Order or ask</span><h2>Catering or a big group?</h2><p class="lede">Planning a family party or bringing a group? Leave your number and the restaurant will call you back. Or just call <a href="tel:+17142260046">(714) 226-0046</a>.</p></div><form class="card" onsubmit="event.preventDefault();location.href='tel:+17142260046';"><label>Your name<input name="n" required></label><label>Phone<input name="p" type="tel" required></label><label>Reason<select name="s"><option>Pickup order question</option><option>Group or family visit</option><option>Party / catering</option><option>Something else</option></select></label><label>Details<textarea name="m" rows="3"></textarea></label><button class="btn solid" type="submit">Send request</button><p class="note">Sample form. On the finished site this goes straight to the restaurant.</p></form></div></section>
+<section class="b contact" id="contact"><div class="w"><span class="kick">Contact</span><h2>Come eat with us on Magnolia</h2><div class="cg"><div><h3>Call</h3><p><a href="tel:+17142260046">(714) 226-0046</a></p></div><div><h3>Find us</h3><p><a href="https://maps.google.com/?q=Azadero%20Mexican%20Grill%2010500%20Magnolia%20Ave,%20Anaheim,%20CA%2092804" target="_blank" rel="noopener">10500 Magnolia Ave, Anaheim, CA 92804</a></p></div><div><h3>Hours</h3><p>Daily 9am–9pm<br>(call to confirm today's hours)</p></div><div><h3>Serving</h3><p>Anaheim, Stanton, Garden Grove, Buena Park &amp; Cypress</p></div></div></div></section>
+<footer><div class="w"><div>&copy; 2026 Azadero Mexican Grill &middot; Anaheim, CA &middot; <a href="tel:+17142260046">(714) 226-0046</a></div><div>Sample site by Abarca Web Design</div></div></footer>
+<a class="btn accent mcall" href="tel:+17142260046"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call (714) 226-0046</a>
+</body>
+</html>
