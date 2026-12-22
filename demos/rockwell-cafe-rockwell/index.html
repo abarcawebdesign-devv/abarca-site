@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rockwell Cafe | Rockwell, NC</title>
+<meta name="description" content="Rockwell Cafe is a cozy, seat-yourself cafe on West Main Street serving Southern breakfasts, hearty plate lunches and homestyle sides in generous portions.">
+<style>:root{--c1:#8c2f1b;--c2:#f2c14e;--bg2:#fbf1e4;--revbg:#5a2418;--star:#f5b301;--ink:#16181d;--soft:#545a66}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.015em}
+a{color:var(--c1)}
+.w{max-width:1140px;margin:0 auto}
+.b{padding:clamp(48px,6vw,88px) max(5vw,16px)}
+.demo{background:#111;color:#ddd;text-align:center;font-size:12.5px;padding:6px 12px}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.97);backdrop-filter:blur(6px);border-bottom:1px solid #eee;padding:0 max(5vw,16px)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:850;font-size:18px;color:var(--c1);text-decoration:none;line-height:1.1}
+.logo svg{width:36px;height:36px;flex:none}
+.links{display:flex;gap:22px;align-items:center}
+.links a{text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}
+.links .btn{color:#fff;min-height:42px;padding:0 20px;background:var(--c1)}
+@media(max-width:860px){.links a:not(.btn){display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:750;text-decoration:none;border:0;cursor:pointer;font-size:16px;font-family:inherit;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.solid{background:var(--c1);color:#fff}
+.accent{background:var(--c2);color:#14161a}
+.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.75)}
+.hero{background:var(--c1);color:#fff;padding:clamp(32px,5vw,72px) max(5vw,16px) clamp(36px,5vw,64px);position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:auto -10% -40% 40%;height:80%;background:radial-gradient(closest-side,rgba(255,255,255,.10),transparent);pointer-events:none}
+.hw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center;position:relative}
+.tag{display:inline-block;background:rgba(255,255,255,.14);color:#fff;padding:6px 14px;border-radius:99px;font-size:14px;font-weight:700;margin-bottom:18px}
+.hero h1{font-size:clamp(36px,5.2vw,62px);font-weight:850}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:rgba(255,255,255,.88);margin:18px 0 0;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.art{border-radius:28px;overflow:hidden;box-shadow:0 34px 70px -24px rgba(0,0,0,.55);aspect-ratio:6/5;background:#fff;border:6px solid rgba(255,255,255,.12)}
+.art svg{display:block;width:100%;height:100%}
+@media(max-width:860px){.hw{grid-template-columns:1fr}}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(32px,4vw,56px);background:#fff;color:var(--ink);border-radius:20px;padding:18px;box-shadow:0 16px 40px -16px rgba(0,0,0,.4);position:relative}
+.stats div{text-align:center;padding:6px}
+.stats b{display:block;font-size:clamp(17px,2.2vw,26px);color:var(--c1);line-height:1.15}
+.stats span{font-size:14px;color:var(--soft)}
+@media(max-width:520px){.stats{grid-template-columns:1fr}}
+.kick{display:block;text-transform:uppercase;letter-spacing:.1em;font-size:13px;font-weight:800;color:var(--c2);margin-bottom:8px;filter:brightness(.8)}
+h2{font-size:clamp(28px,3.8vw,42px)}
+.lede{color:var(--soft);margin:12px 0 0;font-size:17px;max-width:40em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:32px}
+.s{background:#fff;border:1px solid #ebedf0;border-radius:20px;padding:24px;transition:transform .2s,box-shadow .2s}
+.s:hover{transform:translateY(-3px);box-shadow:0 14px 30px -14px rgba(0,0,0,.25)}
+.ic{width:46px;height:46px;padding:10px;border-radius:14px;background:var(--bg2);fill:none;stroke:var(--c1);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.s h3{font-size:19px;margin-bottom:6px}.s p{margin:0;color:var(--soft)}
+.about{background:var(--bg2)}
+.aw{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,60px);align-items:center}
+@media(max-width:820px){.aw{grid-template-columns:1fr}}
+.checks{list-style:none;margin:0;padding:24px;background:#fff;border-radius:22px;box-shadow:0 20px 40px -22px rgba(0,0,0,.3)}
+.checks li{padding:12px 0 12px 36px;position:relative;font-weight:650;border-bottom:1px solid #f0f0f0}
+.checks li:last-child{border:0}
+.checks li:before{content:"";position:absolute;left:0;top:13px;width:22px;height:22px;border-radius:50%;background:var(--c1);box-shadow:inset 0 0 0 6px var(--c1),inset 0 0 0 11px #fff}
+.band{background:var(--c1);color:#fff}
+.band .lede{color:rgba(255,255,255,.82)}
+.band .btn{background:var(--c2);color:#14161a}
+.bw{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+@media(max-width:700px){.bw{grid-template-columns:1fr}}
+.fw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+@media(max-width:820px){.fw{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #eee;border-radius:22px;padding:24px;box-shadow:0 20px 40px -20px rgba(0,0,0,.25)}
+.card label{display:block;font-size:14px;font-weight:700;color:var(--soft);margin-bottom:12px}
+.card input,.card textarea{display:block;width:100%;margin-top:5px;font:inherit;padding:12px;border:1px solid #d9dce2;border-radius:12px;background:#fafbfc}
+.card .btn{width:100%}
+.contact{border-top:1px solid #eee}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;margin-top:24px}
+.cg h3{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--c1);margin-bottom:6px}.cg p{margin:0;overflow-wrap:anywhere;font-size:17px}
+footer{background:#111;color:#bbb;font-size:14px;padding:0 max(5vw,16px)}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding:22px 0}
+.mcall{display:none}
+@media(max-width:700px){.mcall{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;box-shadow:0 10px 30px rgba(0,0,0,.35)}footer{padding-bottom:76px}}
+
+.rev{background:var(--revbg);color:#fff}
+.rev .lede{color:rgba(255,255,255,.82)}
+.rev .kick{color:var(--c2);filter:none}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:28px}
+figure{margin:0;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:22px}
+.stars{color:var(--star);letter-spacing:2px}
+blockquote{margin:10px 0 12px;font-size:18px;font-weight:600;line-height:1.4}
+figcaption{font-size:14px;opacity:.75}
+
+.hours{list-style:none;margin:0;padding:0}.hours li{display:flex;justify-content:space-between;gap:12px;padding:4px 0;border-bottom:1px dashed #e6e6e6;font-size:16px}.hours li:last-child{border:0}
+</style>
+</head>
+<body>
+<div class="demo">Sample site made for Rockwell Cafe by Abarca Web Design</div>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#8c2f1b"/><g fill="none" stroke="#f2c14e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="translate(6 6)"><path d="M4 8h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 9h2a2 2 0 0 1 0 4h-2"/><path d="M8 3v2M12 3v2"/></g></svg><span>Rockwell Cafe</span></a><div class="links"><a href="#menu">Favorites</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><a class="btn" href="tel:+17042091048">Call</a></div></div></nav>
+<header class="hero">
+ <div class="w hw">
+  <div class="htxt">
+   <span class="tag">Small-town cafe · Main Street, Rockwell</span>
+   <h1>Breakfast and lunch like family makes it.</h1>
+   <p>Rockwell Cafe is a cozy, seat-yourself cafe on West Main Street serving Southern breakfasts, hearty plate lunches and homestyle sides in generous portions.</p>
+   <div class="cta"><a class="btn accent" href="tel:+17042091048">Call (704) 209-1048</a><a class="btn ghost" href="#menu">See favorites</a></div>
+  </div>
+  <div class="art"><svg viewBox="0 0 480 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration for Rockwell Cafe"><rect width="480" height="400" fill="#fde9c9"/><circle cx="400" cy="70" r="30" fill="#ffd36b"/><rect x="60" y="120" width="360" height="230" fill="#b5523b"/><g stroke="#9b4430" stroke-width="2"><path d="M60 150h360M60 180h360M60 210h360M60 240h360M60 270h360M60 300h360M60 330h360"/></g><path d="M50 112h380v14H50z" fill="#5a2418"/><g><path d="M70 190h340l-18 34H88z" fill="#f2c14e"/><g fill="#fff"><path d="M110 190h34l-6 34h-34zM178 190h34l-3 34h-34zM246 190h34v34h-34zM314 190h34l3 34h-34z"/></g></g><rect x="96" y="236" width="120" height="96" fill="#cfe8f5" stroke="#5a2418" stroke-width="6"/><rect x="264" y="236" width="70" height="114" fill="#5a2418"/><circle cx="322" cy="296" r="4" fill="#f2c14e"/><rect x="0" y="350" width="480" height="50" fill="#a7a29a"/><g transform="translate(136 300)"><path d="M-30 -20h52v22a20 20 0 0 1-20 20h-12a20 20 0 0 1-20-20z" fill="#fff"/><path d="M22 -14h8a8 8 0 0 1 0 16h-8" fill="none" stroke="#fff" stroke-width="5"/><path d="M-14 -34c-6-8 6-10 0-18M2 -34c-6-8 6-10 0-18" stroke="#fff" stroke-width="3" fill="none"/></g><g transform="translate(186 316) scale(.55)"><ellipse cx="0" cy="20" rx="44" ry="12" fill="#fff"/><ellipse cx="-12" cy="10" rx="18" ry="12" fill="#e6b672"/><ellipse cx="14" cy="10" rx="18" ry="12" fill="#e6b672"/><path d="M-28 12c10 6 46 6 56 0" stroke="#f3efe6" stroke-width="6" fill="none"/></g><g transform="translate(240 50)"><rect x="-120" y="-26" width="240" height="52" rx="12" fill="#8c2f1b"/><text y="9" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="20" fill="#fff">Rockwell Cafe</text></g></svg></div>
+ </div>
+ <div class="w"><div class="stats"><div><b>4.6 stars</b><span>on Restaurantji</span></div><div><b>Since 2020</b><span>on West Main</span></div><div><b>Seat yourself</b><span>small-town feel</span></div></div></div>
+</header>
+<section class="b" id="menu"><div class="w"><span class="kick">Customer favorites</span><h2>What folks order</h2><p class="lede">A few dishes reviewers keep bringing up.</p><div class="grid"><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M4 8h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 9h2a2 2 0 0 1 0 4h-2"/><path d="M8 3v2M12 3v2"/></svg><h3>Southern breakfast</h3><p>Biscuits and gravy, pancakes and waffles.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M7 3v8a2 2 0 0 0 2 2v8"/><path d="M11 3v8a2 2 0 0 1-2 2"/><path d="M17 3c-2 0-3 3-3 6s1 4 3 4v8"/></svg><h3>Chopped BBQ</h3><p>A favorite with the regulars.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/></svg><h3>Plate lunches</h3><p>A plate with two sides, in generous portions.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg><h3>Homestyle sides</h3><p>The sweet potato casserole gets special praise.</p></div></div></div></section>
+<section class="b rev" id="reviews"><div class="w"><span class="kick">What Yelp reviewers mention</span><h2>Why Rockwell loves it</h2><p class="lede">Short paraphrases of real review themes.</p><div class="rgrid"><figure><div class=stars>★★★★★</div><blockquote>The owners treat you like family.</blockquote><figcaption>Restaurantji review</figcaption></figure><figure><div class=stars>★★★★★</div><blockquote>Best sweet potato casserole in a long time.</blockquote><figcaption>Yelp review</figcaption></figure><figure><div class=stars>★★★★★</div><blockquote>Good food, big portions, lots of choices.</blockquote><figcaption>Yelp review</figcaption></figure><figure><div class=stars>★★★★★</div><blockquote>Cozy small-town cafe with a welcoming staff.</blockquote><figcaption>Yelp review</figcaption></figure></div></div></section>
+<section class="b about"><div class="w aw"><div><span class="kick">About us</span><h2>Rockwell&#x27;s Main Street cafe</h2><p class="lede">Rockwell Cafe opened in 2020 in a cozy dining room on West Main Street and is a Rowan County Chamber member. Reviewers describe local decor, friendly faces and a menu that runs from Southern breakfasts to Greek and seafood plates.</p></div><ul class="checks"><li>4.6 stars on Restaurantji</li><li>5.0 stars on Yelp</li><li>Breakfast and lunch</li><li>Rowan County Chamber member</li></ul></div></section>
+<section class="b band"><div class="w bw"><div><h2>Hungry?</h2><p class="lede">Call ahead or just come on in and grab a seat.</p></div><a class="btn solid" href="tel:+17042091048">Call the cafe</a></div></section>
+
+<section class="b contact" id="contact"><div class="w"><h2>Visit or call</h2><div class="cg"><div><h3>Call</h3><p><a href="tel:+17042091048">(704) 209-1048</a></p></div><div><h3>Email</h3><p><a href="mailto:rockwellcafe203@gmail.com">rockwellcafe203@gmail.com</a></p></div><div><h3>Find us</h3><p><a href="https://maps.google.com/?q=203+W+Main+St,+Rockwell,+NC+28138" target="_blank" rel="noopener">203 W Main St, Rockwell, NC 28138</a></p></div><div><h3>Hours</h3><p>Call for today&#x27;s hours</p></div></div></div></section>
+<footer><div class="w"><div>&copy; 2026 Rockwell Cafe &middot; Rockwell, NC</div><div>Sample design by Abarca Web Design</div></div></footer>
+<a class="btn accent mcall" href="tel:+17042091048">Call (704) 209-1048</a>
+</body>
+</html>

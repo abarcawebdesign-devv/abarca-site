@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doxie&rsquo;s Diner | Wilbur, WA</title>
+<meta name="description" content="Doxie&#x27;s Diner on NW Main in Wilbur, WA: homemade breakfast, burgers and chicken fried steak.">
+<style>:root{--c1:#1f6f78;--c2:#ffb4a2;--bg2:#e8f4f2;--revbg:#174f56;--star:#f5b301;--ink:#16181d;--soft:#545a66}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.015em}
+a{color:var(--c1)}
+.w{max-width:1140px;margin:0 auto}
+.b{padding:clamp(48px,6vw,88px) max(5vw,16px)}
+.demo{background:#111;color:#ddd;text-align:center;font-size:12.5px;padding:6px 12px}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.97);backdrop-filter:blur(6px);border-bottom:1px solid #eee;padding:0 max(5vw,16px)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:850;font-size:18px;color:var(--c1);text-decoration:none;line-height:1.1}
+.logo svg{width:36px;height:36px;flex:none}
+.links{display:flex;gap:22px;align-items:center}
+.links a{text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}
+.links .btn{color:#fff;min-height:42px;padding:0 20px;background:var(--c1)}
+@media(max-width:860px){.links a:not(.btn){display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:750;text-decoration:none;border:0;cursor:pointer;font-size:16px;font-family:inherit;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.solid{background:var(--c1);color:#fff}
+.accent{background:var(--c2);color:#14161a}
+.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.75)}
+.hero{background:var(--c1);color:#fff;padding:clamp(32px,5vw,72px) max(5vw,16px) clamp(36px,5vw,64px);position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:auto -10% -40% 40%;height:80%;background:radial-gradient(closest-side,rgba(255,255,255,.10),transparent);pointer-events:none}
+.hw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center;position:relative}
+.tag{display:inline-block;background:rgba(255,255,255,.14);color:#fff;padding:6px 14px;border-radius:99px;font-size:14px;font-weight:700;margin-bottom:18px}
+.hero h1{font-size:clamp(36px,5.2vw,62px);font-weight:850}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:rgba(255,255,255,.88);margin:18px 0 0;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.art{border-radius:28px;overflow:hidden;box-shadow:0 34px 70px -24px rgba(0,0,0,.55);aspect-ratio:6/5;background:#fff;border:6px solid rgba(255,255,255,.12)}
+.art svg{display:block;width:100%;height:100%}
+@media(max-width:860px){.hw{grid-template-columns:1fr}}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(32px,4vw,56px);background:#fff;color:var(--ink);border-radius:20px;padding:18px;box-shadow:0 16px 40px -16px rgba(0,0,0,.4);position:relative}
+.stats div{text-align:center;padding:6px}
+.stats b{display:block;font-size:clamp(17px,2.2vw,26px);color:var(--c1);line-height:1.15}
+.stats span{font-size:14px;color:var(--soft)}
+@media(max-width:520px){.stats{grid-template-columns:1fr}}
+.kick{display:block;text-transform:uppercase;letter-spacing:.1em;font-size:13px;font-weight:800;color:var(--c2);margin-bottom:8px;filter:brightness(.8)}
+h2{font-size:clamp(28px,3.8vw,42px)}
+.lede{color:var(--soft);margin:12px 0 0;font-size:17px;max-width:40em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:32px}
+.s{background:#fff;border:1px solid #ebedf0;border-radius:20px;padding:24px;transition:transform .2s,box-shadow .2s}
+.s:hover{transform:translateY(-3px);box-shadow:0 14px 30px -14px rgba(0,0,0,.25)}
+.ic{width:46px;height:46px;padding:10px;border-radius:14px;background:var(--bg2);fill:none;stroke:var(--c1);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.s h3{font-size:19px;margin-bottom:6px}.s p{margin:0;color:var(--soft)}
+.about{background:var(--bg2)}
+.aw{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,60px);align-items:center}
+@media(max-width:820px){.aw{grid-template-columns:1fr}}
+.checks{list-style:none;margin:0;padding:24px;background:#fff;border-radius:22px;box-shadow:0 20px 40px -22px rgba(0,0,0,.3)}
+.checks li{padding:12px 0 12px 36px;position:relative;font-weight:650;border-bottom:1px solid #f0f0f0}
+.checks li:last-child{border:0}
+.checks li:before{content:"";position:absolute;left:0;top:13px;width:22px;height:22px;border-radius:50%;background:var(--c1);box-shadow:inset 0 0 0 6px var(--c1),inset 0 0 0 11px #fff}
+.band{background:var(--c1);color:#fff}
+.band .lede{color:rgba(255,255,255,.82)}
+.band .btn{background:var(--c2);color:#14161a}
+.bw{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+@media(max-width:700px){.bw{grid-template-columns:1fr}}
+.fw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+@media(max-width:820px){.fw{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #eee;border-radius:22px;padding:24px;box-shadow:0 20px 40px -20px rgba(0,0,0,.25)}
+.card label{display:block;font-size:14px;font-weight:700;color:var(--soft);margin-bottom:12px}
+.card input,.card textarea{display:block;width:100%;margin-top:5px;font:inherit;padding:12px;border:1px solid #d9dce2;border-radius:12px;background:#fafbfc}
+.card .btn{width:100%}
+.contact{border-top:1px solid #eee}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;margin-top:24px}
+.cg h3{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--c1);margin-bottom:6px}.cg p{margin:0;overflow-wrap:anywhere;font-size:17px}
+footer{background:#111;color:#bbb;font-size:14px;padding:0 max(5vw,16px)}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding:22px 0}
+.mcall{display:none}
+@media(max-width:700px){.mcall{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;box-shadow:0 10px 30px rgba(0,0,0,.35)}footer{padding-bottom:76px}}
+
+.rev{background:var(--revbg);color:#fff}
+.rev .lede{color:rgba(255,255,255,.82)}
+.rev .kick{color:var(--c2);filter:none}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:28px}
+figure{margin:0;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:22px}
+.stars{color:var(--star);letter-spacing:2px}
+blockquote{margin:10px 0 12px;font-size:18px;font-weight:600;line-height:1.4}
+figcaption{font-size:14px;opacity:.75}
+
+
+.qi{font-size:34px;line-height:1;color:var(--c2);font-family:Georgia,serif;height:22px}
+.hours{list-style:none;margin:0;padding:0}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px dashed #e3e3e3;font-size:16px}
+.hours li:last-child{border:0}
+.note{font-size:13px;color:var(--soft);margin-top:8px}
+</style>
+</head>
+<body>
+<div class="demo">Sample site made for Doxie&rsquo;s Diner by Abarca Web Design</div>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#1f6f78"/><g fill="none" stroke="#ffb4a2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="translate(6 6)"><path d="M4 10a8 5 0 0 1 16 0z"/><path d="M4 14h16"/><path d="M5 17h14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z"/></g></svg><span>Doxie&rsquo;s Diner</span></a><div class="links"><a href="#services">Menu</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><a class="btn" href="tel:+15096475544">Call</a></div></div></nav>
+<header class="hero">
+ <div class="w hw">
+  <div class="htxt">
+   <span class="tag">Hometown diner &middot; Wilbur, WA</span>
+   <h1>Homemade breakfast. Real burgers.</h1>
+   <p>Hash browns, gravy and chicken fried steak made from scratch, plus burgers and waffle fries worth the stop. On Main Street in Wilbur.</p>
+   <div class="cta"><a class="btn accent" href="tel:+15096475544">Call (509) 647-5544</a><a class="btn ghost" href="#services">See what&rsquo;s good</a></div>
+  </div>
+  <div class="art"><svg viewBox="0 0 480 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration for Doxie&rsquo;s Diner"><rect width="480" height="400" fill="#e6f4f1"/><rect x="0" y="300" width="40" height="25" fill="#1f6f78"/><rect x="0" y="325" width="40" height="25" fill="#fff"/><rect x="0" y="350" width="40" height="25" fill="#1f6f78"/><rect x="0" y="375" width="40" height="25" fill="#fff"/><rect x="40" y="300" width="40" height="25" fill="#fff"/><rect x="40" y="325" width="40" height="25" fill="#1f6f78"/><rect x="40" y="350" width="40" height="25" fill="#fff"/><rect x="40" y="375" width="40" height="25" fill="#1f6f78"/><rect x="80" y="300" width="40" height="25" fill="#1f6f78"/><rect x="80" y="325" width="40" height="25" fill="#fff"/><rect x="80" y="350" width="40" height="25" fill="#1f6f78"/><rect x="80" y="375" width="40" height="25" fill="#fff"/><rect x="120" y="300" width="40" height="25" fill="#fff"/><rect x="120" y="325" width="40" height="25" fill="#1f6f78"/><rect x="120" y="350" width="40" height="25" fill="#fff"/><rect x="120" y="375" width="40" height="25" fill="#1f6f78"/><rect x="160" y="300" width="40" height="25" fill="#1f6f78"/><rect x="160" y="325" width="40" height="25" fill="#fff"/><rect x="160" y="350" width="40" height="25" fill="#1f6f78"/><rect x="160" y="375" width="40" height="25" fill="#fff"/><rect x="200" y="300" width="40" height="25" fill="#fff"/><rect x="200" y="325" width="40" height="25" fill="#1f6f78"/><rect x="200" y="350" width="40" height="25" fill="#fff"/><rect x="200" y="375" width="40" height="25" fill="#1f6f78"/><rect x="240" y="300" width="40" height="25" fill="#1f6f78"/><rect x="240" y="325" width="40" height="25" fill="#fff"/><rect x="240" y="350" width="40" height="25" fill="#1f6f78"/><rect x="240" y="375" width="40" height="25" fill="#fff"/><rect x="280" y="300" width="40" height="25" fill="#fff"/><rect x="280" y="325" width="40" height="25" fill="#1f6f78"/><rect x="280" y="350" width="40" height="25" fill="#fff"/><rect x="280" y="375" width="40" height="25" fill="#1f6f78"/><rect x="320" y="300" width="40" height="25" fill="#1f6f78"/><rect x="320" y="325" width="40" height="25" fill="#fff"/><rect x="320" y="350" width="40" height="25" fill="#1f6f78"/><rect x="320" y="375" width="40" height="25" fill="#fff"/><rect x="360" y="300" width="40" height="25" fill="#fff"/><rect x="360" y="325" width="40" height="25" fill="#1f6f78"/><rect x="360" y="350" width="40" height="25" fill="#fff"/><rect x="360" y="375" width="40" height="25" fill="#1f6f78"/><rect x="400" y="300" width="40" height="25" fill="#1f6f78"/><rect x="400" y="325" width="40" height="25" fill="#fff"/><rect x="400" y="350" width="40" height="25" fill="#1f6f78"/><rect x="400" y="375" width="40" height="25" fill="#fff"/><rect x="440" y="300" width="40" height="25" fill="#fff"/><rect x="440" y="325" width="40" height="25" fill="#1f6f78"/><rect x="440" y="350" width="40" height="25" fill="#fff"/><rect x="440" y="375" width="40" height="25" fill="#1f6f78"/><rect x="40" y="200" width="400" height="24" rx="8" fill="#e63946"/><rect x="40" y="224" width="400" height="76" fill="#f7f7f7" stroke="#e63946" stroke-width="4"/><path d="M40 250h400" stroke="#e63946" stroke-width="3"/><g transform="translate(140 180)"><path d="M-46 0a46 30 0 0 1 92 0z" fill="#e3a14b"/><circle cx="-18" cy="-14" r="2.5" fill="#fff"/><circle cx="6" cy="-20" r="2.5" fill="#fff"/><circle cx="24" cy="-10" r="2.5" fill="#fff"/><path d="M-50 4h100l-6 8h-88z" fill="#6aa84f"/><rect x="-48" y="10" width="96" height="10" rx="4" fill="#ffcc4d"/><rect x="-46" y="18" width="92" height="12" rx="5" fill="#7a3e1d"/><path d="M-46 32h92a10 10 0 0 1-10 10h-72a10 10 0 0 1-10-10z" fill="#e3a14b"/></g><g transform="translate(250 168)"><rect x="-20" y="-6" width="40" height="38" rx="6" fill="#fff" stroke="#1f6f78" stroke-width="4"/><path d="M20 2h7a8 8 0 0 1 0 16h-7" fill="none" stroke="#1f6f78" stroke-width="4"/><path d="M-8 -14c0-6 6-6 6-12M6 -14c0-6 6-6 6-12" stroke="#9bb" stroke-width="3" fill="none" stroke-linecap="round"/></g><g transform="translate(330 270)"><rect x="-70" y="-30" width="130" height="40" rx="20" fill="#9c5a2e"/><path d="M50 -24c10-20 40-22 52-6 6 8 2 18-8 20l-26 6z" fill="#9c5a2e"/><ellipse cx="66" cy="-14" rx="10" ry="18" fill="#6e3b1b" transform="rotate(20 66 -14)"/><circle cx="84" cy="-24" r="3" fill="#222"/><circle cx="100" cy="-14" r="4" fill="#222"/><path d="M-70 -14c-14-4-22-14-24-24" stroke="#9c5a2e" stroke-width="8" stroke-linecap="round" fill="none"/><rect x="-56" y="2" width="12" height="26" rx="5" fill="#6e3b1b"/><rect x="-34" y="2" width="12" height="26" rx="5" fill="#6e3b1b"/><rect x="24" y="2" width="12" height="26" rx="5" fill="#6e3b1b"/><rect x="44" y="2" width="12" height="26" rx="5" fill="#6e3b1b"/><path d="M48 -10h-14" stroke="#e63946" stroke-width="6"/></g><g transform="translate(240 60)"><rect x="-130" y="-26" width="260" height="52" rx="12" fill="#1f6f78"/><text y="9" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="19" fill="#fff">Doxie&#8217;s Diner</text></g></svg></div>
+ </div>
+ <div class="w"><div class="stats"><div><b>41 reviews</b><span>on Yelp</span></div><div><b>6am &ndash; 8pm</b><span>listed daily hours</span></div><div><b>NW Main</b><span>Wilbur, WA</span></div></div></div>
+</header>
+<section class="b" id="services"><div class="w"><span class="kick">What&rsquo;s good</span><h2>Diner food, done from scratch</h2><p class="lede">The plates regulars keep ordering.</p><div class="grid"><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><ellipse cx="12" cy="13" rx="6" ry="7"/><circle cx="12" cy="14" r="2.5"/></svg><h3>Breakfast</h3><p>Homemade hash browns, gravy and breakfast plates.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/></svg><h3>Chicken fried steak</h3><p>Homemade and smothered in gravy.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M4 10a8 5 0 0 1 16 0z"/><path d="M4 14h16"/><path d="M5 17h14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z"/></svg><h3>Burgers</h3><p>Burgers reviewers call excellent.</p></div><div class="s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><h3>Sides &amp; more</h3><p>Waffle fries, tots and diner classics.</p></div></div></div></section>
+<section class="b rev" id="reviews"><div class="w"><span class="kick">What Yelp reviewers mention</span><h2>What people say after a meal</h2><p class="lede">Short paraphrases of real review themes.</p><div class="rgrid"><figure><div class="qi">&ldquo;</div><blockquote>Excellent burgers.</blockquote><figcaption>Yelp review theme</figcaption></figure><figure><div class="qi">&ldquo;</div><blockquote>The breakfast is off the hook.</blockquote><figcaption>Yelp review theme</figcaption></figure><figure><div class="qi">&ldquo;</div><blockquote>Homemade hash browns, gravy and chicken fried steak.</blockquote><figcaption>Yelp review theme</figcaption></figure><figure><div class="qi">&ldquo;</div><blockquote>Good service and really good waffle fries.</blockquote><figcaption>Yelp review theme</figcaption></figure></div></div></section>
+<section class="b about"><div class="w aw"><div><span class="kick">About</span><h2>Wilbur&rsquo;s Main Street diner</h2><p class="lede">Doxie&rsquo;s Diner is a hometown spot on NW Main Avenue and a member of the Wilbur Chamber of Commerce. Stop in for an early breakfast, a burger at lunch or supper on the way through on Highway 2.</p></div><ul class="checks"><li>Homemade breakfast</li><li>Burgers &amp; waffle fries</li><li>Chicken fried steak</li><li>Open early</li></ul></div></section>
+<section class="b band"><div class="w bw"><div><h2>Stopping through Wilbur?</h2><p class="lede">Call ahead for an order or grab a booth.</p></div><a class="btn solid" href="tel:+15096475544">Call Doxie&rsquo;s</a></div></section>
+<section class="b contact" id="contact"><div class="w"><h2>Visit or call</h2><div class="cg"><div><h3>Call</h3><p><a href="tel:+15096475544">(509) 647-5544</a></p></div><div><h3>Email</h3><p><a href="mailto:marcymbest@gmail.com">marcymbest@gmail.com</a></p></div><div><h3>Find us</h3><p><a href="https://maps.google.com/?q=523+NW+Main+Ave,+Wilbur,+WA+99185" target="_blank" rel="noopener">523 NW Main Ave, Wilbur, WA 99185</a></p></div><div><h3>Hours</h3><ul class="hours"><li><span>Every day</span><span>6am &ndash; 8pm</span></li></ul><p class="note">Hours as listed on Yelp. Call to confirm.</p></div></div></div></section>
+<footer><div class="w"><div>&copy; 2026 Doxie&rsquo;s Diner &middot; Wilbur, WA</div><div>Sample design by Abarca Web Design</div></div></footer>
+<a class="btn accent mcall" href="tel:+15096475544">Call (509) 647-5544</a>
+</body>
+</html>
